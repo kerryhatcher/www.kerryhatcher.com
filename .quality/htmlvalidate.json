@@ -13,6 +13,12 @@
     "no-trailing-whitespace": "off",
     "attr-delimiter": "off",
     "attr-spacing": "off",
-    "no-implicit-close": "off"
+    "no-implicit-close": "off",
+    "valid-id": [
+      "error",
+      {
+        "relaxed": true
+      }
+    ]
   }
 }
