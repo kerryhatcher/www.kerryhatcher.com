@@ -17,6 +17,6 @@ export const baseline: Baseline = JSON.parse(
 
 export const routes = Object.keys(baseline.pages);
 export const postRoutes = routes.filter(
-  (r) => !['/', '/about/', '/docs/', '/404.html'].includes(r) && !r.startsWith('/page/'),
+  (r) => !['/', '/about/', '/docs/', '/404.html'].includes(r) && !r.startsWith('/page/') && !r.startsWith('/projects/'),
 );
 export const pagedRoutes = routes.filter((r) => r.startsWith('/page/'));

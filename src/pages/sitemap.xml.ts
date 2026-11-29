@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { xmlDate } from '../lib/dates';
 import { getPosts, postUrl } from '../lib/posts';
+import { projects } from '../lib/projects';
 import { absoluteUrl, site } from '../lib/site';
 
 /** Canonical content pages, including Home and each archive page. */
@@ -15,6 +16,8 @@ export const GET: APIRoute = async () => {
     ...posts.map((p) => `<url>\n<loc>${absoluteUrl(postUrl(p))}</loc>\n<lastmod>${xmlDate(p.data.date)}</lastmod>\n</url>`),
     `<url>\n<loc>${absoluteUrl('/about/')}</loc>\n</url>`,
     `<url>\n<loc>${absoluteUrl('/docs/')}</loc>\n</url>`,
+    `<url>\n<loc>${absoluteUrl('/projects/')}</loc>\n</url>`,
+    ...projects.map(p => `<url>\n<loc>${absoluteUrl(`/projects/${p.slug}/`)}</loc>\n</url>`),
   ];
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`;
   return new Response(xml, { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });

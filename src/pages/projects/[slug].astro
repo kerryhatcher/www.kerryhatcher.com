@@ -1,0 +1,83 @@
+---
+import Base from '../../layouts/Base.astro';
+import Carousel from '../../components/Carousel.astro';
+import { projects } from '../../lib/projects';
+import { site } from '../../lib/site';
+
+export function getStaticPaths() {
+  return projects.map((project) => ({ params: { slug: project.slug }, props: { project } }));
+}
+const { project } = Astro.props;
+const path = Astro.url.pathname;
+---
+<Base
+  layout="page"
+  currentUrl="/projects/"
+  seo={{
+    title: `${project.name} | Projects | ${site.title}`,
+    headline: project.name,
+    description: project.tagline,
+    path,
+    kind: 'website',
+    jsonLdType: 'WebSite',
+  }}
+>
+  <article class="page" data-reveal-stagger>
+    <header class="page__header">
+      <nav class="project-back" aria-label="Breadcrumb" data-reveal><a href="/projects/">&larr; All projects</a></nav>
+      <div class="project-title" data-reveal>
+        {project.logo && <img class="project-title__logo" src={project.logo.src} alt={project.logo.alt} width="56" height="56" />}
+        <h1 class="page__title">{project.name}</h1>
+      </div>
+      <p class="page__dek" data-reveal>{project.tagline}</p>
+    </header>
+
+    <div class="page__body prose" data-reveal>
+      {project.summary.map((paragraph) => <p>{paragraph}</p>)}
+
+      <p class="project-facts">{project.facts.join(' · ')}</p>
+
+      {project.links.length > 0 && (
+        <ul class="project-links">
+          {project.links.map((link) => (
+            <li><a href={link.href} rel="noopener">{link.label}</a></li>
+          ))}
+        </ul>
+      )}
+
+      {project.install && (
+        <p class="project-install">Install: <code>{project.install}</code></p>
+      )}
+
+      {project.screenshots && project.screenshots.length > 0 && (
+        <Carousel label={`${project.name} screenshots`} images={project.screenshots} />
+      )}
+
+      {project.features && project.features.length > 0 && (
+        <>
+          <h2>Features</h2>
+          {project.features.map((group) => (
+            <section class="project-feature-group">
+              <h3>{group.group}</h3>
+              <ul class="project-features">
+                {group.items.map((f) => <li><strong>{f.title}.</strong> {f.text}</li>)}
+              </ul>
+            </section>
+          ))}
+          {project.featuresMore && (
+            <p><a href={project.featuresMore.href} rel="noopener">{project.featuresMore.label}</a></p>
+          )}
+        </>
+      )}
+
+      {project.sources && project.sources.length > 0 && (
+        <p class="project-sources">
+          Data from{' '}
+          {project.sources.map((source, i) => (
+            <>{i > 0 && (i === project.sources!.length - 1 ? ', and ' : ', ')}<a href={source.href} rel="noopener">{source.label}</a></>
+          ))}.
+        </p>
+      )}
+    </div>
+  </article>
+</Base>
