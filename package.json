@@ -18,12 +18,13 @@
     "typescript": "^7.0.2"
   },
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
+    "update-docs": "./scripts/update-docs-submodules.sh",
+    "dev": "./scripts/update-docs-submodules.sh && astro dev",
+    "build": "./scripts/update-docs-submodules.sh && astro build",
     "preview": "astro preview",
-    "test": "astro build && playwright test",
+    "test": "bun run build && playwright test",
     "test:only": "playwright test",
-    "test:update-screenshots": "astro build && playwright test --update-snapshots visual",
+    "test:update-screenshots": "bun run build && playwright test --update-snapshots visual",
     "capture-baseline": "bun tests/support/capture-baseline.ts"
   }
 }

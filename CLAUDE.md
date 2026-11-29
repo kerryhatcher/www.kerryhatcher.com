@@ -41,16 +41,17 @@ bun run test             # build, then run the Playwright suite against dist/
 
 `vendor/rusty-dev` is a git submodule (Starlight docs site in its `web/` dir).
 `integrations/rust-dev-docs.mjs` builds it with `BASE_PATH=/rust-dev` after every
-`astro build` and copies the output into `dist/rust-dev/`. Fresh clones need
-`git clone --recurse-submodules` (or `git submodule update --init`); CI checkouts
-set `submodules: true`. Update the docs with `git submodule update --remote vendor/rusty-dev`
-and commit the new pointer. `astro dev` serves a cached docs build from
-`vendor/rusty-dev/web/dist` (no hot reload; rebuilt on start if stale, or delete that folder). `SKIP_RUST_DEV_DOCS=1` skips it (used by fixture builds in tests).
+`astro build` and copies the output into `dist/rust-dev/`. `scripts/update-docs-submodules.sh`
+(`git submodule update --init --remote`) runs automatically on `bun run dev`, `bun run build`,
+`bun run test`, and in the GitHub Actions workflows (`deploy.yml`, `preview.yml`) so builds
+always pull the latest docs submodule commits; set `SKIP_DOCS_SUBMODULE_UPDATE=1` to skip
+the remote update (e.g. offline work). `astro dev` serves a cached docs build from
+`vendor/rusty-dev/web/dist` (no hot reload; rebuilt on start when missing or when the
+submodule commit/base/site changes, or delete that folder). `SKIP_RUST_DEV_DOCS=1` skips it (used by fixture builds in tests).
 
 `vendor/xp8` uses the same integration with `BASE_PATH=/xp8`, publishing to
 `dist/xp8/` and serving its cached `vendor/xp8/web/dist` in the dev server.
 Use `SKIP_XP8_DOCS=1` to skip it, or delete that cache to force a dev rebuild.
-Update it with `git submodule update --remote vendor/xp8` and commit the pointer.
 Both docs sites are linked from `/docs/` and included by the existing deployment workflows.
 
 The shared integration automatically merges generated docs sitemap URL sets into
@@ -77,3 +78,10 @@ automatically; register them in `src/lib/docs.ts` for the docs directory and dev
 
 - Post bodies must start at `<h2>` — the layout emits the only `<h1>`
   (`scripts/check-post-headings.sh`, run by `just build`).
+
+## Code review & static analysis
+
+Before wrapping up changes, scan them with both the CodeRabbit CLI and the SonarQube CLI:
+
+- **CodeRabbit CLI:** verify authentication with `coderabbit auth status --agent`, then run `coderabbit review --agent --include-untracked` (or `--uncommitted` / `--base master` as appropriate). Address actionable findings (prioritizing `critical` and `major`) and re-run to verify fixes.
+- **SonarQube CLI:** verify authentication with `sonar auth status`, then run `sonar analyze` (or `sonar analyze --file <path>` for specific files, and `sonar analyze secrets` to check for hardcoded secrets). Project configuration lives in `sonar-project.properties` (`kerryhatcher_www.kerryhatcher.com`).

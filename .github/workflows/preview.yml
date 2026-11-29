@@ -28,6 +28,9 @@ jobs:
         with:
           submodules: true
 
+      - name: Update docs submodules to latest
+        run: ./scripts/update-docs-submodules.sh
+
       - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
 
       - run: bun install --frozen-lockfile
@@ -42,6 +45,8 @@ jobs:
 
       # Builds dist/ then runs the suite (visual tests skip: screenshots are local-only).
       - run: bun run test
+        env:
+          SKIP_DOCS_SUBMODULE_UPDATE: '1'
 
       - name: Upload Playwright report
         if: failure()

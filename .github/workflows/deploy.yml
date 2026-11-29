@@ -30,6 +30,8 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           submodules: true
+      - name: Update docs submodules to latest
+        run: ./scripts/update-docs-submodules.sh
       - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
       - run: bun install --frozen-lockfile
 
@@ -42,12 +44,15 @@ jobs:
 
       # Builds dist/ and runs the suite; a failure stops the deploy.
       - run: bun run test
+        env:
+          SKIP_DOCS_SUBMODULE_UPDATE: '1'
 
       # The custom domain supports /cdn-cgi/image. Local and PR builds use originals.
       # Public routing URL only (not a secret). Unset or empty keeps the contact form disabled.
       - run: bun run build --mode cloudflare
         env:
           PUBLIC_HTP_FORM_ENDPOINT: ${{ vars.PUBLIC_HTP_FORM_ENDPOINT }}
+          SKIP_DOCS_SUBMODULE_UPDATE: '1'
 
       - name: Deploy
         env:
