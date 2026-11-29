@@ -35,7 +35,7 @@ test('sitemap.xml preserves site URLs and includes every embedded docs sitemap',
   expect(new Set(sitemap.urls.map(url => url.loc)).size).toBe(sitemap.urls.length);
   expect(sort(mainUrls)).toEqual(sort(baseline.sitemap.urls));
   expect(mainUrls.map(({ loc }) => new URL(loc).pathname).sort())
-    .toEqual(routes.filter(route => route !== '/404.html').sort());
+    .toEqual(routes.filter(route => !['/404.html', '/contact/'].includes(route)).sort());
 });
 
 test('the legacy redirect stub is excluded from the sitemap', async ({ page, request }) => {
