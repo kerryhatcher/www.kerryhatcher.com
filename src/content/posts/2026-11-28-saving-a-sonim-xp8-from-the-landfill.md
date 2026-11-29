@@ -23,7 +23,7 @@ Then updates stopped altogether. Mine is stuck on Android 10 with a security pat
 
 New security holes show up every week, and I'm not hooking a phone stuck in early 2022 up to my home Wi-Fi. When the hardware still works fine but the software is dead, most phones end up sitting in a drawer for a while before going in the trash.
 
-This one didn't. As of this week, my XP8 starts up a current, standard version of Linux (version 7.2, one release behind the newest) from a microSD card, with a working screen, touch, graphics, speakers, charging, Bluetooth, and both cameras. I did the work with AI agents over three days, and I don't think I would have gotten there without them.
+This one didn't. As of this week, my XP8 starts up Linux from a microSD card: kernel 7.2.15 with 22 patches on top, and a working screen, touch, graphics, speakers, charging, Bluetooth, Wi-Fi scanning, the sensors, and both cameras. I did the work with AI agents over three days, and I don't think I would have gotten there without them.
 
 ## Why phones like this end up in the trash
 
@@ -140,13 +140,19 @@ This is just a first version, and the log lists what it doesn't do yet: capital 
 
 I'm still carrying my other phone.
 
-Here's what I have on the bench. With modern Linux I have a working screen, touch, graphics, charging and a battery readout. The flashlight and status light work, as do both speakers, both cameras, the motion sensor, the vibration motor, Bluetooth and all nine buttons. The cellular modem starts up too. Wi-Fi still gives me trouble. Its control software loads, says it's ready and promptly crashes. I'm booting everything off the microSD card, so if I need stock Android, it's still right where Sonim left it on internal storage.
+Here's what I have on the bench. With modern Linux I have a working screen, touch, graphics, charging and a battery readout. The flashlight and status light work, as do both speakers, the vibration motor, Bluetooth and all nine buttons. The cellular modem starts up too. The sensors send live readings for motion, compass, pressure, temperature, light and proximity. Both cameras capture full frames. The rear camera works in all five of its modes, up to 12 megapixels, but its autofocus motor doesn't respond yet.
+
+Wi-Fi now works far enough to scan. The radio sees networks on 2.4 and 5 GHz, including mine, but I haven't connected to one yet. The fix came down to a board-data file the Wi-Fi chip loads and a patch to how the phone maps memory for it.
+
+Two caveats on the software. Kernel.org lists 7.2 as end-of-life, and the newest stable release is 7.3. This phone runs 7.2.15 with the patches above and hasn't moved to 7.3 yet. The rear camera also runs on a draft driver written during this project, so it isn't in mainline Linux.
+
+I'm booting everything off the microSD card. If I need stock Android, it's still on internal storage. The unlock wiped my personal data, though, so it would come back as a fresh setup.
 
 After those three days, I had hundreds of webcam shots to dig through and a long trail of saved code changes to go with them.
 
 ## Why I'm writing this down
 
-I'd been wanting to put Linux on my XP8 for years. The thing that finally got me there was a camera pointed at the screen. I could get up from the desk and the picture would still be there when I got back, showing whatever the phone had managed to put on the screen. I even kept the one where it froze. When somebody else takes a shot at getting Wi-Fi working on an XP8, at least they'll be able to see where I got stuck.
+I'd been wanting to put Linux on my XP8 for years. The thing that finally got me there was a camera pointed at the screen. I could get up from the desk and the picture would still be there when I got back, showing whatever the phone had managed to put on the screen. I even kept the one where it froze. When somebody else takes a shot at getting Wi-Fi and the cameras working on an XP8, at least they'll be able to see where I got stuck and how I got past it.
 
 Everything I learned about the hardware is published as a [reference for the Sonim XP8](/xp8/), and the source is up on [GitHub](https://github.com/kerryhatcher/XP8). Hopefully the next person who pulls one of these out of a drawer won't have to start from scratch.
 
