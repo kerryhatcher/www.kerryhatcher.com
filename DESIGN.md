@@ -225,6 +225,13 @@ A small brushed-silver square (2rem) carrying `K·H` in Menlo, followed by the t
 ### Docs List
 The `/docs/` index (`.doc-list`) is a plain stack inside the page measure: display-font title in `accent-2` (accent on hover), `ink-soft` description, then mono `ink-muted` path and source-repo lines, separated by `rule` hairlines. Entries come from `src/lib/docs.ts`; no cards or shadows.
 
+### Project Pages
+`/projects/` reuses the Docs List for its index (titles carry the site's underline, thickening on hover). Each `/projects/<slug>/` page is the `page` layout, led by a mono "← All projects" breadcrumb (a real 44px link, not an eyebrow label), then the title with the project's logo, a prose summary that says what the project is and where it runs, a mono facts line, the outbound links as one 44px-high row, an install line, an optional screenshot carousel, a short grouped feature list (full list stays in the project's README), and a "Data from" line linking upstream sources. Entries come from `src/lib/projects.ts`; the nav stays on Projects on a project page.
+
+The carousel (`Carousel.astro`) is CSS scroll-snap, so swipe and keyboard scrolling work without JS; script adds 44px prev/next buttons and a count. Buttons use `aria-disabled` so focus stays put at either end. A single screenshot renders as a plain figure. In print, controls and the breadcrumb are hidden and every screenshot stacks.
+
+`.page__body.prose` is narrowed to `calc(var(--measure) * 1.125 / 1.25)` because prose is 1.25rem and `ch` follows font size; this keeps header and body on one column.
+
 ### Tag Labels
 - **Style:** inline `<li>` items in Menlo 0.78rem, uppercase, 0.06em tracking, Silver Ink Muted. No border, no padding, no pill chrome.
 - **Separator:** a centered mid-dot (`·`) in Strong Rule color sits between adjacent items via `li + li::before`, keeping the row legible at low contrast.
