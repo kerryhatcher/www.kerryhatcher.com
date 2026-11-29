@@ -37,3 +37,7 @@ The first full link scan found 24 blocking failures and 32 warnings across 1,429
 The `quality` job in `.github/workflows/preview.yml` uses the same setup, contract tests and `bun run quality` command, including external link checking. It installs Java 21 and Chromium dependencies on its ephemeral Ubuntu runner and uploads reports for 14 days, including on failure. Existing PR accessibility and functional tests remain in the preview job. Repository branch protection must require the quality job if it should prevent merges.
 
 For accessibility scope and limitations, see [ACCESSIBILITY-TOOLS.md](ACCESSIBILITY-TOOLS.md). Automated checks do not establish complete WCAG conformance.
+
+Owned absolute production URLs are checked against the local candidate build during
+local and PR link scans, so a new page is validated before it exists in production.
+External URLs are still checked over the internet; post-deploy scans use production.

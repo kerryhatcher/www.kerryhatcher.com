@@ -6,6 +6,7 @@ import stylelint from 'stylelint';
 import { createRequire } from 'node:module';
 import { discoverPages } from '../accessibility/site';
 import { extractLinks } from '../postdeploy/links-core';
+import { site } from '../../src/lib/site';
 import { jsonLdErrors, linkFindings } from './content';
 import { assertStylelintCompleted, runWithFreshAssertions } from './runtime';
 import { baselineCounts, regressions, type Finding } from './policy';
@@ -95,7 +96,7 @@ try {
         }
         await record(engine, findings);
       } else if (engine === 'links') {
-        const urls = new Set<string>(); for (let i = 0; i < files.length; i++) for (const url of extractLinks(await Bun.file(files[i]).text(), origin + pages[i].path)) urls.add(url);
+        const urls = new Set<string>(); for (let i = 0; i < files.length; i++) for (const url of extractLinks(await Bun.file(files[i]).text(), origin + pages[i].path, site.url)) urls.add(url);
         await Bun.write(resolve(output, 'urls.txt'), [...urls].sort((a, b) => a.localeCompare(b, 'en')).join('\n'));
         const result = await command(engine, [resolve('.tools/quality/lychee'), '--format', 'json', '--no-progress', '--max-concurrency', '4', '--timeout', '20', '--max-retries', '2', '--include-fragments=anchor-only', '--output', resolve(output, 'links-raw.json'), resolve(output, 'urls.txt')]);
         if (![0, 2].includes(result.code)) throw new Error(`lychee scanner error ${result.code}`);

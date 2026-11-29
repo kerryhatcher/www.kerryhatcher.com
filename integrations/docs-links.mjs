@@ -16,12 +16,32 @@ function correctedTarget(href, { origin, pagePath, prefix, repository }) {
   if (!URL.canParse(href, origin + pagePath)) return;
   const url = new URL(href, origin + pagePath);
   const external = externalReferences.get(url.origin + url.pathname);
-  if (external) return external;
+  if (external) {
+    const target = new URL(external);
+    if (!target.hash) target.hash = url.hash;
+    return target.href;
+  }
   if (url.origin !== origin || !url.pathname.startsWith(prefix)) return;
   const path = url.pathname.slice(prefix.length);
   if (/^(?:skills\/[^/]+\/SKILL\.md|tools\/[^/]+\/README\.md)$/.test(path)) {
     return `https://github.com/kerryhatcher/${repository}/blob/main/${path}${url.search}${url.hash}`;
   }
+}
+
+function notFoundMetadata(node, base, pagePath) {
+  if (pagePath !== `${base}/404.html`) return;
+  const attrs = Object.fromEntries((node.attrs ?? []).map(attr => [attr.name, attr.value]));
+  const canonical = node.tagName === 'link' && attrs.rel === 'canonical';
+  const openGraph = node.tagName === 'meta' && attrs.property === 'og:url';
+  if (!canonical && !openGraph) return;
+  const name = canonical ? 'href' : 'content';
+  if (!URL.canParse(attrs[name])) return;
+  const url = new URL(attrs[name]);
+  if (url.pathname !== `${base}/404/`) return;
+  url.pathname = pagePath;
+  const location = node.sourceCodeLocation.attrs[name];
+  return { start: location.startOffset, end: location.endOffset,
+    value: `${name}="${url.href.replaceAll('&', '&amp;').replaceAll('"', '&quot;')}"` };
 }
 
 // Repository files are not routes in the embedded documentation site.
@@ -31,6 +51,8 @@ export function linkRepositoryFiles(html, { base, repository, pagePath }) {
   const origin = 'https://docs.invalid';
   const prefix = `${base}/`;
   function visit(node) {
+    const metadata = notFoundMetadata(node, base, pagePath);
+    if (metadata) edits.push(metadata);
     if (node.tagName === 'a') {
       const href = node.attrs.find(attr => attr.name === 'href');
       const target = href && correctedTarget(href.value, { origin, pagePath, prefix, repository });

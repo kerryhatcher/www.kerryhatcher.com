@@ -29,3 +29,15 @@ test('ZAP retains medium findings and fails high risk or missing reports', () =>
   expect(() => securityGate('zap', { site: [] }, 0)).toThrow();
   expect(() => securityGate('zap', { site: [{ alerts: [] }] }, 3)).toThrow();
 });
+
+
+test('predeploy links check owned production URLs against the candidate build', () => {
+  const html = '<link rel="canonical" href="https://www.kerryhatcher.com/rust-dev/SECURITY/"><a href="https://www.kerryhatcher.com/new/?a=1#section">New</a><a href="https://external.example/new/">External</a>';
+  const local = 'http://127.0.0.1:4199';
+  const links = extractLinks(html, local + '/', ORIGIN);
+  expect(links).toContain(local + '/rust-dev/SECURITY/');
+  expect(links).toContain(local + '/new/?a=1#section');
+  expect(links).toContain('https://external.example/new/');
+  expect(links.some(url => url.startsWith(ORIGIN))).toBe(false);
+  expect(extractLinks(html, ORIGIN + '/')).toContain(ORIGIN + '/new/?a=1#section');
+});

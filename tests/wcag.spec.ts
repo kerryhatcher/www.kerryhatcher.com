@@ -55,6 +55,8 @@ test('every built page reflows with WCAG text spacing at 320px', async ({ page }
 
 for (const width of [390, 1280]) {
   test(`documentation search and navigation work by keyboard (${width}px)`, async ({ page }) => {
+    // Search must initialize when opened even if the browser never becomes idle.
+    await page.addInitScript(() => { window.requestIdleCallback = () => 0; });
     await page.setViewportSize({ width, height: 900 });
     await page.goto('/rust-dev/');
     const search = page.getByRole('button', { name: 'Search', exact: true });

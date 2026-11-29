@@ -25,3 +25,19 @@ test('approved documentation references change destination without rewriting cod
   expect(result).toContain(`<a href="${literacy}">Literacy</a>`);
   expect(result).toContain('<code>https://rustwasm.github.io/wasm-bindgen/</code>');
 });
+
+
+test('mapped links preserve section fragments unless the replacement specifies one', () => {
+  const result = linkRepositoryFiles('<a href="https://rustwasm.github.io/wasm-bindgen/#web-sys">Guide</a><a href="https://nexte.st/docs/ci-features/#old-section">CI</a>', options);
+  expect(result).toContain('href="https://wasm-bindgen.github.io/wasm-bindgen/#web-sys"');
+  expect(result).toContain('href="https://nexte.st/docs/configuration/#profiles"');
+});
+
+
+test('404 metadata points at the generated file instead of a nonexistent directory', () => {
+  const html = '<link rel="canonical" href="https://www.kerryhatcher.com/rust-dev/404/"><meta property="og:url" content="https://www.kerryhatcher.com/rust-dev/404/">';
+  const result = linkRepositoryFiles(html, { ...options, pagePath: '/rust-dev/404.html' });
+  expect(result).toContain('href="https://www.kerryhatcher.com/rust-dev/404.html"');
+  expect(result).toContain('content="https://www.kerryhatcher.com/rust-dev/404.html"');
+  expect(linkRepositoryFiles(html, options)).toBe(html);
+});
