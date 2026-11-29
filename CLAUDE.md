@@ -44,7 +44,8 @@ bun run test             # build, then run the Playwright suite against dist/
 `astro build` and copies the output into `dist/rust-dev/`. Fresh clones need
 `git clone --recurse-submodules` (or `git submodule update --init`); CI checkouts
 set `submodules: true`. Update the docs with `git submodule update --remote vendor/rusty-dev`
-and commit the new pointer. `SKIP_RUST_DEV_DOCS=1` skips it (used by fixture builds in tests).
+and commit the new pointer. `astro dev` serves a cached docs build from
+`vendor/rusty-dev/web/dist` (no hot reload; rebuilt on start if stale, or delete that folder). `SKIP_RUST_DEV_DOCS=1` skips it (used by fixture builds in tests).
 
 ## Tests (Playwright)
 
