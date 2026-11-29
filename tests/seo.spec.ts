@@ -21,7 +21,7 @@ test('renders editorial metadata independently of the visible article', async ({
   copyFileSync('tests/fixtures/editorial-search.md', join(posts, '2026-01-01-editorial-search.md'));
   execFileSync(resolve('node_modules/.bin/astro'), ['build'], {
     cwd: root,
-    env: { ...process.env, SKIP_RUST_DEV_DOCS: '1' }, // fixture build: skip the rusty-dev docs submodule
+    env: { ...process.env, SKIP_RUST_DEV_DOCS: '1', SKIP_XP8_DOCS: '1' }, // fixture build: skip embedded docs submodules
   });
 
   const html = readFileSync(join(root, 'dist/editorial-search/index.html'), 'utf8');

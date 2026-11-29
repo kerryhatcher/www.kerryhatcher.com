@@ -1,3 +1,5 @@
+import { docsSitemapEntries } from '../../integrations/rust-dev-docs.mjs';
+import { docSites } from '../lib/docs';
 import type { APIRoute } from 'astro';
 import { xmlDate } from '../lib/dates';
 import { getPosts, postUrl } from '../lib/posts';
@@ -16,6 +18,12 @@ export const GET: APIRoute = async () => {
     `<url>\n<loc>${absoluteUrl('/about/')}</loc>\n</url>`,
     `<url>\n<loc>${absoluteUrl('/docs/')}</loc>\n</url>`,
   ];
+  if (import.meta.env.DEV) {
+    for (const doc of docSites) {
+      const repository = doc.repo.split('/').pop();
+      urls.push(docsSitemapEntries(`vendor/${repository}/web/dist`));
+    }
+  }
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`;
   return new Response(xml, { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });
 };
