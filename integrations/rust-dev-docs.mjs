@@ -1,8 +1,9 @@
 import { execFileSync } from 'node:child_process';
 import { cpSync, existsSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
-import { extname, join, normalize, resolve } from 'node:path';
+import { extname, join, normalize, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { nameMermaidDiagrams } from './docs-accessibility.mjs';
+import { linkRepositoryFiles } from './docs-links.mjs';
 
 // Builds embedded Starlight submodules for the dev server and static deployment.
 const TYPES = {
@@ -20,18 +21,21 @@ function buildDocs({ base, site, logger, repo: REPO, web: WEB, repository }) {
   logger.info(`building ${repository} docs`);
   execFileSync('bun', ['install', '--frozen-lockfile'], { cwd: WEB, env, stdio: 'inherit' });
   execFileSync('bun', ['run', 'build'], { cwd: WEB, env, stdio: 'inherit' });
-  makeDocsAccessible(`${WEB}dist`);
+  makeDocsAccessible(`${WEB}dist`, { base, repository, root: `${WEB}dist` });
+  cpSync(fileURLToPath(new URL('../public/favicon.svg', import.meta.url)), `${WEB}dist/favicon.svg`);
   writeFileSync(`${WEB}dist/${MARKER}`, stamp(base, site, submoduleHead(REPO)));
 }
 
 // Records which base/site/commit the cached docs build was made for, so `astro dev`
 // never reuses output from a standalone build (whose base is /rusty-dev) or an older submodule commit.
-function makeDocsAccessible(dir) {
+function makeDocsAccessible(dir, options) {
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
     const path = join(dir, entry.name);
-    if (entry.isDirectory()) makeDocsAccessible(path);
+    if (entry.isDirectory()) makeDocsAccessible(path, options);
     else if (entry.name.endsWith('.html')) {
-      const html = nameMermaidDiagrams(readFileSync(path, 'utf8'))
+      const html = nameMermaidDiagrams(linkRepositoryFiles(readFileSync(path, 'utf8'), {
+        ...options, pagePath: `${options.base}/${relative(options.root, path).replace(/index\.html$/, '')}`,
+      }))
         // Mermaid's dark edge labels otherwise render at 4.43:1 contrast.
         // A hosting override keeps diagram source and upstream files unchanged.
         .replace('</head>', '<style data-hosted-docs-contrast>html[data-theme=dark] .mermaid .labelBkg, html[data-theme=dark] .mermaid .edgeLabel, html[data-theme=dark] .mermaid .edgeLabel p { color: #eee !important; background-color: #222 !important; }</style></head>')
@@ -69,7 +73,7 @@ function submoduleHead(repoDir) {
     return '';
   }
 }
-const stamp = (base, site, rev) => `${base} ${site} ${rev} accessibility-v3\n`;
+const stamp = (base, site, rev) => `${base} ${site} ${rev} accessibility-links-v4\n`;
 const cacheIsCurrent = (root, base, site, rev) =>
   existsSync(`${root}/${MARKER}`) && readFileSync(`${root}/${MARKER}`, 'utf8') === stamp(base, site, rev);
 
