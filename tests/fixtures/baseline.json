@@ -5790,14 +5790,6 @@
     "text": "MARCH 13, 2025 • 2 MIN READ Gear Review: Focusrite Scarlet Solo Photo by gaspi the artist / Unsplash Over the years, especially since 2020, I’ve struggled to find a reliable audio setup for online meetings. The most reliable was for a while my Bose Quite Comfort headphones but they had the same drawback as other wireless solutions: battery life. On the other hand, some “gaming“ headsets that were USB wouldn’t have the battery issue, but rather they would fall apart with extended daily professional use. TL;DR: For years now my Focusrite Scarlett Solo has worked fantastically. Highly recommended if you are looking for an great single microphone input device. Works great with Linux, MacOS, and Windows Very portable USB C works with phones and tablets as well Direct monitor provides a bit of your voice back into headphones, preventing unintentional shouting Very affordable for its feature set Some background Having some experience in the professional audio/video world I knew that the quality of that equipment would last probably until retirement. So I started looking around and settled on a professional broadcast headset from audio-technica. I'll probably do a separate review on that so be sure to check back later. The challenge was that headset uses XLR for the microphone and 1/4 inch phone connection for the headphones. Most standard computers, including mine, don't come equipped with those I/O options. The solution Enter the Focusrite Scarlett Solo USB audio interface. Utilizing common professional audio connectors, it's compatible with a wide array of professional audio devices. This setup offers flexibility: you can connect a boom mic, a shotgun mic, or even route the output of an audio mixer to capture multiple microphones or instruments. If a microphone fails (as my expensive Blue Yeti did), you don't have to replace the entire setup—just the mic. Photos of my Focusrite on my desk. Yes the plastic cover is still on, no I won't take it off. Works with Linux My personal computers are all PopOS Linux and this little box works great out of the box. Nothing to mess about with, just plug and play. There are even utilities that let you update the firmware from Linux. It's then just as simple and moving the USB cable over to my Mac for work use. Conclusion The Focusrite Scarlett Solo has proven to be a reliable and versatile solution for my audio needs across various platforms. Its compatibility, portability, and affordability make it a standout choice for anyone seeking a robust single-microphone input device. Kerry · March 2025 Aa Toggle reader-friendly font ← Back to writing",
     "links": [
      {
-      "text": "gaspi the artist",
-      "href": "https://unsplash.com/@gaspitheartist?utm_source=ghost&utm_medium=referral&utm_campaign=api-credit"
-     },
-     {
-      "text": "Unsplash",
-      "href": "https://unsplash.com/?utm_source=ghost&utm_medium=referral&utm_campaign=api-credit"
-     },
-     {
       "text": "on a professional broadcast headset from audio-technica",
       "href": "https://www.audio-technica.com/en-us/headphones/type/broadcast-headsets/bphs1?ref=kerryhatcher.com"
      },
@@ -5868,7 +5860,7 @@
      "li": 5,
      "blockquote": 0,
      "proseElements": 39,
-     "shellElements": 25
+     "shellElements": 23
     },
     "outline": [
      "0:main[id=main]",
@@ -5885,11 +5877,9 @@
      "3:img",
      "3:figcaption",
      "4:span",
-     "4:a",
-     "5:span",
      "4:span",
-     "4:a",
-     "5:span",
+     "4:span",
+     "4:span",
      "2:.prose",
      "2:footer.post__footer.reveal[data-reveal]",
      "3:p.post__sign",
@@ -15800,14 +15790,6 @@
       "href": "https://unsplash.com/?utm_source=ghost&utm_medium=referral&utm_campaign=api-credit"
      },
      {
-      "text": "David Pupăză",
-      "href": "https://unsplash.com/@davfts?ref=kerryhatcher.com"
-     },
-     {
-      "text": "Unsplash",
-      "href": "https://unsplash.com/?utm_source=ghost&utm_medium=referral&utm_campaign=api-credit"
-     },
-     {
       "text": "Cloudflare’s DNS service is both fast and privacy-conscious",
       "href": "https://www.kerryhatcher.com/make-your-internet-faster-and-safer-for-free/"
      },
@@ -15941,7 +15923,7 @@
      "ol": 1,
      "li": 31,
      "blockquote": 0,
-     "proseElements": 280,
+     "proseElements": 278,
      "shellElements": 26
     },
     "outline": [
@@ -15975,10 +15957,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "2da5320cda4eef6a61041007968efeb1a743e392"
+     "0aa2444b6a1013a666835c044f98c3bc2853067c"
     ],
     "proseLengths": [
-     34529
+     34360
     ]
    }
   },
