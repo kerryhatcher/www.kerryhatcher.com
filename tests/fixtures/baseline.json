@@ -1406,7 +1406,7 @@
      },
      {
       "text": "check out this link",
-      "href": "https://github.com/kerryhatcher/kerryhatcher.github.io/tree/master/examples/better-python-logging?ref=kerryhatcher.com"
+      "href": "https://github.com/kerryhatcher/www.kerryhatcher.com/tree/afe656b93af70d064abb31de9e7f481c32c3448f/examples/better-python-logging"
      },
      {
       "text": "Loguru",
@@ -1422,7 +1422,7 @@
      },
      {
       "text": "Watchtower",
-      "href": "https://watchtower.readthedocs.io/en/latest/?ref=kerryhatcher.com"
+      "href": "https://kislyuk.github.io/watchtower/"
      },
      {
       "text": "AWS account which is free to setup and many services have free tiers of use",
@@ -1515,10 +1515,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "d6d6c50b701c7f3d8c3cfded70f50e3528023f1c"
+     "9363527165ed47a52f4fedf2c597dcb99bde6097"
     ],
     "proseLengths": [
-     12677
+     12660
     ]
    }
   },
@@ -1671,7 +1671,7 @@
      },
      {
       "text": "NAEP Nations Report Card - The NAEP Reading Achievement Levels by GradeNAEP Nations Report Card - The NAEP Reading Achievement Levels by GradeThe NAEP Reading Achievement Levels by Grade",
-      "href": "https://nces.ed.gov/nationsreportcard/reading/achieve.aspx?ref=kerryhatcher.com#2009_grade4"
+      "href": "https://www.nagb.gov/naep/reading.html"
      },
      {
       "text": "Literacy Statistics 2024- 2025 (Where we are now)The capacity to read and write, commonly known as literacy, stands out as a pivotal determinant in shaping an individual’s career trajectory. Individuals with literacy skills have access to a broad spectrum of career possibilities, including highly skilled and well-paying positions. Conversely, those lacking literacy face severely restricted options, with even entry-level, low-skilled jobs posing challenges to secure.Globally, the overall literacy rate stands at a commendable level. For individuNational Literacyingridhaynesphd",
@@ -2323,10 +2323,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "2516773db729c4d3e95b4896e67739e58e81817d"
+     "87bbc1cfe7fb2d1eefef4cdcfb0b2ca79b7f0221"
     ],
     "proseLengths": [
-     36930
+     36877
     ]
    }
   },
@@ -5119,7 +5119,7 @@
      },
      {
       "text": "it’s not paranoid to be concerned",
-      "href": "https://www.aclu.org/issues/privacy-technology/surveillance-technologies/stingray-tracking-devices-whos-got-them?ref=kerryhatcher.com"
+      "href": "https://www.aclu.org/issues/privacy-technology/surveillance-technologies/stingray-tracking-devices"
      },
      {
       "text": "and used against you, even if you are innocent",
@@ -5135,11 +5135,11 @@
      },
      {
       "text": "security issues of email",
-      "href": "https://kerryhatcher.ghost.io/its-time-to-switch-to-a-new-email-provider/?ref=kerryhatcher.com"
+      "href": "/its-time-to-switch-to-a-new-email-provider/"
      },
      {
       "text": "Subscriber identification module (SIM) swapping",
-      "href": "https://www.consumer.ftc.gov/blog/2019/10/sim-swap-scams-how-protect-yourself?ref=kerryhatcher.com"
+      "href": "https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself"
      },
      {
       "text": "several",
@@ -5283,10 +5283,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "4173501cdb1bd40bf849aab24faad83c398d914f"
+     "a0025408a7a4b2c565738d276aeffb930bfc5d9b"
     ],
     "proseLengths": [
-     8740
+     8641
     ]
    }
   },
@@ -14830,7 +14830,7 @@
      },
      {
       "text": "better Linux compatibility",
-      "href": "https://www.cedega.com/2017/10/14/vulkan-graphics-api/?ref=kerryhatcher.com"
+      "href": "https://github.khronos.org/Vulkan-Site/guide/latest/what_is_vulkan.html"
      },
      {
       "text": "WINE project",
@@ -15034,10 +15034,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "356072688be845c1c6a54cf3aee7fa507e44e0a5"
+     "cc6421d1bd6b9178827a4d654cb60a9286ca9d7e"
     ],
     "proseLengths": [
-     12957
+     12953
     ]
    }
   },

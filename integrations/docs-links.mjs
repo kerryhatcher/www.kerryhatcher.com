@@ -1,5 +1,29 @@
 import { parse } from 'parse5';
 
+// Hosting corrections for references in the embedded documentation submodules.
+const externalReferences = new Map([
+  ['https://rustwasm.github.io/wasm-bindgen/', 'https://wasm-bindgen.github.io/wasm-bindgen/'],
+  ['https://rustwasm.github.io/wasm-bindgen/wasm-bindgen-test/index.html', 'https://wasm-bindgen.github.io/wasm-bindgen/wasm-bindgen-test/index.html'],
+  ['https://rustwasm.github.io/wasm-pack/', 'https://wasm-bindgen.github.io/wasm-pack/'],
+  ['https://dioxuslabs.com/learn/', 'https://dioxuslabs.com/learn/0.7/'],
+  ['https://nexte.st/docs/ci-features/', 'https://nexte.st/docs/configuration/#profiles'],
+  ['https://github.com/ids1024/cargo-trust', 'https://github.com/JumpiiX/cargo-trust'],
+  ['https://www.cisa.gov/resources-tools/resources/software-acquisition-guide-government-enterprise-consumers', 'https://www.cisa.gov/sites/default/files/2024-07/PDM24050%20Software%20Acquisition%20Guide%20for%20Government%20Enterprise%20ConsumersV2_508c.pdf'],
+  ['https://www.esper.io/devices/sonim-xp8', 'https://sonimtech.com/support/device-support-guides'],
+]);
+
+function correctedTarget(href, { origin, pagePath, prefix, repository }) {
+  if (!URL.canParse(href, origin + pagePath)) return;
+  const url = new URL(href, origin + pagePath);
+  const external = externalReferences.get(url.origin + url.pathname);
+  if (external) return external;
+  if (url.origin !== origin || !url.pathname.startsWith(prefix)) return;
+  const path = url.pathname.slice(prefix.length);
+  if (/^(?:skills\/[^/]+\/SKILL\.md|tools\/[^/]+\/README\.md)$/.test(path)) {
+    return `https://github.com/kerryhatcher/${repository}/blob/main/${path}${url.search}${url.hash}`;
+  }
+}
+
 // Repository files are not routes in the embedded documentation site.
 export function linkRepositoryFiles(html, { base, repository, pagePath }) {
   const document = parse(html, { sourceCodeLocationInfo: true });
@@ -9,17 +33,24 @@ export function linkRepositoryFiles(html, { base, repository, pagePath }) {
   function visit(node) {
     if (node.tagName === 'a') {
       const href = node.attrs.find(attr => attr.name === 'href');
-      if (href) {
-        const url = new URL(href.value, origin + pagePath);
-        const path = url.pathname.slice(prefix.length);
-        if (url.origin === origin && url.pathname.startsWith(prefix)
-          && /^(?:skills\/[^/]+\/SKILL\.md|tools\/[^/]+\/README\.md)$/.test(path)) {
-          const location = node.sourceCodeLocation.attrs.href;
-          const target = `https://github.com/kerryhatcher/${repository}/blob/main/${path}${url.search}${url.hash}`;
-          edits.push({ start: location.startOffset, end: location.endOffset,
-            value: `href="${target.replaceAll('&', '&amp;').replaceAll('"', '&quot;')}"` });
-        }
+      const target = href && correctedTarget(href.value, { origin, pagePath, prefix, repository });
+      if (target) {
+        const location = node.sourceCodeLocation.attrs.href;
+        edits.push({ start: location.startOffset, end: location.endOffset,
+          value: `href="${target.replaceAll('&', '&amp;').replaceAll('"', '&quot;')}"` });
       }
+    }
+    // The XP8 reference uses the publisher's name and a bare URL as its label.
+    if (node.nodeName === '#text' && node.value === 'Esper, Sonim XP8 device page: ') {
+      const location = node.sourceCodeLocation;
+      edits.push({ start: location.startOffset, end: location.endOffset,
+        value: 'Sonim, XP8 manuals and datasheets: ' });
+    }
+    if (node.nodeName === '#text' && node.parentNode?.tagName === 'a'
+      && node.value === 'https://www.esper.io/devices/sonim-xp8') {
+      const location = node.sourceCodeLocation;
+      edits.push({ start: location.startOffset, end: location.endOffset,
+        value: 'https://sonimtech.com/support/device-support-guides' });
     }
     for (const child of node.childNodes ?? []) visit(child);
   }

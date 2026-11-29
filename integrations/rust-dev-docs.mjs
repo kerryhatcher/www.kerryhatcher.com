@@ -73,7 +73,7 @@ function submoduleHead(repoDir) {
     return '';
   }
 }
-const stamp = (base, site, rev) => `${base} ${site} ${rev} accessibility-links-v4\n`;
+const stamp = (base, site, rev) => `${base} ${site} ${rev} accessibility-links-v5\n`;
 const cacheIsCurrent = (root, base, site, rev) =>
   existsSync(`${root}/${MARKER}`) && readFileSync(`${root}/${MARKER}`, 'utf8') === stamp(base, site, rev);
 
