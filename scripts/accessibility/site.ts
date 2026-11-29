@@ -5,10 +5,12 @@ export function discoverPages(root: string): { path: string; redirect: boolean }
   function walk(dir: string): string[] {
     return readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
       const path = join(dir, entry.name);
-      return entry.isDirectory() ? walk(path) : entry.isFile() && path.endsWith('.html') ? [path] : [];
+      if (entry.isDirectory()) return walk(path);
+      if (entry.isFile() && path.endsWith('.html')) return [path];
+      return [];
     });
   }
-  return walk(root).sort().map(file => ({
+  return walk(root).sort((a, b) => a.localeCompare(b, 'en')).map(file => ({
     path: '/' + relative(root, file).replaceAll('\\', '/').replace(/index\.html$/, ''),
     redirect: /<meta\b[^>]*http-equiv=["']refresh["']/i.test(readFileSync(file, 'utf8')),
   }));

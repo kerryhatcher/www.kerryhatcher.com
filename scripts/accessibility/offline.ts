@@ -8,7 +8,7 @@ const scanCommand = args[0] === '--interactions'
   : [process.execPath, resolve('scripts/accessibility/scan.ts'), ...args];
 // Hosted CI may prohibit unprivileged user namespaces. Only its network setup
 // needs sudo; runuser drops back to the job user before executing project code.
-const scanEnvironment = ['SITE_DIR', 'A11Y_REPORT_DIR', 'PLAYWRIGHT_BROWSERS_PATH'].flatMap(key => process.env[key] ? [`${key}=${process.env[key]}`] : []);
+const scanEnvironment = ['PATH', 'SITE_DIR', 'A11Y_REPORT_DIR', 'PLAYWRIGHT_BROWSERS_PATH'].flatMap(key => process.env[key] ? [`${key}=${process.env[key]}`] : []);
 const command = process.env.A11Y_NETNS_MODE === 'sudo'
   ? ['sudo', '-n', 'unshare', '--net', 'sh', '-c',
       'ip link set lo up && scan_user="$1" && shift && exec runuser -u "$scan_user" -- env A11Y_NETWORK_ISOLATED=1 IBM_TELEMETRY_DISABLED=true "$@"',

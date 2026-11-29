@@ -705,7 +705,7 @@ main { flex: 1; }
 .prose .carousel--single img { display: block; width: 100%; height: auto; margin: 0; border: 1px solid var(--rule); border-radius: 10px; }
 .carousel__track {
   display: flex;
-  overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
+  overflow: auto hidden; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
   border: 1px solid var(--rule); border-radius: 10px;
 }
 .carousel__track:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
@@ -1095,6 +1095,7 @@ main { flex: 1; }
 @media (max-width: 720px) { .site-footer__inner { grid-template-columns: 1fr; } }
 .site-footer__col ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .35rem; }
 .site-footer__col a {
+  display: inline-flex; align-items: center; min-height: 44px;
   color: var(--ink);
   text-decoration: none;
   font-family: var(--font-display);
@@ -1737,4 +1738,3 @@ html[data-reader="on"] .page__body {
 /* Keyboard navigation keeps revealed content visible and clear of sticky chrome. */
 [data-reveal]:focus-within { opacity: 1; transform: none; transition: none; }
 .no-js .post__reader-toggle { display: none; }
-.site-footer__col a { display: inline-flex; align-items: center; min-height: 44px; }

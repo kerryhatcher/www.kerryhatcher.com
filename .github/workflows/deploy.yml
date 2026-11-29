@@ -52,6 +52,13 @@ jobs:
         env:
           A11Y_NETNS_MODE: sudo
 
+      # The custom domain supports /cdn-cgi/image. Local and PR builds use originals.
+      # Public routing URL only (not a secret). Unset or empty keeps the contact form disabled.
+      - run: bun run build --mode cloudflare
+        env:
+          PUBLIC_HTP_FORM_ENDPOINT: ${{ vars.PUBLIC_HTP_FORM_ENDPOINT }}
+          SKIP_DOCS_SUBMODULE_UPDATE: '1'
+
       - name: Run all three accessibility engines offline
         run: bun run a11y:scan
         env:
@@ -66,13 +73,6 @@ jobs:
           path: accessibility-reports/latest/
           if-no-files-found: ignore
           retention-days: 7
-
-      # The custom domain supports /cdn-cgi/image. Local and PR builds use originals.
-      # Public routing URL only (not a secret). Unset or empty keeps the contact form disabled.
-      - run: bun run build --mode cloudflare
-        env:
-          PUBLIC_HTP_FORM_ENDPOINT: ${{ vars.PUBLIC_HTP_FORM_ENDPOINT }}
-          SKIP_DOCS_SUBMODULE_UPDATE: '1'
 
       - name: Prepare release marker and audit manifest
         run: bun run postdeploy:prepare

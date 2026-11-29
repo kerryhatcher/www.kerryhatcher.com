@@ -12,5 +12,5 @@ export function extractLinks(html: string, pageUrl: string): string[] {
       try { const url = new URL(attr.value, base); if (['http:', 'https:'].includes(url.protocol)) links.add(url.href); } catch { /* Invalid URL is handled by HTML validators. */ }
     }
   });
-  return [...links].sort();
+  return [...links].sort((a, b) => a.localeCompare(b, 'en'));
 }

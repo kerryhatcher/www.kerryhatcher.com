@@ -7,13 +7,14 @@ import { createRequire } from 'node:module';
 import { discoverPages } from '../accessibility/site';
 import { extractLinks } from '../postdeploy/links-core';
 import { jsonLdErrors, linkFindings } from './content';
+import { assertStylelintCompleted, runWithFreshAssertions } from './runtime';
 import { baselineCounts, regressions, type Finding } from './policy';
 const require = createRequire(import.meta.url);
 const { structuredDataTest } = require('structured-data-testing-tool');
 const { values } = parseArgs({ options: { engine: { type: 'string', multiple: true }, 'update-baseline': { type: 'boolean' } } });
 const engines = values.engine ?? ['html', 'nu', 'css', 'eslint', 'structured-data', 'links', 'lighthouse', 'dependencies'];
-const known = ['html', 'nu', 'css', 'eslint', 'structured-data', 'links', 'lighthouse', 'dependencies'];
-if (engines.some(e => !known.includes(e))) throw new Error('Unknown quality engine');
+const known = new Set(['html', 'nu', 'css', 'eslint', 'structured-data', 'links', 'lighthouse', 'dependencies']);
+if (engines.some(e => !known.has(e))) throw new Error('Unknown quality engine');
 const dir = resolve(process.env.SITE_DIR ?? 'dist');
 const output = resolve(process.env.QUALITY_REPORT_DIR ?? 'quality-reports/latest');
 await mkdir(output, { recursive: true });
@@ -28,7 +29,10 @@ const server = Bun.serve({ hostname: '127.0.0.1', port: 0, async fetch(request) 
   const path = new URL(request.url).pathname;
   let file = resolve(dir, '.' + decodeURIComponent(path));
   if (file !== dir && !file.startsWith(dir + sep)) return new Response('Forbidden', { status: 403 });
-  try { if ((await stat(file)).isDirectory()) file = resolve(file, 'index.html'); return new Response(Bun.file(file)); }
+  try {
+    if ((await stat(file)).isDirectory()) { file = resolve(file, 'index.html'); }
+    return new Response(Bun.file(file));
+  }
   catch { return new Response('Not found', { status: 404 }); }
 } });
 const origin = `http://127.0.0.1:${server.port}`;
@@ -44,7 +48,9 @@ async function record(name: string, findings: Finding[], extra: any = {}) {
   await Bun.write(resolve(output, name + '.json'), JSON.stringify({ findings, ...extra }, null, 2));
   const ratcheted = ['html', 'nu', 'css', 'eslint'].includes(name);
   if (values['update-baseline'] && ratcheted) nextBaseline.engines[name] = baselineCounts(findings);
-  const newErrors = regressions(findings, ratcheted ? (values['update-baseline'] ? nextBaseline.engines[name] : baseline.engines?.[name] ?? {}) : {});
+  let allowed = {};
+  if (ratcheted) allowed = values['update-baseline'] ? nextBaseline.engines[name] : baseline.engines?.[name] ?? {};
+  const newErrors = regressions(findings, allowed);
   summary.engines[name] = { errors: findings.filter(f => f.level === 'error').length, warnings: findings.filter(f => f.level === 'warning').length, regressions: newErrors, baselineApplied: ratcheted };
   console.log(`${name}: ${summary.engines[name].errors} findings, ${newErrors.length} new/blocking groups, ${summary.engines[name].warnings} warnings`);
 }
@@ -64,6 +70,7 @@ try {
         await record(engine, report.messages.map((m: any) => ({ file: fileLabel(m.url ?? ''), rule: m.type, message: m.message, level: m.type === 'error' ? 'error' : 'warning' })), { version: report.version });
       } else if (engine === 'css') {
         const result = await stylelint.lint({ files: ['src/styles/**/*.scss'], configFile: '.quality/stylelint.cjs', customSyntax: 'postcss-scss', allowEmptyInput: false });
+        assertStylelintCompleted(result.results);
         const findings: Finding[] = [];
         // Astro containers are linted by ESLint; only pass actual SCSS to Stylelint.
         for (const resultFile of result.results) for (const m of resultFile.warnings) findings.push({ file: fileLabel(resultFile.source), rule: m.rule, message: m.text, level: m.severity === 'error' ? 'error' : 'warning' });
@@ -89,7 +96,7 @@ try {
         await record(engine, findings);
       } else if (engine === 'links') {
         const urls = new Set<string>(); for (let i = 0; i < files.length; i++) for (const url of extractLinks(await Bun.file(files[i]).text(), origin + pages[i].path)) urls.add(url);
-        await Bun.write(resolve(output, 'urls.txt'), [...urls].sort().join('\n'));
+        await Bun.write(resolve(output, 'urls.txt'), [...urls].sort((a, b) => a.localeCompare(b, 'en')).join('\n'));
         const result = await command(engine, [resolve('.tools/quality/lychee'), '--format', 'json', '--no-progress', '--max-concurrency', '4', '--timeout', '20', '--max-retries', '2', '--include-fragments=anchor-only', '--output', resolve(output, 'links-raw.json'), resolve(output, 'urls.txt')]);
         if (![0, 2].includes(result.code)) throw new Error(`lychee scanner error ${result.code}`);
         const report = await Bun.file(resolve(output, 'links-raw.json')).json();
@@ -101,8 +108,8 @@ try {
         base.ci.collect.url = ['/', '/about/', '/better-python-logging/', '/rust-dev/'].map(path => origin + path);
         base.ci.upload.outputDir = resolve(output, 'lighthouse');
         const config = resolve(output, 'lighthouserc.json'); await Bun.write(config, JSON.stringify(base));
-        const result = await command(engine, [process.execPath, '--bun', 'node_modules/@lhci/cli/src/cli.js', 'autorun', `--config=${config}`]);
-        const assertions = await Bun.file('.lighthouseci/assertion-results.json').json();
+        const { result, assertions } = await runWithFreshAssertions(resolve('.lighthouseci/assertion-results.json'),
+          () => command(engine, [process.execPath, '--bun', 'node_modules/@lhci/cli/src/cli.js', 'autorun', `--config=${config}`]));
         const failures = assertions.filter((r: any) => r.passed === false);
         if (result.code && !failures.some((r: any) => r.level === 'error')) throw new Error(`Lighthouse runtime error ${result.code}`);
         await record(engine, failures.map((r: any) => ({ file: r.url, rule: r.auditId, message: `${r.operator}: expected ${r.expected}, actual ${r.actual}`, level: r.level === 'error' ? 'error' : 'warning' })));
@@ -122,4 +129,6 @@ summary.finishedAt = new Date().toISOString();
 await Bun.write(resolve(output, 'summary.json'), JSON.stringify(summary, null, 2));
 if (values['update-baseline'] && !summary.technicalErrors.length) await Bun.write(baselineFile, JSON.stringify(nextBaseline, null, 2) + '\n');
 console.log(`Quality reports: ${output}`);
-process.exitCode = summary.technicalErrors.length ? 1 : Object.values(summary.engines).some((e: any) => e.regressions.length) ? 2 : 0;
+if (summary.technicalErrors.length) process.exitCode = 1;
+else if (Object.values(summary.engines).some((e: any) => e.regressions.length)) process.exitCode = 2;
+else process.exitCode = 0;

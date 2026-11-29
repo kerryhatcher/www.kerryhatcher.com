@@ -1,6 +1,6 @@
 /** IBM's contrast parser cannot interpret modern CSS colors. Resolve only their
  * computed color values through the browser's sRGB canvas, preserving appearance. */
-export async function resolveModernColors(page: any): Promise<number> {
+export function resolveModernColors(page: any): Promise<number> {
   return page.evaluate(() => {
     const canvas = document.createElement('canvas');
     canvas.width = canvas.height = 1;

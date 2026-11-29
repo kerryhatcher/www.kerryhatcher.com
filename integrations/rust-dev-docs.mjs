@@ -31,6 +31,9 @@ function makeDocsAccessible(dir) {
     if (entry.isDirectory()) makeDocsAccessible(path);
     else if (entry.name.endsWith('.html')) {
       const html = readFileSync(path, 'utf8')
+        // Mermaid's dark edge labels otherwise render at 4.43:1 contrast.
+        // A hosting override keeps diagram source and upstream files unchanged.
+        .replace('</head>', '<style data-hosted-docs-contrast>html[data-theme=dark] .mermaid .labelBkg, html[data-theme=dark] .mermaid .edgeLabel, html[data-theme=dark] .mermaid .edgeLabel p { color: #eee !important; background-color: #222 !important; }</style></head>')
         .replace(/<aside\b(?![^>]*\baria-label=)([^>]*class="[^"]*right-sidebar-container[^"]*"[^>]*)>/g, '<aside aria-label="On this page"$1>')
         .replace(/<(pre|table)(?=[\s>])(?![^>]*\btabindex=)/g, '<$1 tabindex="0"')
         .replace(/<button\b[^>]*data-open-modal[^>]*>[\s\S]*?<\/button>/g, button =>
@@ -65,7 +68,7 @@ function submoduleHead(repoDir) {
     return '';
   }
 }
-const stamp = (base, site, rev) => `${base} ${site} ${rev} accessibility-v1\n`;
+const stamp = (base, site, rev) => `${base} ${site} ${rev} accessibility-v2\n`;
 const cacheIsCurrent = (root, base, site, rev) =>
   existsSync(`${root}/${MARKER}`) && readFileSync(`${root}/${MARKER}`, 'utf8') === stamp(base, site, rev);
 

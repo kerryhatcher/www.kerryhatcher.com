@@ -14,7 +14,7 @@ for (const { colorScheme, width } of [
     await page.setViewportSize({ width, height: 900 });
     test.setTimeout(240000);
     await page.emulateMedia({ colorScheme, reducedMotion: 'reduce' });
-    await page.route('**/*', route => new URL(route.request().url()).origin === ORIGIN ? route.continue() : route.abort());
+    await page.route('**/*', route => new URL(route.request().url()).origin === new URL(ORIGIN).origin ? route.continue() : route.abort());
     const failures: unknown[] = [];
     for (const path of routes) {
       await page.goto(path);
@@ -43,7 +43,7 @@ test('keyboard skip navigation moves focus into main and exposes focused content
 test('every built page reflows with WCAG text spacing at 320px', async ({ page }) => {
   test.setTimeout(120000);
   await page.setViewportSize({ width: 320, height: 874 });
-  await page.route('**/*', route => new URL(route.request().url()).origin === ORIGIN ? route.continue() : route.abort());
+  await page.route('**/*', route => new URL(route.request().url()).origin === new URL(ORIGIN).origin ? route.continue() : route.abort());
   for (const path of routes) {
     await page.goto(path);
     await page.addStyleTag({ content: '* { line-height: 1.5 !important; letter-spacing: .12em !important; word-spacing: .16em !important; } p { margin-bottom: 2em !important; }' });

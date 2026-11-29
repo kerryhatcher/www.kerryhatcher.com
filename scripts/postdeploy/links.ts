@@ -13,6 +13,6 @@ for (const path of manifest.paths) {
     for (const link of extractLinks(await response.text(), response.url)) urls.add(link);
   } catch (error) { failures.push({ url, error: String(error) }); }
 }
-await Bun.write('postdeploy-reports/lychee/urls.txt', [...urls].sort().join('\n') + '\n');
+await Bun.write('postdeploy-reports/lychee/urls.txt', [...urls].sort((a, b) => a.localeCompare(b, 'en')).join('\n') + '\n');
 await Bun.write('postdeploy-reports/lychee/collection.json', JSON.stringify({ pages: manifest.paths.length, urls: urls.size, failures }, null, 2));
 if (failures.length) throw new Error(`Could not collect ${failures.length} production pages; see collection.json`);

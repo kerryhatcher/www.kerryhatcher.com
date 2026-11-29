@@ -60,5 +60,8 @@
   "overrides": {
     "cheerio": "1.2.0",
     "validator": "13.15.35"
+  },
+  "patchedDependencies": {
+    "web-auto-extractor@1.0.17": "patches/web-auto-extractor@1.0.17.patch"
   }
 }

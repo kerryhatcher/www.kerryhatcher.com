@@ -10,7 +10,7 @@ bun run quality:test
 bun run quality
 ```
 
-`quality:setup` downloads SHA-256 verified, version-pinned lychee and OSV binaries into the ignored `.tools/quality/` directory. It also installs a separate, locked TypeScript 6 ESLint runtime under `.quality/lint/`; the application keeps TypeScript 7. Java runs the Nu checker JAR shipped in `vnu-jar`. Do not enable its downloader postinstall. On a fresh Linux machine, Playwright may require system browser libraries (`bunx playwright install --with-deps chromium`); this can require administrator access.
+`quality:setup` downloads SHA-256 verified, version-pinned lychee and OSV binaries into the ignored `.tools/quality/` directory. It also installs a separate, locked TypeScript 6 ESLint runtime under `.quality/lint/`; the application keeps TypeScript 7. Java runs the Nu checker JAR shipped in `vnu-jar`. The committed Bun patch for `web-auto-extractor@1.0.17` adapts its old Cheerio calls to the security-pinned Cheerio API, including CommonJS interop on Bun 1.4.5. Frozen installs apply it automatically. Do not enable the Nu downloader postinstall. On a fresh Linux machine, Playwright may require system browser libraries (`bunx playwright install --with-deps chromium`); this can require administrator access.
 
 `bun run quality` builds and runs every quality engine. After a build, use `bun run quality:scan --engine html --engine nu` (or another engine) to narrow a check. `bun run check` installs the local tools, builds, runs quality checks, then the existing accessibility and Playwright suites; a failed stage stops that command. Internet access is expected for external links, OSV advisory data, and resources loaded by Lighthouse.
 

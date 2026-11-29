@@ -17,7 +17,7 @@ bun --bun node_modules/playwright/cli.js install chromium
 
 Bun blocks IBM's telemetry postinstall by default; do not enable it with `bun pm trust`. Runtime metrics are disabled as well. `.puppeteerrc.cjs` disables Puppeteer’s extra browser download. Both browser drivers reuse Playwright's installed Chromium, so there is no separate Puppeteer browser download to prepare.
 
-Dependencies, the pinned documentation submodule, and browser binaries must be present before disconnected builds. `bun run build` builds the documentation and runs its frozen dependency installation; prepare those dependencies while connected. Scanning an existing `dist/` does not install dependencies or contact package registries.
+Dependencies, the pinned documentation submodule, and browser binaries must be present before disconnected builds. `bun run build` builds the documentation and runs its frozen dependency installation; prepare those dependencies while connected. For a disconnected build, run `SKIP_DOCS_SUBMODULE_UPDATE=1 bun run a11y` to skip fetching submodule updates. Scanning an existing `dist/` does not install dependencies or contact package registries.
 
 ## Commands
 

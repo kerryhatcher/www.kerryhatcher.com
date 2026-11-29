@@ -103,7 +103,7 @@ try {
       console.log(`Scanning ${label}`);
       try {
         const response = await page.goto(origin + entry.path, { waitUntil: 'load', timeout: 30000 });
-        if (!response || response.status() !== 200) throw new Error(`Unexpected HTTP ${response?.status()}`);
+        if (response?.status() !== 200) throw new Error(`Unexpected HTTP ${response?.status()}`);
         if (engines.includes('axe')) {
           try {
             const scan = await new AxeBuilder({ page }).withTags(axeTags).analyze();
@@ -144,7 +144,7 @@ try {
               return request.abort();
             });
             await pp.goto(origin + entry.path, { waitUntil: 'load', timeout: 30000 });
-            const scan = await pa11y(origin + entry.path, { browser: puppeteerBrowser, page: pp, ignoreUrl: true, runners: ['htmlcs'], standard: 'WCAG2AA', includeWarnings: true, includeNotices: true, timeout: 60000 });
+            const scan = await pa11y(origin + entry.path, { browser: puppeteerBrowser, page: pp, ignoreUrl: true, viewport: { width: profile.width, height: profile.height }, runners: ['htmlcs'], standard: 'WCAG2AA', includeWarnings: true, includeNotices: true, timeout: 60000 });
             results.pa11y.push({ path: entry.path, profile: profile.name,
               violations: scan.issues.filter((item: any) => item.type === 'error'),
               needsReview: scan.issues.filter((item: any) => item.type !== 'error'),
@@ -171,11 +171,13 @@ const summary = {
   policy: { axeTags, ibm: ibmPolicy, pa11y: { runner: 'htmlcs', standard: 'WCAG2AA' } },
   pages: pages.map(page => page.path), skippedRedirects: inventory.filter(page => page.redirect), profiles: selectedProfiles,
   engines: Object.fromEntries(engines.map(engine => [engine, { scans: results[engine].length, violations: results[engine].reduce((n, scan) => n + scan.violations.length, 0), needsReview: results[engine].reduce((n, scan) => n + scan.needsReview.length, 0), excludedExternalFrameFindings: results[engine].reduce((n, scan) => n + (scan.excludedExternalFrames?.length ?? 0), 0) }])),
-  errors, network: { namespaceIsolated: process.env.A11Y_NETWORK_ISOLATED === '1', interfaces: Object.keys(networkInterfaces()), externalBrowserRequestsBlocked: [...blockedBrowserRequests].sort(), unexpectedHostRequestsBlocked: [...blockedHostRequests].sort() },
+  errors, network: { namespaceIsolated: process.env.A11Y_NETWORK_ISOLATED === '1', interfaces: Object.keys(networkInterfaces()), externalBrowserRequestsBlocked: [...blockedBrowserRequests].sort((a, b) => a.localeCompare(b, 'en')), unexpectedHostRequestsBlocked: [...blockedHostRequests].sort((a, b) => a.localeCompare(b, 'en')) },
 };
 for (const engine of engines) await writeFile(resolve(reportDir, `${engine}.json`), JSON.stringify(results[engine], null, 2));
 await writeFile(resolve(reportDir, 'summary.json'), JSON.stringify(summary, null, 2));
 console.log(JSON.stringify(summary.engines, null, 2));
 console.log(`Reports: ${reportDir}`);
 if (errors.length) console.error(errors);
-process.exitCode = errors.length ? 1 : Object.values(summary.engines).some(result => result.violations > 0) ? 2 : 0;
+if (errors.length) process.exitCode = 1;
+else if (Object.values(summary.engines).some(result => result.violations > 0)) process.exitCode = 2;
+else process.exitCode = 0;

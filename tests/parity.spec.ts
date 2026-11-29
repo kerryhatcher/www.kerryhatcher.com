@@ -35,7 +35,7 @@ const sections: Record<string, (f: PageFacts) => unknown> = {
 for (const route of routes) {
   test(`parity ${route}`, async ({ page }) => {
     // Keep third-party image error handlers and embeds deterministic.
-    await page.route('**/*', route => new URL(route.request().url()).origin === ORIGIN ? route.continue() : route.abort());
+    await page.route('**/*', route => new URL(route.request().url()).origin === new URL(ORIGIN).origin ? route.continue() : route.abort());
     const response = await page.goto(route);
     expect(response?.status()).toBe(200);
 

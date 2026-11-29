@@ -42,7 +42,7 @@ const browser = await chromium.launch();
 const context = await browser.newContext({ reducedMotion: 'reduce', baseURL: ORIGIN });
 const page = await context.newPage();
 // Match parity tests: third-party embeds and image error handlers must be deterministic.
-await page.route('**/*', route => new URL(route.request().url()).origin === ORIGIN ? route.continue() : route.abort());
+await page.route('**/*', route => new URL(route.request().url()).origin === new URL(ORIGIN).origin ? route.continue() : route.abort());
 
 const pages: Record<string, unknown> = {};
 const redirects: Record<string, { target: string; canonical: string | null; robots: string | null }> = {};
