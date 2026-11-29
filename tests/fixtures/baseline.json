@@ -30,8 +30,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -49,7 +49,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -341,9 +341,9 @@
      "table": 0,
      "pre": 0,
      "code": 0,
-     "ul": 0,
+     "ul": 1,
      "ol": 1,
-     "li": 4,
+     "li": 16,
      "blockquote": 0,
      "proseElements": 0,
      "shellElements": 168
@@ -367,12 +367,12 @@
      "4:span",
      "4:span[aria-hidden]",
      "4:span",
-     "2:div.post-feed[role=list]",
-     "3:article.post-card.post-card--featured.reveal[data-reveal,role=listitem]",
+     "2:ul.post-feed[role=list]",
+     "3:li.post-card.post-card--featured.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h3.post-card__title",
      "6:span.post-card__dek",
@@ -380,11 +380,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.post-card--large.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.post-card--large.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h3.post-card__title",
      "6:span.post-card__dek",
@@ -392,22 +392,22 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.post-card--large.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.post-card--large.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:h3.post-card__title",
      "6:span.post-card__dek",
      "6:span.post-card__meta",
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h3.post-card__title",
      "6:span.post-card__dek",
@@ -415,88 +415,88 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:h3.post-card__title",
      "6:span.post-card__dek",
      "6:span.post-card__meta",
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:h3.post-card__title",
      "6:span.post-card__dek",
      "6:span.post-card__meta",
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:h3.post-card__title",
      "6:span.post-card__dek",
      "6:span.post-card__meta",
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:h3.post-card__title",
      "6:span.post-card__dek",
      "6:span.post-card__meta",
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:h3.post-card__title",
      "6:span.post-card__dek",
      "6:span.post-card__meta",
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:h3.post-card__title",
      "6:span.post-card__dek",
      "6:span.post-card__meta",
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:h3.post-card__title",
      "6:span.post-card__dek",
      "6:span.post-card__meta",
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:h3.post-card__title",
      "6:span.post-card__dek",
      "6:span.post-card__meta",
@@ -553,8 +553,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -571,7 +571,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -765,7 +765,9 @@
     "article:published_time": "2025-03-22T09:42:39-05:00",
     "twitter:card": "summary_large_image",
     "twitter:title": "A successful beginning, not an end",
-    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/03/blog_cover.png"
+    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/03/blog_cover.png",
+    "og:image:alt": "A silhouetted person raises a fist against the sunset",
+    "twitter:image:alt": "A silhouetted person raises a fist against the sunset"
    },
    "alternates": [
     {
@@ -775,8 +777,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -800,7 +802,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -925,7 +927,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/blog_cover.png",
       "srcset": null,
-      "alt": "A successful beginning, not an end",
+      "alt": "A silhouetted person raises a fist against the sunset",
       "width": "1920",
       "height": "1080",
       "loading": "eager",
@@ -934,7 +936,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/576A1459-2.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Board members gathered at the meeting table",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -943,7 +945,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/IMG_7859-2.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Meeting notes listing approved personnel changes and receipt of the fiscal year 2024 audited financial statements; the article describes these actions",
       "width": "1073",
       "height": "640",
       "loading": "lazy",
@@ -952,7 +954,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/576A1458-2.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Attendees seated at the school board meeting",
       "width": "3418",
       "height": "2279",
       "loading": "lazy",
@@ -1015,7 +1017,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/IMG_7888.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Printed meeting documents on a table",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -1024,7 +1026,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/IMG_7889.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Hands pointing at a map spread across a table",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -1095,10 +1097,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "a6968be340a98fe031c7dfb6adbd5dcf34f65fb3"
+     "e4a7b224dcc47e0f759ed095a7ad257441eefd1e"
     ],
     "proseLengths": [
-     13275
+     13625
     ]
    }
   },
@@ -1131,8 +1133,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -1150,7 +1152,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -1301,8 +1303,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -1326,7 +1328,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -1404,7 +1406,7 @@
      },
      {
       "text": "check out this link",
-      "href": "https://github.com/kerryhatcher/kerryhatcher.github.io/tree/master/examples/better-python-logging?ref=kerryhatcher.com"
+      "href": "https://github.com/kerryhatcher/www.kerryhatcher.com/tree/afe656b93af70d064abb31de9e7f481c32c3448f/examples/better-python-logging"
      },
      {
       "text": "Loguru",
@@ -1420,7 +1422,7 @@
      },
      {
       "text": "Watchtower",
-      "href": "https://watchtower.readthedocs.io/en/latest/?ref=kerryhatcher.com"
+      "href": "https://kislyuk.github.io/watchtower/"
      },
      {
       "text": "AWS account which is free to setup and many services have free tiers of use",
@@ -1448,7 +1450,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/image.png",
       "srcset": null,
-      "alt": "",
+      "alt": "Loguru: Python logging made stupidly simple",
       "width": "507",
       "height": "150",
       "loading": "lazy",
@@ -1457,7 +1459,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/image-1.png",
       "srcset": null,
-      "alt": "",
+      "alt": "Example Loguru output with timestamps, severity levels, and log messages in aligned columns",
       "width": "1421",
       "height": "922",
       "loading": "lazy",
@@ -1513,10 +1515,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "e50012c400eba2a91ea42c1fa3a9e2ac881ae524"
+     "9363527165ed47a52f4fedf2c597dcb99bde6097"
     ],
     "proseLengths": [
-     12543
+     12660
     ]
    }
   },
@@ -1542,7 +1544,9 @@
     "article:published_time": "2025-06-09T12:52:26-05:00",
     "twitter:card": "summary_large_image",
     "twitter:title": "Better Schools, Brighter Futures: Literacy special edition",
-    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/06/576A4855.jpg"
+    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/06/576A4855.jpg",
+    "og:image:alt": "A student seated in the audience at Meet Me At The Mall",
+    "twitter:image:alt": "A student seated in the audience at Meet Me At The Mall"
    },
    "alternates": [
     {
@@ -1552,8 +1556,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -1577,7 +1581,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -1667,11 +1671,11 @@
      },
      {
       "text": "NAEP Nations Report Card - The NAEP Reading Achievement Levels by GradeNAEP Nations Report Card - The NAEP Reading Achievement Levels by GradeThe NAEP Reading Achievement Levels by Grade",
-      "href": "https://nces.ed.gov/nationsreportcard/reading/achieve.aspx?ref=kerryhatcher.com#2009_grade4"
+      "href": "https://www.nagb.gov/naep/reading.html"
      },
      {
       "text": "Literacy Statistics 2024- 2025 (Where we are now)The capacity to read and write, commonly known as literacy, stands out as a pivotal determinant in shaping an individual’s career trajectory. Individuals with literacy skills have access to a broad spectrum of career possibilities, including highly skilled and well-paying positions. Conversely, those lacking literacy face severely restricted options, with even entry-level, low-skilled jobs posing challenges to secure.Globally, the overall literacy rate stands at a commendable level. For individuNational Literacyingridhaynesphd",
-      "href": "https://www.thenationalliteracyinstitute.com/post/literacy-statistics-2024-2025-where-we-are-now?ref=kerryhatcher.com"
+      "href": "https://web.archive.org/web/20250610181554/https://www.thenationalliteracyinstitute.com/post/literacy-statistics-2024-2025-where-we-are-now"
      },
      {
       "text": "NAEP Reading: Reading ResultsResults from the 2024 NAEP reading assessment at grades 4 and 8The Nation's Report Card",
@@ -1762,7 +1766,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/06/576A4855.jpg",
       "srcset": null,
-      "alt": "Better Schools, Brighter Futures: Literacy special edition",
+      "alt": "A student seated in the audience at Meet Me At The Mall",
       "width": "2000",
       "height": "1333",
       "loading": "eager",
@@ -2319,10 +2323,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "6118d3dfea55ce38484f63a6262bcda242166d73"
+     "55292e94ccca66f0ac3b7ab2866bc03bcbfb1fc4"
     ],
     "proseLengths": [
-     36943
+     36899
     ]
    }
   },
@@ -2358,8 +2362,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -2383,7 +2387,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -2448,7 +2452,7 @@
      {
       "src": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDJ8fHNvZnR3YXJlJTIwY29kZXxlbnwwfHx8fDE3NDk1NzQ1NzB8MA&ixlib=rb-4.1.0&q=80&w=2000",
       "srcset": null,
-      "alt": "C#.net Check if user is in Active Directory Group",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -2541,8 +2545,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -2566,7 +2570,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -2675,7 +2679,7 @@
      {
       "src": "https://images.unsplash.com/photo-1539109523166-85417acfcdb7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDIxfHxjb3BpbG90fGVufDB8fHx8MTc1Njc2OTUzMHww&ixlib=rb-4.1.0&q=80&w=2000",
       "srcset": null,
-      "alt": "Coding with AI - Episode 2: Supercharging Your Python Workflow with GitHub Copilot + Ruff",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -2782,10 +2786,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "53c7bac513791681f64d93b2d449b0f00ff26b1a"
+     "842c0f571054ba532d749fb4957acb3f970fcaf1"
     ],
     "proseLengths": [
-     7856
+     7879
     ]
    }
   },
@@ -2821,8 +2825,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -2846,7 +2850,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -2939,7 +2943,7 @@
      {
       "src": "https://images.unsplash.com/photo-1591439657848-9f4b9ce436b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDE0fHx2cyUyMGNvZGV8ZW58MHx8fHwxNzU2NzY4ODAxfDA&ixlib=rb-4.1.0&q=80&w=2000",
       "srcset": null,
-      "alt": "Coding with AI - Episode 1: How Real‑Time Collaboration Transforms Your Workflow",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -3026,7 +3030,9 @@
     "article:published_time": "2025-03-07T07:00:00-06:00",
     "twitter:card": "summary_large_image",
     "twitter:title": "The Crossover Ceremony",
-    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/03/576A1378.jpeg"
+    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/03/576A1378.jpeg",
+    "og:image:alt": "A Scout in uniform at the crossover ceremony",
+    "twitter:image:alt": "A Scout in uniform at the crossover ceremony"
    },
    "alternates": [
     {
@@ -3036,8 +3042,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -3061,7 +3067,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -3174,7 +3180,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/576A1378.jpeg",
       "srcset": null,
-      "alt": "The Crossover Ceremony",
+      "alt": "A Scout in uniform at the crossover ceremony",
       "width": "2000",
       "height": "1125",
       "loading": "eager",
@@ -3183,7 +3189,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/576A0627.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A Scout leader speaking at the crossover ceremony",
       "width": "3648",
       "height": "5472",
       "loading": "lazy",
@@ -3309,7 +3315,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/576A0658.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A Scout smiling at the ceremony microphone",
       "width": "5211",
       "height": "3474",
       "loading": "lazy",
@@ -3336,7 +3342,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/576A1219-1.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A Scout speaking before the assembled audience",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -3533,10 +3539,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "50c19fbb95bee3916a570b69d029ef6d93d0bea0"
+     "65699c32bb0ba579d27ffde3205c2a70ef50171e"
     ],
     "proseLengths": [
-     15419
+     15556
     ]
    }
   },
@@ -3572,8 +3578,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -3597,7 +3603,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -3686,7 +3692,7 @@
      {
       "src": "https://images.unsplash.com/photo-1588405719861-864d10162c57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDR8fERldGVybWluZWQlMjB8ZW58MHx8fHwxNzQzMjUwNDA0fDA&ixlib=rb-4.0.3&q=80&w=2000",
       "srcset": null,
-      "alt": "Delayed, But Determined",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -3695,7 +3701,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/IMG_8515.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Hands holding stones marked with words of encouragement",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -3751,10 +3757,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "72efa0cca37901fa0347aca12a9b315648183cd1"
+     "aac9f653ab124139e4b07d21a5b0283ae8c4dcc9"
     ],
     "proseLengths": [
-     4772
+     4827
     ]
    }
   },
@@ -3780,7 +3786,9 @@
     "article:published_time": "2025-06-13T11:35:47-05:00",
     "twitter:card": "summary_large_image",
     "twitter:title": "Digital Privacy and Freedoms Are Under Threat",
-    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/06/Infographic---Understanding-U.S.-First-Amendment-Rights-Today-6-.png"
+    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/06/Infographic---Understanding-U.S.-First-Amendment-Rights-Today-6-.png",
+    "og:image:alt": "Protect encryption: a padlock flanked by two keys",
+    "twitter:image:alt": "Protect encryption: a padlock flanked by two keys"
    },
    "alternates": [
     {
@@ -3790,8 +3798,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -3815,7 +3823,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -4088,7 +4096,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/06/Infographic---Understanding-U.S.-First-Amendment-Rights-Today-6-.png",
       "srcset": null,
-      "alt": "Digital Privacy and Freedoms Are Under Threat",
+      "alt": "Protect encryption: a padlock flanked by two keys",
       "width": "1200",
       "height": "500",
       "loading": "eager",
@@ -4133,7 +4141,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/06/image-3.png",
       "srcset": null,
-      "alt": "",
+      "alt": "News headline: U.S. Wiretap Systems Targeted in China-Linked Hack; AT&T and Verizon are among the broadband providers affected",
       "width": "605",
       "height": "292",
       "loading": "lazy",
@@ -4142,7 +4150,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/06/flyd-mT7lXZPjk7U-unsplash.jpg",
       "srcset": null,
-      "alt": "",
+      "alt": "A padlock resting on a computer keyboard",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -4151,7 +4159,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/06/Infographic---Understanding-U.S.-First-Amendment-Rights-Today-2-.png",
       "srcset": null,
-      "alt": "",
+      "alt": "A lock symbol over a historical photograph of a crowd",
       "width": "1200",
       "height": "500",
       "loading": "lazy",
@@ -4250,7 +4258,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/06/Infographic---Understanding-U.S.-First-Amendment-Rights-Today-5-.png",
       "srcset": null,
-      "alt": "",
+      "alt": "Amnesty International: Encryption, a matter of human rights",
       "width": "1200",
       "height": "500",
       "loading": "lazy",
@@ -4259,7 +4267,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/06/image-4.png",
       "srcset": null,
-      "alt": "",
+      "alt": "Congress.gov page for S.1829, the STOP CSAM Act of 2025; the bill is linked in the article",
       "width": "1222",
       "height": "464",
       "loading": "lazy",
@@ -4313,7 +4321,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/06/Infographic---Understanding-U.S.-First-Amendment-Rights-Today-3-.png",
       "srcset": null,
-      "alt": "",
+      "alt": "United Nations report: Report on encryption, anonymity, and the human rights framework, May 2015",
       "width": "1200",
       "height": "500",
       "loading": "lazy",
@@ -4322,7 +4330,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/06/Infographic---Understanding-U.S.-First-Amendment-Rights-Today-4-.png",
       "srcset": null,
-      "alt": "",
+      "alt": "Electronic Frontier Foundation: Anonymity and Encryption, contributed to the United Nations special rapporteur report on freedom of expression",
       "width": "1200",
       "height": "500",
       "loading": "lazy",
@@ -4331,7 +4339,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/06/image-2.png",
       "srcset": null,
-      "alt": "",
+      "alt": "The Need for Democratization of Digital Security Solutions to Ensure the Right to Freedom of Expression; joint submission by the Citizen Lab and partner organizations, February 10, 2015",
       "width": "755",
       "height": "354",
       "loading": "lazy",
@@ -4427,10 +4435,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "7b472cb52e6600f4f127c9630391f13dbe6946a0"
+     "00a9c54735d8854d8aa4a2f489d8cdb1896f2fe4"
     ],
     "proseLengths": [
-     39656
+     40451
     ]
    }
   },
@@ -4463,8 +4471,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -4482,7 +4490,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -4610,7 +4618,9 @@
     "article:published_time": "2025-06-11T10:36:14-05:00",
     "twitter:card": "summary_large_image",
     "twitter:title": "Empty Chairs and Big Decisions: Why the Final BCSD Budget Hearing Matters",
-    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/06/576A7070.jpeg"
+    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/06/576A7070.jpeg",
+    "og:image:alt": "A school board meeting with a presentation projected behind the board members",
+    "twitter:image:alt": "A school board meeting with a presentation projected behind the board members"
    },
    "alternates": [
     {
@@ -4620,8 +4630,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -4645,7 +4655,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -4778,7 +4788,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/06/576A7070.jpeg",
       "srcset": null,
-      "alt": "Empty Chairs and Big Decisions: Why the Final BCSD Budget Hearing Matters",
+      "alt": "A school board meeting with a presentation projected behind the board members",
       "width": "2000",
       "height": "1125",
       "loading": "eager",
@@ -4787,7 +4797,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/06/505442614_10107558623295583_1077107393502548906_n-1.jpg",
       "srcset": null,
-      "alt": "",
+      "alt": "Rows of mostly empty chairs facing the school board meeting table",
       "width": "2048",
       "height": "1152",
       "loading": "lazy",
@@ -4832,7 +4842,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/06/576A7067.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A speaker addresses the school board at the budget hearing",
       "width": "4135",
       "height": "2326",
       "loading": "lazy",
@@ -4943,10 +4953,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "580d3e5a911d4e48c35f65bbbba6915eda3eee96"
+     "ea3d49cca144697addce2267339d80de42a96fa3"
     ],
     "proseLengths": [
-     12723
+     12846
     ]
    }
   },
@@ -4982,8 +4992,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -5007,7 +5017,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -5109,7 +5119,7 @@
      },
      {
       "text": "it’s not paranoid to be concerned",
-      "href": "https://www.aclu.org/issues/privacy-technology/surveillance-technologies/stingray-tracking-devices-whos-got-them?ref=kerryhatcher.com"
+      "href": "https://www.aclu.org/issues/privacy-technology/surveillance-technologies/stingray-tracking-devices"
      },
      {
       "text": "and used against you, even if you are innocent",
@@ -5125,11 +5135,11 @@
      },
      {
       "text": "security issues of email",
-      "href": "https://kerryhatcher.ghost.io/its-time-to-switch-to-a-new-email-provider/?ref=kerryhatcher.com"
+      "href": "/its-time-to-switch-to-a-new-email-provider/"
      },
      {
       "text": "Subscriber identification module (SIM) swapping",
-      "href": "https://www.consumer.ftc.gov/blog/2019/10/sim-swap-scams-how-protect-yourself?ref=kerryhatcher.com"
+      "href": "https://web.archive.org/web/20240304151517/https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself"
      },
      {
       "text": "several",
@@ -5180,7 +5190,7 @@
      {
       "src": "https://images.unsplash.com/photo-1606606767399-01e271823a2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDZ8fG1hdHJpeHxlbnwwfHx8fDE3NDEzNzYwMDd8MA&ixlib=rb-4.0.3&q=80&w=2000",
       "srcset": null,
-      "alt": "Encrypt your calls and messages on your smartphone",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -5189,7 +5199,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/sim.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A phone beside its removed SIM card and SIM tray",
       "width": "2000",
       "height": "1457",
       "loading": "lazy",
@@ -5198,7 +5208,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/signal-1.png",
       "srcset": null,
-      "alt": "",
+      "alt": "Signal logo",
       "width": "1200",
       "height": "630",
       "loading": "lazy",
@@ -5273,10 +5283,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "53ba9989a20b76c4fc5b692f406aff91d710ac69"
+     "a7833bb3b6c2b8f198a1f67bb1395f93f1b748f5"
     ],
     "proseLengths": [
-     8681
+     8684
     ]
    }
   },
@@ -5312,8 +5322,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -5337,7 +5347,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -5402,7 +5412,7 @@
      {
       "src": "https://images.unsplash.com/photo-1512236258305-32fb110fdb01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDQxfHxlbWFpbHxlbnwwfHx8fDE3NDk1NzUxODN8MA&ixlib=rb-4.1.0&q=80&w=2000",
       "srcset": null,
-      "alt": "Exchange 2013 | Enable all users' mailboxes and add all users to distribution group",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -5499,8 +5509,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -5524,7 +5534,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -5593,7 +5603,7 @@
      {
       "src": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGxpbnV4fGVufDB8fHx8MTc0OTU3MzI0Nnww&ixlib=rb-4.1.0&q=80&w=2000",
       "srcset": null,
-      "alt": "Format and Mount EBS in Ubuntu",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -5686,8 +5696,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -5711,7 +5721,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -5780,14 +5790,6 @@
     "text": "MARCH 13, 2025 • 2 MIN READ Gear Review: Focusrite Scarlet Solo Photo by gaspi the artist / Unsplash Over the years, especially since 2020, I’ve struggled to find a reliable audio setup for online meetings. The most reliable was for a while my Bose Quite Comfort headphones but they had the same drawback as other wireless solutions: battery life. On the other hand, some “gaming“ headsets that were USB wouldn’t have the battery issue, but rather they would fall apart with extended daily professional use. TL;DR: For years now my Focusrite Scarlett Solo has worked fantastically. Highly recommended if you are looking for an great single microphone input device. Works great with Linux, MacOS, and Windows Very portable USB C works with phones and tablets as well Direct monitor provides a bit of your voice back into headphones, preventing unintentional shouting Very affordable for its feature set Some background Having some experience in the professional audio/video world I knew that the quality of that equipment would last probably until retirement. So I started looking around and settled on a professional broadcast headset from audio-technica. I'll probably do a separate review on that so be sure to check back later. The challenge was that headset uses XLR for the microphone and 1/4 inch phone connection for the headphones. Most standard computers, including mine, don't come equipped with those I/O options. The solution Enter the Focusrite Scarlett Solo USB audio interface. Utilizing common professional audio connectors, it's compatible with a wide array of professional audio devices. This setup offers flexibility: you can connect a boom mic, a shotgun mic, or even route the output of an audio mixer to capture multiple microphones or instruments. If a microphone fails (as my expensive Blue Yeti did), you don't have to replace the entire setup—just the mic. Photos of my Focusrite on my desk. Yes the plastic cover is still on, no I won't take it off. Works with Linux My personal computers are all PopOS Linux and this little box works great out of the box. Nothing to mess about with, just plug and play. There are even utilities that let you update the firmware from Linux. It's then just as simple and moving the USB cable over to my Mac for work use. Conclusion The Focusrite Scarlett Solo has proven to be a reliable and versatile solution for my audio needs across various platforms. Its compatibility, portability, and affordability make it a standout choice for anyone seeking a robust single-microphone input device. Kerry · March 2025 Aa Toggle reader-friendly font ← Back to writing",
     "links": [
      {
-      "text": "gaspi the artist",
-      "href": "https://unsplash.com/@gaspitheartist?utm_source=ghost&utm_medium=referral&utm_campaign=api-credit"
-     },
-     {
-      "text": "Unsplash",
-      "href": "https://unsplash.com/?utm_source=ghost&utm_medium=referral&utm_campaign=api-credit"
-     },
-     {
       "text": "on a professional broadcast headset from audio-technica",
       "href": "https://www.audio-technica.com/en-us/headphones/type/broadcast-headsets/bphs1?ref=kerryhatcher.com"
      },
@@ -5820,7 +5822,7 @@
      {
       "src": "https://images.unsplash.com/photo-1671103176160-6e15bf3806f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDJ8fEZvY3Vzcml0ZXxlbnwwfHx8fDE3NDE3MDQ3MjF8MA&ixlib=rb-4.0.3&q=80&w=2000",
       "srcset": null,
-      "alt": "Gear Review: Focusrite Scarlet Solo",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -5858,7 +5860,7 @@
      "li": 5,
      "blockquote": 0,
      "proseElements": 39,
-     "shellElements": 25
+     "shellElements": 23
     },
     "outline": [
      "0:main[id=main]",
@@ -5875,11 +5877,9 @@
      "3:img",
      "3:figcaption",
      "4:span",
-     "4:a",
-     "5:span",
      "4:span",
-     "4:a",
-     "5:span",
+     "4:span",
+     "4:span",
      "2:.prose",
      "2:footer.post__footer.reveal[data-reveal]",
      "3:p.post__sign",
@@ -5919,7 +5919,9 @@
     "article:published_time": "2025-04-01T17:25:53-05:00",
     "twitter:card": "summary_large_image",
     "twitter:title": "Gear review: System76 Pangolin 12",
-    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/04/pang12.webp"
+    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/04/pang12.webp",
+    "og:image:alt": "System76 Pangolin laptop with the System76 logo on its screen",
+    "twitter:image:alt": "System76 Pangolin laptop with the System76 logo on its screen"
    },
    "alternates": [
     {
@@ -5929,8 +5931,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -5954,7 +5956,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -6035,7 +6037,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/pang12.webp",
       "srcset": null,
-      "alt": "Gear review: System76 Pangolin 12",
+      "alt": "System76 Pangolin laptop with the System76 logo on its screen",
       "width": "1234",
       "height": "812",
       "loading": "eager",
@@ -6044,7 +6046,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/IMG_8672.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "System76 Pangolin laptop open on a lap inside a vehicle",
       "width": "5653",
       "height": "3180",
       "loading": "lazy",
@@ -6053,7 +6055,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/IMG_8673.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "The laptop lid covered with stickers, including System76 and Linux logos",
       "width": "5335",
       "height": "4001",
       "loading": "lazy",
@@ -6103,10 +6105,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "3a38de8ca57bf4add8b8114c89952f4fa23b00d9"
+     "654312d134596333af0bbbb3ab29ca9c797eb471"
     ],
     "proseLengths": [
-     6623
+     6750
     ]
    }
   },
@@ -6132,7 +6134,9 @@
     "article:published_time": "2025-03-29T17:00:45-05:00",
     "twitter:card": "summary_large_image",
     "twitter:title": "Patriot 25",
-    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/03/IMG_8519-1.jpeg"
+    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/03/IMG_8519-1.jpeg",
+    "og:image:alt": "A soldier searches through rubble during a disaster-response exercise",
+    "twitter:image:alt": "A soldier searches through rubble during a disaster-response exercise"
    },
    "alternates": [
     {
@@ -6142,8 +6146,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -6167,7 +6171,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -6292,7 +6296,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/IMG_8519-1.jpeg",
       "srcset": null,
-      "alt": "Patriot 25",
+      "alt": "A soldier searches through rubble during a disaster-response exercise",
       "width": "1500",
       "height": "998",
       "loading": "eager",
@@ -6301,7 +6305,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/IMG_7930-1.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Kerry Hatcher wearing a helmet, goggles, and respirator at the disaster training site",
       "width": "3538",
       "height": "1990",
       "loading": "lazy",
@@ -6310,7 +6314,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/8977059035427053224.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Uniformed personnel watch a Chinook helicopter approach",
       "width": "1437",
       "height": "808",
       "loading": "lazy",
@@ -6319,7 +6323,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/IMG_7898.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Aerial view of the disaster-response training grounds",
       "width": "4032",
       "height": "3024",
       "loading": "lazy",
@@ -6328,7 +6332,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/IMG_8042.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Guardian Centers overview with an aerial site photograph and training scenes; the facility hosts the disaster-response exercise described below",
       "width": "2041",
       "height": "1061",
       "loading": "lazy",
@@ -6337,7 +6341,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/IMG_8518.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Soldiers wearing helmets, eye protection, and respirators during the exercise",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -6427,7 +6431,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/576A1612.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Responders treat a person lying on a stretcher during a training scenario",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -6517,7 +6521,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/IMG_8054-1.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A school bus tilted into a ditch at the disaster training grounds",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -6607,7 +6611,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/576A3037.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A damaged aircraft propeller among training-site wreckage",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -6697,7 +6701,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/576A2634-2.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A mail slot in a door at the training site",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -6787,7 +6791,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/576A3216.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Responders practice a water rescue using a floating stretcher",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -6877,7 +6881,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/IMG_8046.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Utility workers and soldiers beside a response truck and damaged power lines",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -6886,7 +6890,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/S1000004.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Responders practice a rope rescue in a rock-lined pit",
       "width": "7677",
       "height": "4318",
       "loading": "lazy",
@@ -7021,7 +7025,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/576A3530.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Soldiers work together to secure a casualty on a stretcher",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -7228,7 +7232,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/image-8.png",
       "srcset": null,
-      "alt": "",
+      "alt": "Georgia State Defense Force website showing its crest, mission statement, and training photographs",
       "width": "1237",
       "height": "779",
       "loading": "lazy",
@@ -7280,10 +7284,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "81b5148fcfb8ed8bc4e778fc853bd4caf76e9260"
+     "514921070400862adb6e41314f572c0328916c59"
     ],
     "proseLengths": [
-     41517
+     42513
     ]
    }
   },
@@ -7309,7 +7313,9 @@
     "article:published_time": "2025-12-11T15:00:45-06:00",
     "twitter:card": "summary_large_image",
     "twitter:title": "I’m Running for the Bibb County Board of Education",
-    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/2025/12/vote_hatcher.png"
+    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/2025/12/vote_hatcher.png",
+    "og:image:alt": "Vote Kerry Hatcher, Bibb School Board",
+    "twitter:image:alt": "Vote Kerry Hatcher, Bibb School Board"
    },
    "alternates": [
     {
@@ -7319,8 +7325,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -7344,7 +7350,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -7445,7 +7451,7 @@
      {
       "src": "/assets/images/remote/hatchdata/2025/12/vote_hatcher.png",
       "srcset": null,
-      "alt": "I’m Running for the Bibb County Board of Education",
+      "alt": "Vote Kerry Hatcher, Bibb School Board",
       "width": "2000",
       "height": "1125",
       "loading": "eager",
@@ -7454,7 +7460,7 @@
      {
       "src": "/assets/images/remote/hatchdata/2025/12/image-1.png",
       "srcset": null,
-      "alt": "",
+      "alt": "Vote Kerry Hatcher, Bibb School Board",
       "width": "1000",
       "height": "563",
       "loading": "lazy",
@@ -7499,10 +7505,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "84f017b16f88eced9a9992359322fa7fa320723e"
+     "249430a8e11d78cdc3ad6c5d278a2e63d44963d1"
     ],
     "proseLengths": [
-     5760
+     5797
     ]
    }
   },
@@ -7528,7 +7534,9 @@
     "article:published_time": "2025-04-20T13:17:00-05:00",
     "twitter:card": "summary_large_image",
     "twitter:title": "(In pictures) A day of action and art in downtown Macon",
-    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/04/576A5283.jpeg"
+    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/04/576A5283.jpeg",
+    "og:image:alt": "A participant painting at an outdoor art event",
+    "twitter:image:alt": "A participant painting at an outdoor art event"
    },
    "alternates": [
     {
@@ -7538,8 +7546,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -7563,7 +7571,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -7624,7 +7632,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/576A5283.jpeg",
       "srcset": null,
-      "alt": "(In pictures) A day of action and art in downtown Macon",
+      "alt": "A participant painting at an outdoor art event",
       "width": "2000",
       "height": "1334",
       "loading": "eager",
@@ -7889,8 +7897,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -7914,7 +7922,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -7991,7 +7999,7 @@
      {
       "src": "https://images.unsplash.com/photo-1598439210625-5067c578f3f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fHBlbmd1aW58ZW58MHx8fHwxNzQ5NTc1NDkzfDA&ixlib=rb-4.1.0&q=80&w=2000",
       "srcset": null,
-      "alt": "Install Git 1.8 on RHEL 6",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -8076,7 +8084,9 @@
     "article:published_time": "2025-06-04T06:30:40-05:00",
     "twitter:card": "summary_large_image",
     "twitter:title": "Introducing the Better Schools, Brighter Futures Series: Learning from Schools that Beat the Odds",
-    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/06/576A6578.jpg"
+    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/06/576A6578.jpg",
+    "og:image:alt": "A smiling child outdoors",
+    "twitter:image:alt": "A smiling child outdoors"
    },
    "alternates": [
     {
@@ -8086,8 +8096,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -8111,7 +8121,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -8188,7 +8198,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/06/576A6578.jpg",
       "srcset": null,
-      "alt": "Introducing the Better Schools, Brighter Futures Series: Learning from Schools that Beat the Odds",
+      "alt": "A smiling child outdoors",
       "width": "2000",
       "height": "1125",
       "loading": "eager",
@@ -8197,7 +8207,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/06/576A5813-2.jpg",
       "srcset": null,
-      "alt": "",
+      "alt": "Children playing together on a playground",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -8206,7 +8216,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/06/4-20250203_1103-1.jpg",
       "srcset": null,
-      "alt": "",
+      "alt": "Three children standing together outdoors",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -8255,10 +8265,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "da63b565c976555ed5ce0e2774f042e944452bb5"
+     "e7c6b3606fb4d8ba3a7fd6843df2424d22752bba"
     ],
     "proseLengths": [
-     14234
+     14348
     ]
    }
   },
@@ -8284,7 +8294,9 @@
     "article:published_time": "2025-05-16T16:27:32-05:00",
     "twitter:card": "summary_large_image",
     "twitter:title": "Investing in Bibb County’s Future",
-    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/05/576A4865-1-.jpg"
+    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/05/576A4865-1-.jpg",
+    "og:image:alt": "A smiling child in a black-and-white portrait",
+    "twitter:image:alt": "A smiling child in a black-and-white portrait"
    },
    "alternates": [
     {
@@ -8294,8 +8306,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -8319,7 +8331,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -8460,7 +8472,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/05/576A4865-1-.jpg",
       "srcset": null,
-      "alt": "Investing in Bibb County's Future",
+      "alt": "A smiling child in a black-and-white portrait",
       "width": "1365",
       "height": "910",
       "loading": "eager",
@@ -8469,7 +8481,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/05/576A3941-2.jpg",
       "srcset": null,
-      "alt": "",
+      "alt": "A smiling child outdoors",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -8514,7 +8526,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/05/576A9396.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Three children standing together outdoors",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -8523,7 +8535,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/05/jgtIAUmcYeLVGVX-fullsize-1-.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Petition: Support a raise for Bibb County teachers and a responsible millage increase. Sign petition at Change.org",
       "width": "1080",
       "height": "1080",
       "loading": "lazy",
@@ -8532,7 +8544,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/05/IMG_4813_jpg.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A young child playing on playground equipment",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -8588,10 +8600,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "3a88d5e4a113648a07978a1079a67d6e0f8c90f5"
+     "62915a514302f50af5f536bc22bcd68799f26626"
     ],
     "proseLengths": [
-     15343
+     15569
     ]
    }
   },
@@ -8617,7 +8629,9 @@
     "article:published_time": "2020-05-10T23:00:00-05:00",
     "twitter:card": "summary_large_image",
     "twitter:title": "It’s time to switch to a new email provider.",
-    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/03/protonmail-corporate-door.jpg"
+    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/03/protonmail-corporate-door.jpg",
+    "og:image:alt": "ProtonMail branding on a secure doorway",
+    "twitter:image:alt": "ProtonMail branding on a secure doorway"
    },
    "alternates": [
     {
@@ -8627,8 +8641,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -8652,7 +8666,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -8797,7 +8811,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/protonmail-corporate-door.jpg",
       "srcset": null,
-      "alt": "It's time to switch to a new email provider.",
+      "alt": "ProtonMail branding on a secure doorway",
       "width": "1920",
       "height": "1024",
       "loading": "eager",
@@ -8806,7 +8820,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/homepage.jpg",
       "srcset": null,
-      "alt": "",
+      "alt": "ProtonMail homepage advertising secure email hosted in Switzerland",
       "width": "1920",
       "height": "1016",
       "loading": "lazy",
@@ -8815,7 +8829,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/secured-by-protonmail-purple.png",
       "srcset": null,
-      "alt": "",
+      "alt": "Secured by ProtonMail",
       "width": "441",
       "height": "126",
       "loading": "lazy",
@@ -8824,7 +8838,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/column-message.jpg",
       "srcset": null,
-      "alt": "",
+      "alt": "ProtonMail desktop inbox with folders, message list, and an open message in three columns",
       "width": "1366",
       "height": "768",
       "loading": "lazy",
@@ -8833,7 +8847,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/protonmail-shot-girl.jpg",
       "srcset": null,
-      "alt": "",
+      "alt": "A person using ProtonMail on a laptop",
       "width": "2000",
       "height": "1333",
       "loading": "lazy",
@@ -8842,7 +8856,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/protonmail-shot-decrypt.jpg",
       "srcset": null,
-      "alt": "",
+      "alt": "A password prompt for an encrypted email on a phone",
       "width": "2000",
       "height": "1379",
       "loading": "lazy",
@@ -8851,7 +8865,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/inbox.jpg",
       "srcset": null,
-      "alt": "",
+      "alt": "ProtonMail mobile inbox showing a list of messages",
       "width": "1080",
       "height": "1920",
       "loading": "lazy",
@@ -8860,7 +8874,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/image-5.png",
       "srcset": null,
-      "alt": "",
+      "alt": "ProtonMail plan comparison: Free, Plus, Professional, and Visionary; historical pricing from the time of this article",
       "width": "1232",
       "height": "796",
       "loading": "lazy",
@@ -8869,7 +8883,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/protonvpn-wallpaper-7.jpg",
       "srcset": null,
-      "alt": "",
+      "alt": "ProtonVPN: Secure Internet Anywhere",
       "width": "1920",
       "height": "1080",
       "loading": "lazy",
@@ -8878,7 +8892,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/image-1-1.png",
       "srcset": null,
-      "alt": "",
+      "alt": "Tor Browser logo",
       "width": "330",
       "height": "67",
       "loading": "lazy",
@@ -8927,10 +8941,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "a15b5a5c60c9c5e513173d17aa03b97ad212524e"
+     "d234f062c83576092ed0c4008f841b460561f53a"
     ],
     "proseLengths": [
-     9565
+     10047
     ]
    }
   },
@@ -8966,8 +8980,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -8991,7 +9005,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -9072,7 +9086,7 @@
      {
       "src": "https://images.unsplash.com/photo-1544986581-efac024faf62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGJ1dGxlcnxlbnwwfHx8fDE3NDk1NzM1MDd8MA&ixlib=rb-4.1.0&q=80&w=2000",
       "srcset": null,
-      "alt": "Jenkins (Hudson) on Ubuntu 10.04 LTS",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -9165,8 +9179,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -9190,7 +9204,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -9339,7 +9353,7 @@
      {
       "src": "https://images.unsplash.com/photo-1558981359-219d6364c9c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDExfHxtb3RvcmN5Y2xlfGVufDB8fHx8MTc0MTYxNTUwNHww&ixlib=rb-4.0.3&q=80&w=2000",
       "srcset": null,
-      "alt": "Make your internet faster and safer for free",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -9375,7 +9389,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/cf-logo-h-rgb.png",
       "srcset": null,
-      "alt": "",
+      "alt": "Cloudflare logo",
       "width": "1088",
       "height": "156",
       "loading": "lazy",
@@ -9431,10 +9445,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "df0364cfe4fbb3c38a92725e610d4721ab347c19"
+     "0262a39fb6579ca3b04ff6959c388c49e9d27ba4"
     ],
     "proseLengths": [
-     8423
+     8438
     ]
    }
   },
@@ -9460,7 +9474,9 @@
     "article:published_time": "2025-05-29T13:25:13-05:00",
     "twitter:card": "summary_large_image",
     "twitter:title": "Make Your Voice Heard on the FY2026 Budget",
-    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/05/576A6483.jpeg"
+    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/05/576A6483.jpeg",
+    "og:image:alt": "School board members seated behind the meeting table",
+    "twitter:image:alt": "School board members seated behind the meeting table"
    },
    "alternates": [
     {
@@ -9470,8 +9486,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -9495,7 +9511,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -9648,7 +9664,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/05/576A6483.jpeg",
       "srcset": null,
-      "alt": "Make Your Voice Heard on the FY2026 Budget",
+      "alt": "School board members seated behind the meeting table",
       "width": "2000",
       "height": "1333",
       "loading": "eager",
@@ -9666,7 +9682,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/05/576A6442.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A speaker addresses the seated school board from the lectern",
       "width": "5012",
       "height": "2819",
       "loading": "lazy",
@@ -9781,10 +9797,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "54d39eb1d46975d13c1719a1c1725d310f9ecec4"
+     "783e1012618cc0fc3848159d0fa2d09c57443f2a"
     ],
     "proseLengths": [
-     42771
+     42897
     ]
    }
   },
@@ -9810,7 +9826,9 @@
     "article:published_time": "2025-04-09T15:04:09-05:00",
     "twitter:card": "summary_large_image",
     "twitter:title": "Meet me at the mall",
-    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/04/576A5084-1.jpeg"
+    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/04/576A5084-1.jpeg",
+    "og:image:alt": "Students playing percussion instruments at the school event",
+    "twitter:image:alt": "Students playing percussion instruments at the school event"
    },
    "alternates": [
     {
@@ -9820,8 +9838,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -9845,7 +9863,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -9910,7 +9928,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/576A5084-1.jpeg",
       "srcset": null,
-      "alt": "Meet me at the mall",
+      "alt": "Students playing percussion instruments at the school event",
       "width": "2000",
       "height": "1125",
       "loading": "eager",
@@ -9919,7 +9937,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/576A4817.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A speaker on stage in front of large Macon letters",
       "width": "2739",
       "height": "1826",
       "loading": "lazy",
@@ -9928,7 +9946,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/576A4855.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A student seated among the audience at Meet Me At The Mall",
       "width": "5472",
       "height": "3648",
       "loading": "lazy",
@@ -10027,7 +10045,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/576A4994.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Three participants in matching red shirts at the school event",
       "width": "3648",
       "height": "5472",
       "loading": "lazy",
@@ -10036,7 +10054,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/576A4755.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "An exhibitor talking with a child at an activity table",
       "width": "3355",
       "height": "5033",
       "loading": "lazy",
@@ -10045,7 +10063,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/576A4805-1.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Students in military-style dress uniforms at the event",
       "width": "2558",
       "height": "1705",
       "loading": "lazy",
@@ -10216,7 +10234,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/576A4717.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A child holds a handmade craft at an activity station",
       "width": "3091",
       "height": "4637",
       "loading": "lazy",
@@ -10225,7 +10243,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/576A4699.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A child examining materials at a school activity table",
       "width": "5472",
       "height": "3648",
       "loading": "lazy",
@@ -10234,7 +10252,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/576A5126.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Two uniformed participants smiling at the event",
       "width": "3079",
       "height": "4619",
       "loading": "lazy",
@@ -10361,10 +10379,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "48d7f32151fee6b3cf91eef61aa8bc74b49bd1ed"
+     "46ddbd67aa455d0fbb6bbbb14320bfbebac12194"
     ],
     "proseLengths": [
-     13659
+     14090
     ]
    }
   },
@@ -10400,8 +10418,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -10425,7 +10443,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -10498,7 +10516,7 @@
      {
       "src": "https://images.unsplash.com/photo-1484662020986-75935d2ebc66?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDJ8fGhhcmRkcml2ZXxlbnwwfHx8fDE3NDk1NzQ3NjR8MA&ixlib=rb-4.1.0&q=80&w=2000",
       "srcset": null,
-      "alt": "Mounting Network Drives with C#.net",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -10581,7 +10599,9 @@
     "article:published_time": "2025-04-02T10:39:21-05:00",
     "twitter:card": "summary_large_image",
     "twitter:title": "Museum of Aviation",
-    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/04/6A52A948-D280-492E-A7DD-A77681E40A51.jpeg"
+    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/04/6A52A948-D280-492E-A7DD-A77681E40A51.jpeg",
+    "og:image:alt": "An aircraft displayed outdoors at the Museum of Aviation",
+    "twitter:image:alt": "An aircraft displayed outdoors at the Museum of Aviation"
    },
    "alternates": [
     {
@@ -10591,8 +10611,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -10616,7 +10636,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -10785,7 +10805,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/6A52A948-D280-492E-A7DD-A77681E40A51.jpeg",
       "srcset": null,
-      "alt": "Museum of Aviation",
+      "alt": "An aircraft displayed outdoors at the Museum of Aviation",
       "width": "2000",
       "height": "1125",
       "loading": "eager",
@@ -10812,7 +10832,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/IMG_0017.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Aircraft displayed inside a Museum of Aviation hangar",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -11019,7 +11039,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/576A4285.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A vintage propeller aircraft with an exposed radial engine",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -11028,7 +11048,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/576A4292.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "An aircraft viewed from above its nose",
       "width": "3648",
       "height": "5472",
       "loading": "lazy",
@@ -11037,7 +11057,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/576A4415.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A fighter jet with swept wings and red nose markings",
       "width": "5472",
       "height": "3648",
       "loading": "lazy",
@@ -11046,7 +11066,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/576A4405.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A U.S. Air Force jet with its cockpit canopy open",
       "width": "5472",
       "height": "3648",
       "loading": "lazy",
@@ -11055,7 +11075,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/IMG_1967-1.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A long-winged aircraft displayed above the museum floor",
       "width": "2583",
       "height": "1453",
       "loading": "lazy",
@@ -11064,7 +11084,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/IMG_1968-1.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "An SR-71 Blackbird on display",
       "width": "2911",
       "height": "1637",
       "loading": "lazy",
@@ -11073,7 +11093,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/576A4323.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A four-engine propeller aircraft in the museum hangar",
       "width": "5472",
       "height": "3648",
       "loading": "lazy",
@@ -11082,7 +11102,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/576A4322-2.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A propeller aircraft with a yellow nose and German markings",
       "width": "5472",
       "height": "3648",
       "loading": "lazy",
@@ -11091,7 +11111,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/576A4394-1.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "The glass nose of a bomber on display",
       "width": "3648",
       "height": "5472",
       "loading": "lazy",
@@ -11100,7 +11120,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/IMG_8748.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Children and an adult making a giant soap bubble at a museum activity",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -11109,7 +11129,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/576A4453.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "A child sitting in an aircraft cockpit, mouth open in excitement",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -11244,7 +11264,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/IMG_1960.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "Museum exhibit: WASP Flying Uniform",
       "width": "3024",
       "height": "4032",
       "loading": "lazy",
@@ -11317,10 +11337,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "8a3f08841cf608738d96a27c5e40a5ca896cc248"
+     "9ceb0694451c760534301e88831fee9e9cc8ff53"
     ],
     "proseLengths": [
-     26829
+     27512
     ]
    }
   },
@@ -11356,8 +11376,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -11381,7 +11401,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -11474,7 +11494,7 @@
      {
       "src": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDR8fG5ldHdvcmt8ZW58MHx8fHwxNzQ5NTc0MzMwfDA&ixlib=rb-4.1.0&q=80&w=2000",
       "srcset": null,
-      "alt": "Networking 101 | Document everything",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -11492,7 +11512,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/06/IMG_0731.JPG",
       "srcset": null,
-      "alt": "",
+      "alt": "A tangle of blue network cables hanging from equipment racks",
       "width": null,
       "height": null,
       "loading": "lazy",
@@ -11547,10 +11567,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "be6d12957190f5ba053c09dea5b9cf2c980a6588"
+     "ac4b711e19ad8d134b9a916fecbe104168d2c21f"
     ],
     "proseLengths": [
-     3400
+     3460
     ]
    }
   },
@@ -11576,7 +11596,9 @@
     "article:published_time": "2025-06-14T15:11:04-05:00",
     "twitter:card": "summary_large_image",
     "twitter:title": "No Kings Protest",
-    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/06/576A7079.jpeg"
+    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/06/576A7079.jpeg",
+    "og:image:alt": "A speaker addresses an outdoor crowd",
+    "twitter:image:alt": "A speaker addresses an outdoor crowd"
    },
    "alternates": [
     {
@@ -11586,8 +11608,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -11611,7 +11633,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -11668,7 +11690,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/06/576A7079.jpeg",
       "srcset": null,
-      "alt": "No Kings Protest",
+      "alt": "A speaker addresses an outdoor crowd",
       "width": "2000",
       "height": "2000",
       "loading": "eager",
@@ -11827,8 +11849,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -11852,7 +11874,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -12081,10 +12103,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "6ae98cc9c284c77ecd9c4020e8a89a87ce164585"
+     "3c7312ffa94fe83331c4989fbe6d40c0cd5fc994"
     ],
     "proseLengths": [
-     13893
+     13897
     ]
    }
   },
@@ -12117,8 +12139,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -12135,7 +12157,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -12418,9 +12440,9 @@
      "table": 0,
      "pre": 0,
      "code": 0,
-     "ul": 0,
+     "ul": 1,
      "ol": 1,
-     "li": 4,
+     "li": 16,
      "blockquote": 0,
      "proseElements": 0,
      "shellElements": 168
@@ -12435,12 +12457,12 @@
      "4:span",
      "4:span[aria-hidden]",
      "4:span",
-     "2:div.post-feed[role=list]",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "2:ul.post-feed[role=list]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -12448,22 +12470,22 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
      "6:span.post-card__meta",
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -12471,11 +12493,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -12483,11 +12505,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -12495,22 +12517,22 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
      "6:span.post-card__meta",
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -12518,22 +12540,22 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
      "6:span.post-card__meta",
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -12541,11 +12563,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -12553,11 +12575,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -12565,11 +12587,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -12629,8 +12651,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -12647,7 +12669,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -12930,9 +12952,9 @@
      "table": 0,
      "pre": 0,
      "code": 0,
-     "ul": 0,
+     "ul": 1,
      "ol": 1,
-     "li": 4,
+     "li": 16,
      "blockquote": 0,
      "proseElements": 0,
      "shellElements": 170
@@ -12947,12 +12969,12 @@
      "4:span",
      "4:span[aria-hidden]",
      "4:span",
-     "2:div.post-feed[role=list]",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "2:ul.post-feed[role=list]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -12960,22 +12982,22 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
      "6:span.post-card__meta",
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -12983,11 +13005,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -12995,11 +13017,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -13007,11 +13029,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -13019,11 +13041,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -13031,11 +13053,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -13043,11 +13065,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -13055,11 +13077,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -13067,11 +13089,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -13079,11 +13101,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -13143,8 +13165,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -13161,7 +13183,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -13355,9 +13377,9 @@
      "table": 0,
      "pre": 0,
      "code": 0,
-     "ul": 0,
+     "ul": 1,
      "ol": 1,
-     "li": 4,
+     "li": 11,
      "blockquote": 0,
      "proseElements": 0,
      "shellElements": 108
@@ -13372,12 +13394,12 @@
      "4:span",
      "4:span[aria-hidden]",
      "4:span",
-     "2:div.post-feed[role=list]",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "2:ul.post-feed[role=list]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -13385,11 +13407,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -13397,11 +13419,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -13409,11 +13431,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -13421,11 +13443,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -13433,11 +13455,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -13445,11 +13467,11 @@
      "7:time",
      "7:span[aria-hidden]",
      "7:span",
-     "3:article.post-card.reveal[data-reveal,role=listitem]",
+     "3:li.post-card.reveal[data-reveal]",
      "4:a.post-card__link",
      "5:span.post-card__image",
      "6:img",
-     "5:span.post-card__body",
+     "5:div.post-card__body",
      "6:span.post-card__kicker",
      "6:h2.post-card__title",
      "6:span.post-card__dek",
@@ -13506,8 +13528,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -13525,7 +13547,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -13641,8 +13663,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -13660,7 +13682,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -13853,8 +13875,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -13878,7 +13900,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -14007,7 +14029,7 @@
      {
       "src": "https://images.unsplash.com/photo-1668366021035-866b30921581?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDcyfHxvbGQlMjBzY2hvb2wlMjByb29tfGVufDB8fHx8MTc2NDY0MDA2M3ww&ixlib=rb-4.1.0&q=80&w=2000",
       "srcset": null,
-      "alt": "Restoring State Funding, For State Mandated Costs",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -14101,8 +14123,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -14126,7 +14148,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -14287,7 +14309,7 @@
      {
       "src": "https://images.unsplash.com/photo-1484557052118-f32bd25b45b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDIwfHxzZXJ2ZXJ8ZW58MHx8fHwxNzQxNjE1MzgzfDA&ixlib=rb-4.0.3&q=80&w=2000",
       "srcset": null,
-      "alt": "Save money, protect your site with a CDN",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -14341,7 +14363,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/cloudflare.png",
       "srcset": null,
-      "alt": "",
+      "alt": "Cloudflare dashboard caching settings, including caching level and browser cache expiration; the article explains the caching choices",
       "width": "1905",
       "height": "1155",
       "loading": "lazy",
@@ -14350,7 +14372,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/cloudflare2.png",
       "srcset": null,
-      "alt": "",
+      "alt": "Cloudflare dashboard network settings, including HTTP/2, HTTP/3, and IPv6 options",
       "width": "1891",
       "height": "1173",
       "loading": "lazy",
@@ -14407,10 +14429,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "cdeb503045d0f2c3ce5150cb16c0e2cdcf0bd222"
+     "61f6d590390fdc8886b98fbae35b9ec11b6722b5"
     ],
     "proseLengths": [
-     13902
+     14116
     ]
    }
   },
@@ -14446,8 +14468,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -14471,7 +14493,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -14536,7 +14558,7 @@
      {
       "src": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fHNlcnZlciUyMHJhY2t8ZW58MHx8fHwxNzQ5NTczMDY2fDA&ixlib=rb-4.1.0&q=80&w=2000",
       "srcset": null,
-      "alt": "SSH to AWS, Quick and dirty",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -14619,7 +14641,9 @@
     "article:published_time": "2020-05-18T23:00:00-05:00",
     "twitter:card": "summary_large_image",
     "twitter:title": "State of Play, Gaming on Linux in the roaring 20’s",
-    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/03/photo-1517784229726-7b866d820438.jpeg"
+    "twitter:image": "https://www.kerryhatcher.com/assets/images/remote/hatchdata/images/2025/03/photo-1517784229726-7b866d820438.jpeg",
+    "og:image:alt": "Penguins standing together on a rocky shore",
+    "twitter:image:alt": "Penguins standing together on a rocky shore"
    },
    "alternates": [
     {
@@ -14629,8 +14653,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -14654,7 +14678,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -14796,7 +14820,7 @@
      },
      {
       "text": "better Linux compatibility",
-      "href": "https://www.cedega.com/2017/10/14/vulkan-graphics-api/?ref=kerryhatcher.com"
+      "href": "https://github.khronos.org/Vulkan-Site/guide/latest/what_is_vulkan.html"
      },
      {
       "text": "WINE project",
@@ -14891,7 +14915,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/photo-1517784229726-7b866d820438.jpeg",
       "srcset": null,
-      "alt": "State of Play, Gaming on Linux in the roaring 20's",
+      "alt": "Penguins standing together on a rocky shore",
       "width": "2000",
       "height": "1393",
       "loading": "eager",
@@ -15000,10 +15024,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "356072688be845c1c6a54cf3aee7fa507e44e0a5"
+     "cc6421d1bd6b9178827a4d654cb60a9286ca9d7e"
     ],
     "proseLengths": [
-     12957
+     12953
     ]
    }
   },
@@ -15039,8 +15063,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -15064,7 +15088,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -15173,7 +15197,7 @@
      {
       "src": "https://images.unsplash.com/photo-1567089586033-2b3c13ad500b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDQ0fHx3YWl0aW5nfGVufDB8fHx8MTc0NDc2OTIxNXww&ixlib=rb-4.0.3&q=80&w=2000",
       "srcset": null,
-      "alt": "Still Waiting: A Transparency Update from Bibb County Schools and the State Superintendent",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -15182,7 +15206,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/04/576A1459-2.jpeg",
       "srcset": null,
-      "alt": "",
+      "alt": "School board members seated together at a meeting table",
       "width": "2000",
       "height": "1125",
       "loading": "lazy",
@@ -15237,10 +15261,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "e437dd53f0144d87204df20c4653575e6b926de9"
+     "4bfb9e4f0b682ac898b138eb866187dc04de3153"
     ],
     "proseLengths": [
-     5249
+     5304
     ]
    }
   },
@@ -15276,8 +15300,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -15301,7 +15325,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -15498,7 +15522,7 @@
      {
       "src": "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDR8fGVtYWlsfGVufDB8fHx8MTc0ODk3NjA4N3ww&ixlib=rb-4.1.0&q=80&w=2000",
       "srcset": null,
-      "alt": "Taking Control of Your Email - Part 1: Choosing a Private Email Provider",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -15644,8 +15668,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -15669,7 +15693,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -15766,14 +15790,6 @@
       "href": "https://unsplash.com/?utm_source=ghost&utm_medium=referral&utm_campaign=api-credit"
      },
      {
-      "text": "David Pupăză",
-      "href": "https://unsplash.com/@davfts?ref=kerryhatcher.com"
-     },
-     {
-      "text": "Unsplash",
-      "href": "https://unsplash.com/?utm_source=ghost&utm_medium=referral&utm_campaign=api-credit"
-     },
-     {
       "text": "Cloudflare’s DNS service is both fast and privacy-conscious",
       "href": "https://www.kerryhatcher.com/make-your-internet-faster-and-safer-for-free/"
      },
@@ -15834,7 +15850,7 @@
      {
       "src": "https://images.unsplash.com/photo-1600267165477-6d4cc741b379?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDIzfHxlbWFpbHxlbnwwfHx8fDE3NDg5NzYwODd8MA&ixlib=rb-4.1.0&q=80&w=2000",
       "srcset": null,
-      "alt": "Taking Control of Your Email - Part 2: Using Your Own Domain for Email",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -15907,7 +15923,7 @@
      "ol": 1,
      "li": 31,
      "blockquote": 0,
-     "proseElements": 280,
+     "proseElements": 278,
      "shellElements": 26
     },
     "outline": [
@@ -15941,10 +15957,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "269f57bd9969a2861239b81b3060c555eb8c9755"
+     "0aa2444b6a1013a666835c044f98c3bc2853067c"
     ],
     "proseLengths": [
-     34497
+     34360
     ]
    }
   },
@@ -15980,8 +15996,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -16005,7 +16021,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -16130,7 +16146,7 @@
      {
       "src": "https://images.unsplash.com/photo-1589216532372-1c2a367900d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDJ8fENvdXJ0fGVufDB8fHx8MTc0NzA3NTgwNnww&ixlib=rb-4.1.0&q=80&w=2000",
       "srcset": null,
-      "alt": "The road ahead",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -16225,8 +16241,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -16250,7 +16266,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -16315,7 +16331,7 @@
      {
       "src": "https://images.unsplash.com/photo-1504422932828-15b2675702c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDV8fHNhbiUyMGZyYW58ZW58MHx8fHwxNzQ5NTc0OTU2fDA&ixlib=rb-4.1.0&q=80&w=2000",
       "srcset": null,
-      "alt": "To The West",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -16417,8 +16433,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -16442,7 +16458,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -16664,10 +16680,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "de6a529a23e41ed4e6b5c93ddb45e0466afa7302"
+     "67084ed4a6a356ced4366b20c2abb56adfa4cbdd"
     ],
     "proseLengths": [
-     15941
+     15949
     ]
    }
   },
@@ -16703,8 +16719,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -16728,7 +16744,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -16829,7 +16845,7 @@
      {
       "src": "https://images.unsplash.com/photo-1591643958857-e6623f63c0e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDl8fHJ1c3R8ZW58MHx8fHwxNzQxNjQwMjMwfDA&ixlib=rb-4.0.3&q=80&w=2000",
       "srcset": null,
-      "alt": "Using Rust to make Python more manageable",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -16838,7 +16854,7 @@
      {
       "src": "/assets/images/remote/hatchdata/images/2025/03/logo-letter.svg",
       "srcset": null,
-      "alt": "",
+      "alt": "uv logo",
       "width": "41",
       "height": "41",
       "loading": "lazy",
@@ -16895,10 +16911,10 @@
      "4:span[aria-hidden]"
     ],
     "proseHashes": [
-     "4ca4c0fe75750834e98c888fe8df278138336fa2"
+     "e1e5ae2aabd1242a101f3cb2d7400c88ead1a7bc"
     ],
     "proseLengths": [
-     3260
+     3267
     ]
    }
   },
@@ -16934,8 +16950,8 @@
     }
    ],
    "stylesheets": [
-    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/assets/css/main.css"
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -16959,7 +16975,7 @@
    ],
    "header": {
     "wordmarkHref": "/",
-    "wordmarkLabel": "Kerry Hatcher, home",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
     "nav": [
      {
       "text": "Home",
@@ -17044,7 +17060,7 @@
      {
       "src": "https://images.unsplash.com/photo-1632594737623-bea601083890?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDR8fHN0YXJ0JTIwbm93fGVufDB8fHx8MTc1MDM3MzQ4Mnww&ixlib=rb-4.1.0&q=80&w=2000",
       "srcset": null,
-      "alt": "Yesterday and Tomorrow",
+      "alt": "",
       "width": null,
       "height": null,
       "loading": "eager",
@@ -17156,7 +17172,7 @@
     "id": "https://www.kerryhatcher.com/trust-then-verify-1-035-reasons-why",
     "published": "2026-02-11T14:41:22-06:00",
     "updated": "2026-02-11T14:41:22-06:00",
-    "contentHash": "de6a529a23e41ed4e6b5c93ddb45e0466afa7302"
+    "contentHash": "b28a9bc2afe111ff34762afb226162c1193ede9d"
    },
    {
     "title": "I’m Running for the Bibb County Board of Education",
@@ -17164,7 +17180,7 @@
     "id": "https://www.kerryhatcher.com/im-running-for-the-bibb-county-board-of-education",
     "published": "2025-12-11T15:00:45-06:00",
     "updated": "2025-12-11T15:00:45-06:00",
-    "contentHash": "84f017b16f88eced9a9992359322fa7fa320723e"
+    "contentHash": "249430a8e11d78cdc3ad6c5d278a2e63d44963d1"
    },
    {
     "title": "Restoring State Funding, For State Mandated Costs",
@@ -17212,7 +17228,7 @@
     "id": "https://www.kerryhatcher.com/digital-privacy-and-freedoms-are-under-threat",
     "published": "2025-06-13T11:35:47-05:00",
     "updated": "2025-06-13T11:35:47-05:00",
-    "contentHash": "7b472cb52e6600f4f127c9630391f13dbe6946a0"
+    "contentHash": "00a9c54735d8854d8aa4a2f489d8cdb1896f2fe4"
    },
    {
     "title": "Empty Chairs and Big Decisions: Why the Final BCSD Budget Hearing Matters",
@@ -17220,7 +17236,7 @@
     "id": "https://www.kerryhatcher.com/empty-chairs-and-big-decisions-why-the-final-bcsd-budget-hearing-matters",
     "published": "2025-06-11T10:36:14-05:00",
     "updated": "2025-06-11T10:36:14-05:00",
-    "contentHash": "580d3e5a911d4e48c35f65bbbba6915eda3eee96"
+    "contentHash": "ea3d49cca144697addce2267339d80de42a96fa3"
    }
   ]
  },

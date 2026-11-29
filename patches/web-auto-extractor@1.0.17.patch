@@ -1,0 +1,70 @@
+diff --git a/node_modules/web-auto-extractor/.bun-tag-efc24289098039a6 b/.bun-tag-efc24289098039a6
+new file mode 100644
+index 0000000000000000000000000000000000000000..e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+diff --git a/dist/index.js b/dist/index.js
+index e14dbdafebdcb4a78408426642fc3731a6001603..a9a5131df35c533be5b00c89e18f442677b60b32 100644
+--- a/dist/index.js
++++ b/dist/index.js
+@@ -13,7 +13,7 @@ exports.default = function () {
+ 
+   var parse = function parse(html, options) {
+     if (!($html && $html.prototype && $html.prototype.cheerio)) {
+-      $html = _cheerio2.default.load(html, options);
++      $html = _cheerio.load(html, options);
+     }
+ 
+     return {
+@@ -32,8 +32,6 @@ exports.default = function () {
+ 
+ var _cheerio = require('cheerio');
+ 
+-var _cheerio2 = _interopRequireDefault(_cheerio);
+-
+ var _metatagParser = require('./parsers/metatag-parser');
+ 
+ var _metatagParser2 = _interopRequireDefault(_metatagParser);
+diff --git a/dist/parsers/jsonld-parser.js b/dist/parsers/jsonld-parser.js
+index cc39e8c36146ce8c2f8216ecc64df30f2956374c..754eb16265a63a540c2aaaba3b27f420d03a0855 100644
+--- a/dist/parsers/jsonld-parser.js
++++ b/dist/parsers/jsonld-parser.js
+@@ -12,7 +12,7 @@ exports.default = function (html) {
+ 
+   $html('script[type="application/ld+json"]').each(function (index, item) {
+     try {
+-      var parsedJSON = JSON.parse((0, _cheerio2.default)(item).text());
++      var parsedJSON = JSON.parse($html(item).text());
+       if (!Array.isArray(parsedJSON)) {
+         parsedJSON = [parsedJSON];
+       }
+@@ -31,8 +31,3 @@ exports.default = function (html) {
+ 
+ var _utils = require('./utils');
+ 
+-var _cheerio = require('cheerio');
+-
+-var _cheerio2 = _interopRequireDefault(_cheerio);
+-
+-function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
+\ No newline at end of file
+diff --git a/dist/parsers/utils.js b/dist/parsers/utils.js
+index bd50ebbe87de4d709da955823f78756f4efa36d7..d042b23345376a7b63e781d291a5a68c2d93bed4 100644
+--- a/dist/parsers/utils.js
++++ b/dist/parsers/utils.js
+@@ -7,15 +7,11 @@ exports.getCheerioObject = getCheerioObject;
+ 
+ var _cheerio = require('cheerio');
+ 
+-var _cheerio2 = _interopRequireDefault(_cheerio);
+-
+-function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
+-
+ function getCheerioObject(html) {
+   var $html = void 0;
+   if (typeof html === 'string') {
+-    $html = _cheerio2.default.load(html, { xmlMode: true });
+-  } else if ((0, _cheerio2.default)(html).cheerio) {
++    $html = _cheerio.load(html, { xmlMode: true });
++  } else if (typeof html === 'function' && html.prototype && html.prototype.cheerio) {
+     $html = html;
+   } else {
+     throw new Error('Invalid argument: pass valid html string or cheerio object');

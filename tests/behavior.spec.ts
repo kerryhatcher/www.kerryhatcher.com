@@ -175,7 +175,7 @@ test.describe('chrome', () => {
   test('wordmark links home and is labelled', async ({ page }) => {
     await page.goto('/about/');
     const wm = page.locator('.site-header .wordmark');
-    await expect(wm).toHaveAttribute('aria-label', 'Kerry Hatcher, home');
+    await expect(wm).toHaveAttribute('aria-label', 'K·H Kerry Hatcher, home');
     await wm.click();
     await expect(page).toHaveURL('/');
   });

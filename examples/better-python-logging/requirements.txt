@@ -1,0 +1,2 @@
+loguru==0.8.0
+watchtower==3.4.0

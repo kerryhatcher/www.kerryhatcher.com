@@ -20,3 +20,15 @@ _site/
 
 # Pixel baselines are local-only (12MB); generate with `bun run test:update-screenshots`
 tests/__screenshots__/
+
+# Local accessibility scanner evidence
+accessibility-reports/
+
+# Release audit manifests and reports
+.postdeploy/
+postdeploy-reports/
+.lighthouseci/
+.tools/
+
+# Local quality audit evidence
+quality-reports/

@@ -19,7 +19,7 @@ const { seo, layout = 'default', currentUrl } = Astro.props;
   <body class={`layout-${layout}`}>
     <a class="skip-link" href="#main">Skip to content</a>
     <Header currentUrl={currentUrl} />
-    <main id="main">
+    <main id="main" tabindex="-1">
       <slot />
     </main>
     <Footer />
