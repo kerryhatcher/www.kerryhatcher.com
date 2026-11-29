@@ -222,6 +222,9 @@ A small brushed-silver square (2rem) carrying `K·H` in Menlo, followed by the t
 - **Image at rest:** `filter: saturate(0.92)` — the post feed reads slightly desaturated; hover restores full color.
 - **Responsive:** 960px collapses to 2-up; 600px to 1-up with 16:9 hero images and 6px radius.
 
+### Docs List
+The `/docs/` index (`.doc-list`) is a plain stack inside the page measure: display-font title in `accent-2` (accent on hover), `ink-soft` description, then mono `ink-muted` path and source-repo lines, separated by `rule` hairlines. Entries come from `src/lib/docs.ts`; no cards or shadows.
+
 ### Tag Labels
 - **Style:** inline `<li>` items in Menlo 0.78rem, uppercase, 0.06em tracking, Silver Ink Muted. No border, no padding, no pill chrome.
 - **Separator:** a centered mid-dot (`·`) in Strong Rule color sits between adjacent items via `li + li::before`, keeping the row legible at low contrast.
