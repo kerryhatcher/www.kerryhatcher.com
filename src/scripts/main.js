@@ -32,6 +32,17 @@
   /* ---------- Sticky header scrim ---------- */
   const header = document.querySelector('[data-site-header]');
   if (header) {
+    const measureHeader = () => root.style.setProperty('--header-height', `${header.getBoundingClientRect().height}px`);
+    measureHeader();
+    if ('ResizeObserver' in window) new ResizeObserver(measureHeader).observe(header);
+    document.addEventListener('focusin', (event) => {
+      const element = event.target;
+      element.closest('[data-reveal]')?.classList.add('is-visible');
+      const rect = element.getBoundingClientRect();
+      if (!header.contains(element) && rect.top < header.getBoundingClientRect().bottom) {
+        element.scrollIntoView({ block: 'start', behavior: 'instant' });
+      }
+    });
     let ticking = false;
     const updateHeader = () => {
       if (window.scrollY > 8) header.classList.add('is-scrolled');

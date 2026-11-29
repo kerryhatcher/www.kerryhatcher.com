@@ -95,7 +95,7 @@ const trail = Array.from({ length: trailEnd - trailStart + 1 }, (_, i) => trailS
       </p>
     </header>
 
-    <div class="post-feed" role="list">
+    <ul class="post-feed" role="list">
       {posts.map((post, i) => {
         const index = i + 1;
         const cardClass =
@@ -111,7 +111,7 @@ const trail = Array.from({ length: trailEnd - trailStart + 1 }, (_, i) => trailS
           ? '(max-width: 960px) 90vw, min(55vw, 54rem)'
           : `(max-width: 600px) calc(100vw - 2.5rem), (max-width: 960px) 45vw, ${page === 1 && index <= 3 ? 'min(45vw, 44rem)' : 'min(30vw, 29rem)'}`;
         return (
-          <article class={`${cardClass} reveal`} role="listitem" data-reveal>
+          <li class={`${cardClass} reveal`} data-reveal>
             <a class="post-card__link" href={postUrl(post)}>
               {post.data.feature_image && (
                 <span class="post-card__image">
@@ -128,7 +128,7 @@ const trail = Array.from({ length: trailEnd - trailStart + 1 }, (_, i) => trailS
                   />
                 </span>
               )}
-              <span class="post-card__body">
+              <div class="post-card__body">
                 {category && <span class="post-card__kicker">{category}</span>}
                 <CardHeading class="post-card__title">{post.data.title}</CardHeading>
                 {dek && <span class="post-card__dek" set:html={dek} />}
@@ -137,12 +137,12 @@ const trail = Array.from({ length: trailEnd - trailStart + 1 }, (_, i) => trailS
                   <span aria-hidden="true">&middot;</span>
                   <span>{postMinutes(post)} min read</span>
                 </span>
-              </span>
+              </div>
             </a>
-          </article>
+          </li>
         );
       })}
-    </div>
+    </ul>
 
     {totalPages > 1 && (
       <nav class="pager" aria-label="Pagination">

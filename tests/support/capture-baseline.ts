@@ -41,8 +41,8 @@ await Bun.sleep(600);
 const browser = await chromium.launch();
 const context = await browser.newContext({ reducedMotion: 'reduce', baseURL: ORIGIN });
 const page = await context.newPage();
-// Fonts are third-party and irrelevant to facts.
-await page.route(/fonts\.bunny\.net/, (r) => r.abort());
+// Match parity tests: third-party embeds and image error handlers must be deterministic.
+await page.route('**/*', route => new URL(route.request().url()).origin === new URL(ORIGIN).origin ? route.continue() : route.abort());
 
 const pages: Record<string, unknown> = {};
 const redirects: Record<string, { target: string; canonical: string | null; robots: string | null }> = {};

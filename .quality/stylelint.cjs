@@ -1,0 +1,23 @@
+module.exports = {
+  extends: ['stylelint-config-standard-scss'],
+  rules: {
+    'color-hex-length': null,
+    'lightness-notation': null,
+    'media-feature-range-notation': null,
+    'shorthand-property-no-redundant-values': null,
+    'value-keyword-case': null,
+    'property-no-deprecated': [true, { severity: 'warning' }],
+    'property-no-vendor-prefix': [true, { severity: 'warning' }],
+    'custom-property-empty-line-before': null,
+    'declaration-empty-line-before': null,
+    'rule-empty-line-before': null,
+    'at-rule-empty-line-before': null,
+    'comment-empty-line-before': null,
+    'selector-class-pattern': null,
+    'custom-property-pattern': null,
+    'scss/dollar-variable-pattern': null,
+    'alpha-value-notation': null,
+    'color-function-notation': null,
+    'hue-degree-notation': null,
+  },
+};

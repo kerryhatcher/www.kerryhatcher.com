@@ -13,17 +13,55 @@
     "sharp": "0.35.5"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "10.0.1",
+    "@lhci/cli": "0.16.1",
     "@playwright/test": "1.62.0",
     "@types/bun": "^1.4.5",
-    "typescript": "^7.0.2"
+    "accessibility-checker": "4.0.35",
+    "accessibility-checker-engine": "4.0.35",
+    "eslint": "10.16.0",
+    "html-validate": "11.23.0",
+    "pa11y": "10.0.0",
+    "pa11y-ci": "5.0.0",
+    "parse5": "8.1.1",
+    "puppeteer": "25.19.0",
+    "structured-data-testing-tool": "4.5.0",
+    "stylelint": "18.1.0",
+    "stylelint-config-standard-scss": "18.0.0",
+    "typescript": "^7.0.2",
+    "vnu-jar": "26.11.28"
   },
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
+    "dev": "./scripts/update-docs-submodules.sh && astro dev",
+    "build": "./scripts/update-docs-submodules.sh && astro build",
     "preview": "astro preview",
-    "test": "astro build && playwright test",
+    "test": "bun run build && playwright test",
     "test:only": "playwright test",
-    "test:update-screenshots": "astro build && playwright test --update-snapshots visual",
-    "capture-baseline": "bun tests/support/capture-baseline.ts"
+    "test:update-screenshots": "bun run build && playwright test --update-snapshots visual",
+    "capture-baseline": "bun tests/support/capture-baseline.ts",
+    "a11y": "bun run build && bun run a11y:scan && bun run a11y:interactions",
+    "a11y:scan": "bun scripts/accessibility/offline.ts",
+    "a11y:interactions": "bun scripts/accessibility/offline.ts --interactions",
+    "a11y:test": "bun test scripts/accessibility",
+    "postdeploy:prepare": "bun scripts/postdeploy/prepare.ts",
+    "postdeploy:ready": "bun scripts/postdeploy/ready.ts",
+    "postdeploy:links": "bun scripts/postdeploy/links.ts",
+    "postdeploy:lighthouse": "bun --bun node_modules/@lhci/cli/src/cli.js autorun --config=.github/audits/lighthouserc.cjs",
+    "postdeploy:test": "bun test scripts/postdeploy",
+    "quality": "bun run build && bun run quality:scan",
+    "quality:setup": "bun scripts/quality/setup.ts",
+    "quality:scan": "bun scripts/quality/scan.ts",
+    "quality:baseline": "bun scripts/quality/scan.ts --engine html --engine nu --engine css --engine eslint --update-baseline",
+    "quality:test": "bun test scripts/quality scripts/postdeploy",
+    "check": "bun run quality:setup && bun run quality && bun run a11y:scan && bun run test:only",
+    "update-docs": "./scripts/update-docs-submodules.sh"
+  },
+  "overrides": {
+    "cheerio": "1.2.0",
+    "validator": "13.15.35"
+  },
+  "patchedDependencies": {
+    "web-auto-extractor@1.0.17": "patches/web-auto-extractor@1.0.17.patch"
   }
 }
