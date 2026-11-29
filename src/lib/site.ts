@@ -9,6 +9,7 @@ export const site = {
   postsPerPage: 12,
   nav: [
     { label: 'Home', url: '/' },
+    { label: 'Docs', url: '/docs/' },
     { label: 'About', url: '/about/' },
   ],
   social: [

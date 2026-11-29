@@ -95,6 +95,14 @@ test.describe('chrome', () => {
     await expect(page.locator('.site-nav a[aria-current="page"]')).toHaveText('About');
   });
 
+  test('docs page is in the primary nav and links to each docs site', async ({ page }) => {
+    await page.goto('/');
+    await page.getByRole('navigation', { name: 'Primary' }).getByRole('link', { name: 'Docs' }).click();
+    await expect(page).toHaveURL(/\/docs\/$/);
+    await expect(page.locator('.site-nav a[aria-current="page"]')).toHaveText('Docs');
+    await expect(page.getByRole('link', { name: /Production Rust/ })).toHaveAttribute('href', '/rust-dev/');
+  });
+
   test('wordmark links home and is labelled', async ({ page }) => {
     await page.goto('/about/');
     const wm = page.locator('.site-header .wordmark');

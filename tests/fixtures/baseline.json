@@ -57,6 +57,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -569,6 +574,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -785,6 +795,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -1128,6 +1143,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": "page"
@@ -1291,6 +1311,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -1532,6 +1557,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -2331,6 +2361,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -2501,6 +2536,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -2774,6 +2814,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -2976,6 +3021,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -3505,6 +3555,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -3710,6 +3765,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -4314,6 +4374,141 @@
     ]
    }
   },
+  "/docs/": {
+   "lang": "en",
+   "bodyClass": "layout-page",
+   "title": "Docs | Kerry Hatcher",
+   "canonical": "https://www.kerryhatcher.com/docs/",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "color-scheme": "dark light",
+    "theme-color[(prefers-color-scheme: dark)]": "#161f30",
+    "theme-color[(prefers-color-scheme: light)]": "#eef2f8",
+    "og:title": "Docs",
+    "author": "Kerry Hatcher",
+    "og:locale": "en_US",
+    "description": "Reference documentation and guides I maintain, each published as its own site.",
+    "twitter:description": "Reference documentation and guides I maintain, each published as its own site.",
+    "og:url": "https://www.kerryhatcher.com/docs/",
+    "og:site_name": "Kerry Hatcher",
+    "og:type": "website",
+    "twitter:card": "summary",
+    "twitter:title": "Docs"
+   },
+   "alternates": [
+    {
+     "type": "application/atom+xml",
+     "href": "https://www.kerryhatcher.com/feed.xml",
+     "title": "Kerry Hatcher"
+    }
+   ],
+   "stylesheets": [
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i|atkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/assets/css/main.css"
+   ],
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@type": "WebSite",
+     "author": {
+      "@type": "Person",
+      "name": "Kerry Hatcher"
+     },
+     "description": "Reference documentation and guides I maintain, each published as its own site.",
+     "headline": "Docs",
+     "url": "https://www.kerryhatcher.com/docs/",
+     "name": "Kerry Hatcher"
+    }
+   ],
+   "header": {
+    "wordmarkHref": "/",
+    "wordmarkLabel": "Kerry Hatcher, home",
+    "nav": [
+     {
+      "text": "Home",
+      "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": "page"
+     },
+     {
+      "text": "About",
+      "href": "/about/",
+      "current": null
+     }
+    ]
+   },
+   "footerText": "Kerry Hatcher Notes, essays, and field reports from Kerry Hatcher. ELSEWHERE Email GitHub FEED Atom © YYYY Kerry Hatcher.",
+   "footerLinks": [
+    {
+     "text": "Email",
+     "href": "mailto:kerry@kerryhatcher.com"
+    },
+    {
+     "text": "GitHub",
+     "href": "https://github.com/kerryhatcher"
+    },
+    {
+     "text": "Atom",
+     "href": "/feed.xml"
+    }
+   ],
+   "main": {
+    "headings": [
+     {
+      "level": 1,
+      "text": "Docs"
+     }
+    ],
+    "text": "Docs Reference documentation and guides I maintain, each published as its own site. Production Rust Production Rust project setup: tooling, CI/CD, security, testing, release, and governance patterns. /rust-dev/ Source on GitHub",
+    "links": [
+     {
+      "text": "Production Rust Production Rust project setup: tooling, CI/CD, security, testing, release, and governance patterns. /rust-dev/",
+      "href": "/rust-dev/"
+     },
+     {
+      "text": "Source on GitHub",
+      "href": "https://github.com/kerryhatcher/rusty-dev"
+     }
+    ],
+    "images": [],
+    "iframes": [],
+    "counts": {
+     "p": 1,
+     "figure": 0,
+     "figcaption": 0,
+     "table": 0,
+     "pre": 0,
+     "code": 0,
+     "ul": 1,
+     "ol": 0,
+     "li": 1,
+     "blockquote": 0,
+     "proseElements": 0,
+     "shellElements": 12
+    },
+    "outline": [
+     "0:main[id=main]",
+     "1:article.page[data-reveal-stagger]",
+     "2:header.page__header",
+     "3:h1.page__title[data-reveal]",
+     "3:p.page__dek[data-reveal]",
+     "2:div.page__body[data-reveal]",
+     "3:ul.doc-list",
+     "4:li.doc-list__item",
+     "5:a.doc-list__link",
+     "6:span.doc-list__title",
+     "6:span.doc-list__desc",
+     "6:span.doc-list__meta",
+     "5:a.doc-list__repo"
+    ],
+    "proseHashes": [],
+    "proseLengths": []
+   }
+  },
   "/empty-chairs-and-big-decisions-why-the-final-bcsd-budget-hearing-matters/": {
    "lang": "en",
    "bodyClass": "layout-post",
@@ -4376,6 +4571,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -4731,6 +4931,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -5051,6 +5256,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -5228,6 +5438,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -5402,6 +5617,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -5638,6 +5858,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -5838,6 +6063,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -7008,6 +7238,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -7214,6 +7449,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -7558,6 +7798,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -7742,6 +7987,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -7940,6 +8190,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -8263,6 +8518,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -8595,6 +8855,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -8781,6 +9046,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -9076,6 +9346,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -9416,6 +9691,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -9989,6 +10269,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -10167,6 +10452,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -10925,6 +11215,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -11142,6 +11437,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -11373,6 +11673,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -11646,6 +11951,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -12148,6 +12458,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -12655,6 +12970,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -13018,6 +13338,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -13253,6 +13578,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -13591,6 +13921,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -13761,6 +14096,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -14164,6 +14504,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -14388,6 +14733,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -14749,6 +15099,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -15075,6 +15430,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -15310,6 +15670,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -15489,6 +15854,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -15768,6 +16138,11 @@
       "current": null
      },
      {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
       "text": "About",
       "href": "/about/",
       "current": null
@@ -15986,6 +16361,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
       "current": null
      },
      {
@@ -16428,6 +16808,10 @@
    },
    {
     "loc": "https://www.kerryhatcher.com/about/",
+    "lastmod": null
+   },
+   {
+    "loc": "https://www.kerryhatcher.com/docs/",
     "lastmod": null
    }
   ]
