@@ -10,6 +10,10 @@ default:
 install:
     bun install
 
+# Update docs submodules to their latest remote commits.
+update-docs:
+    ./scripts/update-docs-submodules.sh
+
 # Verify posts don't contain duplicate <h1> headings (a11y guard).
 check-headings:
     ./scripts/check-post-headings.sh

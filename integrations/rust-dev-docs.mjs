@@ -19,15 +19,26 @@ function buildDocs({ base, site, logger, web: WEB, repository }) {
   logger.info(`building ${repository} docs`);
   execFileSync('bun', ['install', '--frozen-lockfile'], { cwd: WEB, env, stdio: 'inherit' });
   execFileSync('bun', ['run', 'build'], { cwd: WEB, env, stdio: 'inherit' });
-  writeFileSync(`${WEB}dist/${MARKER}`, stamp(base, site));
+  writeFileSync(`${WEB}dist/${MARKER}`, stamp(base, site, submoduleHead(WEB)));
 }
 
-// Records which base/site the cached docs build was made for, so `astro dev`
-// never reuses output from a standalone build (whose base is /rusty-dev).
+// Records which base/site/commit the cached docs build was made for, so `astro dev`
+// never reuses output from a standalone build (whose base is /rusty-dev) or an older submodule commit.
 const MARKER = '.built-for';
-const stamp = (base, site) => `${base} ${site}\n`;
-const cacheIsCurrent = (root, base, site) =>
-  existsSync(`${root}/${MARKER}`) && readFileSync(`${root}/${MARKER}`, 'utf8') === stamp(base, site);
+function submoduleHead(webDir) {
+  try {
+    return execFileSync('git', ['rev-parse', 'HEAD'], {
+      cwd: webDir,
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+    }).trim();
+  } catch {
+    return '';
+  }
+}
+const stamp = (base, site, rev) => `${base} ${site} ${rev}\n`;
+const cacheIsCurrent = (root, base, site, rev) =>
+  existsSync(`${root}/${MARKER}`) && readFileSync(`${root}/${MARKER}`, 'utf8') === stamp(base, site, rev);
 
 export default function rustDevDocs({ base = '/rust-dev', site, repository = 'rusty-dev', skipEnv = 'SKIP_RUST_DEV_DOCS' }) {
   const WEB = fileURLToPath(new URL(`../vendor/${repository}/web/`, import.meta.url));
@@ -36,11 +47,11 @@ export default function rustDevDocs({ base = '/rust-dev', site, repository = 'ru
     name: `${repository}-docs`,
     hooks: {
       // `astro dev` only serves src/pages and public/, so serve the docs build
-      // (rebuilt on start when missing or built for a different base/site; delete vendor/rusty-dev/web/dist to force).
+      // (rebuilt on start when missing or built for a different base/site/commit; delete vendor/rusty-dev/web/dist to force).
       'astro:server:setup': ({ server, logger }) => {
         if (process.env[skipEnv]) return;
         const root = `${WEB}dist`;
-        if (!cacheIsCurrent(root, base, site)) build(logger);
+        if (!cacheIsCurrent(root, base, site, submoduleHead(WEB))) build(logger);
         server.middlewares.use((req, res, next) => {
           const url = new URL(req.url ?? '/', 'http://localhost');
           if (url.pathname === base) {
