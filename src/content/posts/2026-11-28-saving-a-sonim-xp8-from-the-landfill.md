@@ -163,5 +163,3 @@ Most of what you read about AI these days is either hype or dread. I wanted to s
 Everything we learned about the hardware is published as a [reference for the Sonim XP8](/xp8/), and the source is up on [GitHub](https://github.com/kerryhatcher/XP8). Hopefully the next person who finds one of these in a drawer won't have to start from zero.
 
 If you have an orphaned device, a webcam, and a USB hub that can switch its own ports, then you already have most of a robot test bench. Go ahead and give it a shot. Just write the rules down before you plug anything in.
-
-*A note on how this was made: an AI agent drafted this post from the project worklog, and I edited it. All the numbers come from that log.*
