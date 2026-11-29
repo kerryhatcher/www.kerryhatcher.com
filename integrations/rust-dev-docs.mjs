@@ -1,6 +1,6 @@
 import { execFileSync } from 'node:child_process';
 import { cpSync, existsSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
-import { extname, join, normalize } from 'node:path';
+import { extname, join, normalize, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 // Builds embedded Starlight submodules for the dev server and static deployment.
@@ -11,7 +11,7 @@ const TYPES = {
   '.woff2': 'font/woff2', '.ico': 'image/x-icon', '.wasm': 'application/wasm',
 };
 
-function buildDocs({ base, site, logger, web: WEB, repository }) {
+function buildDocs({ base, site, logger, repo: REPO, web: WEB, repository }) {
   if (!existsSync(`${WEB}package.json`)) {
     throw new Error(`vendor/${repository} is empty. Run: git submodule update --init`);
   }
@@ -19,19 +19,30 @@ function buildDocs({ base, site, logger, web: WEB, repository }) {
   logger.info(`building ${repository} docs`);
   execFileSync('bun', ['install', '--frozen-lockfile'], { cwd: WEB, env, stdio: 'inherit' });
   execFileSync('bun', ['run', 'build'], { cwd: WEB, env, stdio: 'inherit' });
-  writeFileSync(`${WEB}dist/${MARKER}`, stamp(base, site, submoduleHead(WEB)));
+  writeFileSync(`${WEB}dist/${MARKER}`, stamp(base, site, submoduleHead(REPO)));
 }
 
 // Records which base/site/commit the cached docs build was made for, so `astro dev`
 // never reuses output from a standalone build (whose base is /rusty-dev) or an older submodule commit.
 const MARKER = '.built-for';
-function submoduleHead(webDir) {
+function submoduleHead(repoDir) {
   try {
-    return execFileSync('git', ['rev-parse', 'HEAD'], {
-      cwd: webDir,
-      encoding: 'utf8',
-      stdio: ['ignore', 'pipe', 'ignore'],
-    }).trim();
+    const dotGit = join(repoDir, '.git');
+    let gitDir = dotGit;
+    if (statSync(dotGit).isFile()) {
+      const match = /^gitdir:\s*(.+)$/m.exec(readFileSync(dotGit, 'utf8'));
+      if (!match) return '';
+      gitDir = resolve(repoDir, match[1].trim());
+    }
+    const head = readFileSync(join(gitDir, 'HEAD'), 'utf8').trim();
+    if (!head.startsWith('ref:')) return head;
+    const ref = head.slice(4).trim();
+    const refFile = join(gitDir, ref);
+    if (existsSync(refFile)) return readFileSync(refFile, 'utf8').trim();
+    const packed = join(gitDir, 'packed-refs');
+    if (!existsSync(packed)) return '';
+    const line = readFileSync(packed, 'utf8').split('\n').find((l) => l.endsWith(` ${ref}`));
+    return line ? line.split(' ')[0] : '';
   } catch {
     return '';
   }
@@ -41,8 +52,9 @@ const cacheIsCurrent = (root, base, site, rev) =>
   existsSync(`${root}/${MARKER}`) && readFileSync(`${root}/${MARKER}`, 'utf8') === stamp(base, site, rev);
 
 export default function rustDevDocs({ base = '/rust-dev', site, repository = 'rusty-dev', skipEnv = 'SKIP_RUST_DEV_DOCS' }) {
+  const REPO = fileURLToPath(new URL(`../vendor/${repository}/`, import.meta.url));
   const WEB = fileURLToPath(new URL(`../vendor/${repository}/web/`, import.meta.url));
-  const build = (logger) => buildDocs({ base, site, logger, web: WEB, repository });
+  const build = (logger) => buildDocs({ base, site, logger, repo: REPO, web: WEB, repository });
   return {
     name: `${repository}-docs`,
     hooks: {
@@ -51,7 +63,7 @@ export default function rustDevDocs({ base = '/rust-dev', site, repository = 'ru
       'astro:server:setup': ({ server, logger }) => {
         if (process.env[skipEnv]) return;
         const root = `${WEB}dist`;
-        if (!cacheIsCurrent(root, base, site, submoduleHead(WEB))) build(logger);
+        if (!cacheIsCurrent(root, base, site, submoduleHead(REPO))) build(logger);
         server.middlewares.use((req, res, next) => {
           const url = new URL(req.url ?? '/', 'http://localhost');
           if (url.pathname === base) {
