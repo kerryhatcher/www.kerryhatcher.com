@@ -1,6 +1,7 @@
 import { defineConfig } from 'astro/config';
 import { unified } from '@astrojs/markdown-remark';
 import remarkGfm from 'remark-gfm';
+import rustDevDocs from './integrations/rust-dev-docs.mjs';
 
 // Static output, deployed to Cloudflare Workers Static Assets (see wrangler.jsonc).
 // URLs keep the Jekyll-era shape: /<slug>/, /about/, /page/N/, /404.html.
@@ -18,5 +19,6 @@ export default defineConfig({
       remarkPlugins: [[remarkGfm, { singleTilde: false }]],
     }),
   },
+  integrations: [rustDevDocs({ base: '/rust-dev', site: 'https://www.kerryhatcher.com' })],
   devToolbar: { enabled: false },
 });

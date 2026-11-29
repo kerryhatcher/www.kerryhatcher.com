@@ -37,6 +37,15 @@ bun run test             # build, then run the Playwright suite against dist/
 - Site config (title, nav, social, posts per page) lives in `src/lib/site.ts`.
 - See `DESIGN.md` for the visual system. Update it when the design changes.
 
+## Embedded docs site (`/rust-dev/`)
+
+`vendor/rusty-dev` is a git submodule (Starlight docs site in its `web/` dir).
+`integrations/rust-dev-docs.mjs` builds it with `BASE_PATH=/rust-dev` after every
+`astro build` and copies the output into `dist/rust-dev/`. Fresh clones need
+`git clone --recurse-submodules` (or `git submodule update --init`); CI checkouts
+set `submodules: true`. Update the docs with `git submodule update --remote vendor/rusty-dev`
+and commit the new pointer. `SKIP_RUST_DEV_DOCS=1` skips it (used by fixture builds in tests).
+
 ## Tests (Playwright)
 
 `tests/` guards the rendered output — see `tests/README.md`. Key points:
