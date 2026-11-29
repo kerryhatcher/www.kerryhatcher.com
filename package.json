@@ -33,12 +33,12 @@
     "vnu-jar": "26.11.28"
   },
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
+    "dev": "./scripts/update-docs-submodules.sh && astro dev",
+    "build": "./scripts/update-docs-submodules.sh && astro build",
     "preview": "astro preview",
-    "test": "astro build && playwright test",
+    "test": "bun run build && playwright test",
     "test:only": "playwright test",
-    "test:update-screenshots": "astro build && playwright test --update-snapshots visual",
+    "test:update-screenshots": "bun run build && playwright test --update-snapshots visual",
     "capture-baseline": "bun tests/support/capture-baseline.ts",
     "a11y": "bun run build && bun run a11y:scan && bun run a11y:interactions",
     "a11y:scan": "bun scripts/accessibility/offline.ts",
@@ -54,7 +54,8 @@
     "quality:scan": "bun scripts/quality/scan.ts",
     "quality:baseline": "bun scripts/quality/scan.ts --engine html --engine nu --engine css --engine eslint --update-baseline",
     "quality:test": "bun test scripts/quality scripts/postdeploy",
-    "check": "bun run quality:setup && bun run quality && bun run a11y:scan && bun run test:only"
+    "check": "bun run quality:setup && bun run quality && bun run a11y:scan && bun run test:only",
+    "update-docs": "./scripts/update-docs-submodules.sh"
   },
   "overrides": {
     "cheerio": "1.2.0",

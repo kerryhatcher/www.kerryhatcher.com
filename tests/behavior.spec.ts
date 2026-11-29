@@ -103,6 +103,75 @@ test.describe('chrome', () => {
     await expect(page.getByRole('link', { name: /Production Rust/ })).toHaveAttribute('href', '/rust-dev/');
   });
 
+  test('projects pages link out to each project, and the nav stays on Projects', async ({ page }) => {
+    await page.goto('/');
+    await page.getByRole('navigation', { name: 'Primary' }).getByRole('link', { name: 'Projects' }).click();
+    await expect(page).toHaveURL(/\/projects\/$/);
+    await page.getByRole('link', { name: /rustywx/ }).click();
+    await expect(page).toHaveURL(/\/projects\/rustywx\/$/);
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('rustywx');
+    await expect(page.locator('.site-nav a[aria-current="page"]')).toHaveText('Projects');
+    await expect(page.getByRole('link', { name: 'GitHub repository' })).toHaveAttribute('href', 'https://github.com/kerryhatcher/rustywx');
+  });
+
+  test('project screenshot carousel steps between slides and keeps images visible', async ({ page }) => {
+    await page.goto('/projects/rustywx/');
+    const carousel = page.getByRole('region', { name: 'rustywx screenshots' });
+    await expect(carousel.locator('[aria-roledescription="slide"]')).toHaveCount(2);
+    await expect(carousel.getByRole('button', { name: 'Previous screenshot' })).toHaveAttribute('aria-disabled', 'true');
+    await carousel.getByRole('button', { name: 'Next screenshot' }).click();
+    await expect(carousel.locator('[data-carousel-index]')).toHaveText('2');
+    // The last-slide button is aria-disabled, not disabled, so keyboard focus is not dropped.
+    await expect(carousel.getByRole('button', { name: 'Next screenshot' })).toBeFocused();
+    await expect(carousel.getByRole('button', { name: 'Next screenshot' })).toHaveAttribute('aria-disabled', 'true');
+    await carousel.getByRole('button', { name: 'Previous screenshot' }).click();
+    await expect(carousel.locator('[data-carousel-index]')).toHaveText('1');
+    for (const img of await carousel.locator('img').all()) {
+      await img.scrollIntoViewIfNeeded();
+      await expect.poll(() => img.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth > 0)).toBe(true);
+    }
+    await expect(page.getByRole('heading', { name: 'Features' })).toBeVisible();
+    await expect(page.locator('.project-features li')).toHaveCount(6);
+    await expect(page.locator('.project-title__logo')).toBeVisible();
+  });
+
+  test('project page: header and body share a column; controls meet 44px targets', async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await page.goto('/projects/rustywx/');
+    const left = (sel: string) => page.locator(sel).first().evaluate((el) => Math.round(el.getBoundingClientRect().left));
+    expect(Math.abs((await left('.page__header')) - (await left('.page__body')))).toBeLessThanOrEqual(1);
+    const width = (sel: string) => page.locator(sel).first().evaluate((el) => Math.round(el.getBoundingClientRect().width));
+    expect(Math.abs((await width('.page__header')) - (await width('.page__body')))).toBeLessThanOrEqual(1);
+    for (const sel of ['.project-back a', '.project-links a', '.carousel__btn']) {
+      for (const el of await page.locator(sel).all()) {
+        const box = (await el.boundingBox())!;
+        expect(box.height, sel).toBeGreaterThanOrEqual(43.5);
+        if (sel === '.carousel__btn') expect(box.width, sel).toBeGreaterThanOrEqual(43.5);
+      }
+    }
+  });
+
+  test('project page prints every screenshot without carousel chrome', async ({ page }) => {
+    await page.goto('/projects/rustywx/');
+    await page.emulateMedia({ media: 'print' });
+    await expect(page.locator('.carousel__controls')).toBeHidden();
+    // Slides stack vertically (the second starts below the first ends) and are not clipped by the track.
+    const boxes = await page.locator('.carousel__slide img').evaluateAll((imgs) =>
+      imgs.map((img) => {
+        const r = img.getBoundingClientRect();
+        return { top: r.top, bottom: r.bottom, width: r.width, height: r.height };
+      }),
+    );
+    expect(boxes).toHaveLength(2);
+    for (const box of boxes) {
+      expect(box.width).toBeGreaterThan(0);
+      expect(box.height).toBeGreaterThan(0);
+    }
+    expect(boxes[1].top).toBeGreaterThanOrEqual(boxes[0].bottom - 1);
+    const overflow = await page.locator('.carousel__track').evaluate((el) => getComputedStyle(el).overflowX);
+    expect(overflow).toBe('visible');
+  });
+
   test('wordmark links home and is labelled', async ({ page }) => {
     await page.goto('/about/');
     const wm = page.locator('.site-header .wordmark');

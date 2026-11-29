@@ -1,14 +1,9 @@
 import { execFileSync } from 'node:child_process';
 import { cpSync, existsSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
-import { extname, join, normalize } from 'node:path';
+import { extname, join, normalize, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-// Builds the rusty-dev docs site (git submodule at vendor/rusty-dev, a Starlight
-// project in web/) and copies it into dist/<base>/ so it is served at
-// https://www.kerryhatcher.com/rust-dev/ by the same static-assets Worker.
-const SUBMODULE = fileURLToPath(new URL('../vendor/rusty-dev/', import.meta.url));
-const WEB = `${SUBMODULE}web/`;
-
+// Builds embedded Starlight submodules for the dev server and static deployment.
 const TYPES = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript',
   '.json': 'application/json', '.svg': 'image/svg+xml', '.txt': 'text/plain; charset=utf-8',
@@ -16,22 +11,20 @@ const TYPES = {
   '.woff2': 'font/woff2', '.ico': 'image/x-icon', '.wasm': 'application/wasm',
 };
 
-function buildDocs({ base, site, logger }) {
+function buildDocs({ base, site, logger, repo: REPO, web: WEB, repository }) {
   if (!existsSync(`${WEB}package.json`)) {
-    throw new Error('vendor/rusty-dev is empty. Run: git submodule update --init');
+    throw new Error(`vendor/${repository} is empty. Run: git submodule update --init`);
   }
   const env = { ...process.env, BASE_PATH: base, SITE_URL: site };
-  logger.info('building rusty-dev docs');
+  logger.info(`building ${repository} docs`);
   execFileSync('bun', ['install', '--frozen-lockfile'], { cwd: WEB, env, stdio: 'inherit' });
   execFileSync('bun', ['run', 'build'], { cwd: WEB, env, stdio: 'inherit' });
   makeDocsAccessible(`${WEB}dist`);
-  writeFileSync(`${WEB}dist/${MARKER}`, stamp(base, site));
+  writeFileSync(`${WEB}dist/${MARKER}`, stamp(base, site, submoduleHead(REPO)));
 }
 
-// Records which base/site the cached docs build was made for, so `astro dev`
-// never reuses output from a standalone build (whose base is /rusty-dev).
-// Keep hosting accessibility fixes here rather than leaving uncommitted changes
-// inside the upstream submodule. This runs for both preview and production builds.
+// Records which base/site/commit the cached docs build was made for, so `astro dev`
+// never reuses output from a standalone build (whose base is /rusty-dev) or an older submodule commit.
 function makeDocsAccessible(dir) {
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
     const path = join(dir, entry.name);
@@ -50,20 +43,45 @@ function makeDocsAccessible(dir) {
 }
 
 const MARKER = '.built-for';
-const stamp = (base, site) => `${base} ${site} accessibility-v1\n`;
-const cacheIsCurrent = (root, base, site) =>
-  existsSync(`${root}/${MARKER}`) && readFileSync(`${root}/${MARKER}`, 'utf8') === stamp(base, site);
+function submoduleHead(repoDir) {
+  try {
+    const dotGit = join(repoDir, '.git');
+    let gitDir = dotGit;
+    if (statSync(dotGit).isFile()) {
+      const match = /^gitdir:\s*(.+)$/m.exec(readFileSync(dotGit, 'utf8'));
+      if (!match) return '';
+      gitDir = resolve(repoDir, match[1].trim());
+    }
+    const head = readFileSync(join(gitDir, 'HEAD'), 'utf8').trim();
+    if (!head.startsWith('ref:')) return head;
+    const ref = head.slice(4).trim();
+    const refFile = join(gitDir, ref);
+    if (existsSync(refFile)) return readFileSync(refFile, 'utf8').trim();
+    const packed = join(gitDir, 'packed-refs');
+    if (!existsSync(packed)) return '';
+    const line = readFileSync(packed, 'utf8').split('\n').find((l) => l.endsWith(` ${ref}`));
+    return line ? line.split(' ')[0] : '';
+  } catch {
+    return '';
+  }
+}
+const stamp = (base, site, rev) => `${base} ${site} ${rev} accessibility-v1\n`;
+const cacheIsCurrent = (root, base, site, rev) =>
+  existsSync(`${root}/${MARKER}`) && readFileSync(`${root}/${MARKER}`, 'utf8') === stamp(base, site, rev);
 
-export default function rustDevDocs({ base = '/rust-dev', site }) {
+export default function rustDevDocs({ base = '/rust-dev', site, repository = 'rusty-dev', skipEnv = 'SKIP_RUST_DEV_DOCS' }) {
+  const REPO = fileURLToPath(new URL(`../vendor/${repository}/`, import.meta.url));
+  const WEB = fileURLToPath(new URL(`../vendor/${repository}/web/`, import.meta.url));
+  const build = (logger) => buildDocs({ base, site, logger, repo: REPO, web: WEB, repository });
   return {
-    name: 'rust-dev-docs',
+    name: `${repository}-docs`,
     hooks: {
       // `astro dev` only serves src/pages and public/, so serve the docs build
-      // (rebuilt on start when missing or built for a different base/site; delete vendor/rusty-dev/web/dist to force).
+      // (rebuilt on start when missing or built for a different base/site/commit; delete vendor/rusty-dev/web/dist to force).
       'astro:server:setup': ({ server, logger }) => {
-        if (process.env.SKIP_RUST_DEV_DOCS) return;
+        if (process.env[skipEnv]) return;
         const root = `${WEB}dist`;
-        if (!cacheIsCurrent(root, base, site)) buildDocs({ base, site, logger });
+        if (!cacheIsCurrent(root, base, site, submoduleHead(REPO))) build(logger);
         server.middlewares.use((req, res, next) => {
           const url = new URL(req.url ?? '/', 'http://localhost');
           if (url.pathname === base) {
@@ -79,17 +97,29 @@ export default function rustDevDocs({ base = '/rust-dev', site }) {
         });
       },
       'astro:build:done': ({ dir, logger }) => {
-        if (process.env.SKIP_RUST_DEV_DOCS) {
-          logger.info('SKIP_RUST_DEV_DOCS set; not building rusty-dev docs');
+        if (process.env[skipEnv]) {
+          logger.info(`${skipEnv} set; not building ${repository} docs`);
           return;
         }
-        buildDocs({ base, site, logger });
+        build(logger);
 
         const target = fileURLToPath(new URL(`.${base}/`, dir));
         rmSync(target, { recursive: true, force: true });
         cpSync(`${WEB}dist`, target, { recursive: true, filter: (src) => !src.endsWith(MARKER) });
-        logger.info(`copied rusty-dev docs to ${base}/`);
+        const sitemap = fileURLToPath(new URL('sitemap.xml', dir));
+        const entries = docsSitemapEntries(target);
+        writeFileSync(sitemap, readFileSync(sitemap, 'utf8').replace('</urlset>', `${entries}</urlset>`));
+        logger.info(`copied ${repository} docs to ${base}/ and added pages to sitemap`);
       },
     },
   };
+}
+
+// Read generated URL sets rather than the index, which points to those sets.
+export function docsSitemapEntries(root) {
+  if (!existsSync(root)) return '';
+  return readdirSync(root)
+    .filter(name => /^sitemap.*\.xml$/.test(name))
+    .flatMap(name => readFileSync(join(root, name), 'utf8').match(/<url[ >][\s\S]*?<\/url>/g) ?? [])
+    .join('\n');
 }

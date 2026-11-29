@@ -19,6 +19,9 @@ export default defineConfig({
       remarkPlugins: [[remarkGfm, { singleTilde: false }]],
     }),
   },
-  integrations: [rustDevDocs({ base: '/rust-dev', site: 'https://www.kerryhatcher.com' })],
+  integrations: [
+    rustDevDocs({ base: '/rust-dev', site: 'https://www.kerryhatcher.com' }),
+    rustDevDocs({ base: '/xp8', site: 'https://www.kerryhatcher.com', repository: 'xp8', skipEnv: 'SKIP_XP8_DOCS' }),
+  ],
   devToolbar: { enabled: false },
 });

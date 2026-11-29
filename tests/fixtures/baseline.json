@@ -31,7 +31,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -54,6 +54,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -549,7 +554,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -571,6 +576,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -768,7 +778,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -797,6 +807,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -1119,7 +1134,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -1142,6 +1157,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -1284,7 +1304,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -1313,6 +1333,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -1532,7 +1557,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -1561,6 +1586,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -2333,7 +2363,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -2362,6 +2392,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -2511,7 +2546,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -2540,6 +2575,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -2786,7 +2826,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -2815,6 +2855,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -2998,7 +3043,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -3027,6 +3072,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -3529,7 +3579,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -3558,6 +3608,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -3744,7 +3799,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -3773,6 +3828,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -4412,7 +4472,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -4435,6 +4495,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -4471,7 +4536,7 @@
       "text": "Docs"
      }
     ],
-    "text": "Docs Reference documentation and guides I maintain, each published as its own site. Production Rust Production Rust project setup: tooling, CI/CD, security, testing, release, and governance patterns. /rust-dev/ Source on GitHub",
+    "text": "Docs Reference documentation and guides I maintain, each published as its own site. Production Rust Production Rust project setup: tooling, CI/CD, security, testing, release, and governance patterns. /rust-dev/ Source on GitHub Sonim XP8 Hardware, firmware, and mainline Linux reference for the Sonim XP8 (XP8800). /xp8/ Source on GitHub",
     "links": [
      {
       "text": "Production Rust Production Rust project setup: tooling, CI/CD, security, testing, release, and governance patterns. /rust-dev/",
@@ -4480,6 +4545,14 @@
      {
       "text": "Source on GitHub",
       "href": "https://github.com/kerryhatcher/rusty-dev"
+     },
+     {
+      "text": "Sonim XP8 Hardware, firmware, and mainline Linux reference for the Sonim XP8 (XP8800). /xp8/",
+      "href": "/xp8/"
+     },
+     {
+      "text": "Source on GitHub",
+      "href": "https://github.com/kerryhatcher/xp8"
      }
     ],
     "images": [],
@@ -4493,10 +4566,10 @@
      "code": 0,
      "ul": 1,
      "ol": 0,
-     "li": 1,
+     "li": 2,
      "blockquote": 0,
      "proseElements": 0,
-     "shellElements": 12
+     "shellElements": 18
     },
     "outline": [
      "0:main[id=main]",
@@ -4506,6 +4579,12 @@
      "3:p.page__dek[data-reveal]",
      "2:div.page__body[data-reveal]",
      "3:ul.doc-list",
+     "4:li.doc-list__item",
+     "5:a.doc-list__link",
+     "6:span.doc-list__title",
+     "6:span.doc-list__desc",
+     "6:span.doc-list__meta",
+     "5:a.doc-list__repo",
      "4:li.doc-list__item",
      "5:a.doc-list__link",
      "6:span.doc-list__title",
@@ -4552,7 +4631,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -4581,6 +4660,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -4909,7 +4993,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -4938,6 +5022,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -5234,7 +5323,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -5263,6 +5352,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -5416,7 +5510,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -5445,6 +5539,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -5598,7 +5697,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -5627,6 +5726,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -5838,7 +5942,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -5867,6 +5971,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -6048,7 +6157,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -6077,6 +6186,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -7222,7 +7336,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -7251,6 +7365,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -7438,7 +7557,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -7467,6 +7586,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -7784,7 +7908,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -7813,6 +7937,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -7978,7 +8107,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -8007,6 +8136,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -8183,7 +8317,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -8212,6 +8346,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -8513,7 +8652,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -8542,6 +8681,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -8847,7 +8991,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -8876,6 +9020,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -9041,7 +9190,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -9070,6 +9219,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -9343,7 +9497,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -9372,6 +9526,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -9690,7 +9849,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -9719,6 +9878,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -10265,7 +10429,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -10294,6 +10458,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -10453,7 +10622,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -10482,6 +10651,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -11213,7 +11387,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -11242,6 +11416,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -11440,7 +11619,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -11469,6 +11648,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -11676,7 +11860,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -11705,6 +11889,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -11961,7 +12150,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -11983,6 +12172,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -12468,7 +12662,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -12490,6 +12684,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -12977,7 +13176,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -12999,6 +13198,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -13305,6 +13509,350 @@
     "proseLengths": []
    }
   },
+  "/projects/": {
+   "lang": "en",
+   "bodyClass": "layout-page",
+   "title": "Projects | Kerry Hatcher",
+   "canonical": "https://www.kerryhatcher.com/projects/",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "color-scheme": "dark light",
+    "theme-color[(prefers-color-scheme: dark)]": "#161f30",
+    "theme-color[(prefers-color-scheme: light)]": "#eef2f8",
+    "og:title": "Projects",
+    "author": "Kerry Hatcher",
+    "og:locale": "en_US",
+    "description": "Software I build and maintain. Each project has a short page here that points to its home.",
+    "twitter:description": "Software I build and maintain. Each project has a short page here that points to its home.",
+    "og:url": "https://www.kerryhatcher.com/projects/",
+    "og:site_name": "Kerry Hatcher",
+    "og:type": "website",
+    "twitter:card": "summary",
+    "twitter:title": "Projects"
+   },
+   "alternates": [
+    {
+     "type": "application/atom+xml",
+     "href": "https://www.kerryhatcher.com/feed.xml",
+     "title": "Kerry Hatcher"
+    }
+   ],
+   "stylesheets": [
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
+   ],
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@type": "WebSite",
+     "author": {
+      "@type": "Person",
+      "name": "Kerry Hatcher"
+     },
+     "description": "Software I build and maintain. Each project has a short page here that points to its home.",
+     "headline": "Projects",
+     "url": "https://www.kerryhatcher.com/projects/",
+     "name": "Kerry Hatcher"
+    }
+   ],
+   "header": {
+    "wordmarkHref": "/",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
+    "nav": [
+     {
+      "text": "Home",
+      "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
+      "current": "page"
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
+      "text": "About",
+      "href": "/about/",
+      "current": null
+     }
+    ]
+   },
+   "footerText": "Kerry Hatcher Notes, essays, and field reports from Kerry Hatcher. ELSEWHERE Email GitHub FEED Atom © YYYY Kerry Hatcher.",
+   "footerLinks": [
+    {
+     "text": "Email",
+     "href": "mailto:kerry@kerryhatcher.com"
+    },
+    {
+     "text": "GitHub",
+     "href": "https://github.com/kerryhatcher"
+    },
+    {
+     "text": "Atom",
+     "href": "/feed.xml"
+    }
+   ],
+   "main": {
+    "headings": [
+     {
+      "level": 1,
+      "text": "Projects"
+     }
+    ],
+    "text": "Projects Software I build and maintain. Each project has a short page here that points to its home. rustywx A cross-platform desktop weather app that streams live NEXRAD Doppler radar. Rust · Linux · macOS · Windows · AGPL-3.0",
+    "links": [
+     {
+      "text": "rustywx A cross-platform desktop weather app that streams live NEXRAD Doppler radar. Rust · Linux · macOS · Windows · AGPL-3.0",
+      "href": "/projects/rustywx/"
+     }
+    ],
+    "images": [],
+    "iframes": [],
+    "counts": {
+     "p": 1,
+     "figure": 0,
+     "figcaption": 0,
+     "table": 0,
+     "pre": 0,
+     "code": 0,
+     "ul": 1,
+     "ol": 0,
+     "li": 1,
+     "blockquote": 0,
+     "proseElements": 0,
+     "shellElements": 11
+    },
+    "outline": [
+     "0:main[id=main]",
+     "1:article.page[data-reveal-stagger]",
+     "2:header.page__header",
+     "3:h1.page__title[data-reveal]",
+     "3:p.page__dek[data-reveal]",
+     "2:div.page__body[data-reveal]",
+     "3:ul.doc-list",
+     "4:li.doc-list__item",
+     "5:a.doc-list__link",
+     "6:span.doc-list__title",
+     "6:span.doc-list__desc",
+     "6:span.doc-list__meta"
+    ],
+    "proseHashes": [],
+    "proseLengths": []
+   }
+  },
+  "/projects/rustywx/": {
+   "lang": "en",
+   "bodyClass": "layout-page",
+   "title": "rustywx | Projects | Kerry Hatcher",
+   "canonical": "https://www.kerryhatcher.com/projects/rustywx/",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "color-scheme": "dark light",
+    "theme-color[(prefers-color-scheme: dark)]": "#161f30",
+    "theme-color[(prefers-color-scheme: light)]": "#eef2f8",
+    "og:title": "rustywx",
+    "author": "Kerry Hatcher",
+    "og:locale": "en_US",
+    "description": "A cross-platform desktop weather app that streams live NEXRAD Doppler radar.",
+    "twitter:description": "A cross-platform desktop weather app that streams live NEXRAD Doppler radar.",
+    "og:url": "https://www.kerryhatcher.com/projects/rustywx/",
+    "og:site_name": "Kerry Hatcher",
+    "og:type": "website",
+    "twitter:card": "summary",
+    "twitter:title": "rustywx"
+   },
+   "alternates": [
+    {
+     "type": "application/atom+xml",
+     "href": "https://www.kerryhatcher.com/feed.xml",
+     "title": "Kerry Hatcher"
+    }
+   ],
+   "stylesheets": [
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.xQPXJyO6.css"
+   ],
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@type": "WebSite",
+     "author": {
+      "@type": "Person",
+      "name": "Kerry Hatcher"
+     },
+     "description": "A cross-platform desktop weather app that streams live NEXRAD Doppler radar.",
+     "headline": "rustywx",
+     "url": "https://www.kerryhatcher.com/projects/rustywx/",
+     "name": "Kerry Hatcher"
+    }
+   ],
+   "header": {
+    "wordmarkHref": "/",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
+    "nav": [
+     {
+      "text": "Home",
+      "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
+      "current": "page"
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
+      "text": "About",
+      "href": "/about/",
+      "current": null
+     }
+    ]
+   },
+   "footerText": "Kerry Hatcher Notes, essays, and field reports from Kerry Hatcher. ELSEWHERE Email GitHub FEED Atom © YYYY Kerry Hatcher.",
+   "footerLinks": [
+    {
+     "text": "Email",
+     "href": "mailto:kerry@kerryhatcher.com"
+    },
+    {
+     "text": "GitHub",
+     "href": "https://github.com/kerryhatcher"
+    },
+    {
+     "text": "Atom",
+     "href": "/feed.xml"
+    }
+   ],
+   "main": {
+    "headings": [
+     {
+      "level": 1,
+      "text": "rustywx"
+     },
+     {
+      "level": 2,
+      "text": "Features"
+     },
+     {
+      "level": 3,
+      "text": "Radar"
+     },
+     {
+      "level": 3,
+      "text": "Warnings and tropical"
+     },
+     {
+      "level": 3,
+      "text": "Forecast and controls"
+     }
+    ],
+    "text": "← All projects rustywx A cross-platform desktop weather app that streams live NEXRAD Doppler radar. NEXRAD is the National Weather Service’s network of Doppler weather radars. rustywx is a desktop app, not a website: it pulls live NEXRAD Level II data directly from NOAA’s public AWS archive and draws it on a pannable, zoomable map. On top of the radar it layers live National Weather Service warning polygons, National Hurricane Center tropical guidance, and a local forecast. It needs no account and no API key. Rust · Linux · macOS · Windows · AGPL-3.0 GitHub repository crates.io Releases Install: cargo install rustywx ← 1 / 2 → Features Radar Live Level II data. Pulls the newest volume scans from the public unidata-nexrad-level2 S3 bucket and refreshes every 2 minutes by default. Three products. Reflectivity, Velocity, and Spectrum Width on NWS-style color tables, with a tilt selector and a filter for wind-turbine and ground clutter. Warnings and tropical NWS alerts. Tornado and severe-thunderstorm warning and watch polygons overlaid in real time. Tropical guidance. National Hurricane Center tracks, forecast cones, wind probabilities, and graphics, with the full public advisory text. Forecast and controls Local forecast. City search, current conditions, a 7-day outlook, and an hourly rain-chance chart. Keyboard-driven. A full shortcut overlay; press ? in the app. Full feature list in the README Data from NOAA NEXRAD on AWS, National Weather Service, and National Hurricane Center.",
+    "links": [
+     {
+      "text": "← All projects",
+      "href": "/projects/"
+     },
+     {
+      "text": "GitHub repository",
+      "href": "https://github.com/kerryhatcher/rustywx"
+     },
+     {
+      "text": "crates.io",
+      "href": "https://crates.io/crates/rustywx"
+     },
+     {
+      "text": "Releases",
+      "href": "https://github.com/kerryhatcher/rustywx/releases"
+     },
+     {
+      "text": "Full feature list in the README",
+      "href": "https://github.com/kerryhatcher/rustywx#readme"
+     },
+     {
+      "text": "NOAA NEXRAD on AWS",
+      "href": "https://registry.opendata.aws/noaa-nexrad/"
+     },
+     {
+      "text": "National Weather Service",
+      "href": "https://www.weather.gov/"
+     },
+     {
+      "text": "National Hurricane Center",
+      "href": "https://www.nhc.noaa.gov/"
+     }
+    ],
+    "images": [
+     {
+      "src": "/assets/images/projects/rustywx/logo.svg",
+      "srcset": null,
+      "alt": "rustywx cyclone mark",
+      "width": "56",
+      "height": "56",
+      "loading": null,
+      "fetchpriority": null
+     },
+     {
+      "src": "/assets/images/projects/rustywx/screenshot-radar.webp",
+      "srcset": null,
+      "alt": "rustywx showing live radar over the Southeast US with the NHC tropical-cyclone panel open",
+      "width": "1200",
+      "height": "897",
+      "loading": "eager",
+      "fetchpriority": null
+     },
+     {
+      "src": "/assets/images/projects/rustywx/screenshot-forecast.webp",
+      "srcset": null,
+      "alt": "rustywx forecast view: current conditions, 7-day outlook, and hourly rain chance",
+      "width": "1200",
+      "height": "894",
+      "loading": "lazy",
+      "fetchpriority": null
+     }
+    ],
+    "iframes": [],
+    "counts": {
+     "p": 7,
+     "figure": 0,
+     "figcaption": 0,
+     "table": 0,
+     "pre": 0,
+     "code": 1,
+     "ul": 4,
+     "ol": 0,
+     "li": 9,
+     "blockquote": 0,
+     "proseElements": 52,
+     "shellElements": 8
+    },
+    "outline": [
+     "0:main[id=main]",
+     "1:article.page[data-reveal-stagger]",
+     "2:header.page__header",
+     "3:nav.project-back[aria-label,data-reveal]",
+     "4:a",
+     "3:div.project-title[data-reveal]",
+     "4:img.project-title__logo",
+     "4:h1.page__title",
+     "3:p.page__dek[data-reveal]",
+     "2:.prose"
+    ],
+    "proseHashes": [
+     "e25a447dba77c1dc28a88116746c4788af6d4fd0"
+    ],
+    "proseLengths": [
+     4710
+    ]
+   }
+  },
   "/restoring-state-funding-for-state-mandated-costs/": {
    "lang": "en",
    "bodyClass": "layout-post",
@@ -13338,7 +13886,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -13367,6 +13915,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -13581,7 +14134,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -13610,6 +14163,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -13921,7 +14479,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -13950,6 +14508,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -14101,7 +14664,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -14130,6 +14693,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -14506,7 +15074,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -14535,6 +15103,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -14738,7 +15311,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -14767,6 +15340,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -15101,7 +15679,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -15130,6 +15708,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -15432,7 +16015,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -15461,6 +16044,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -15672,7 +16260,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -15701,6 +16289,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -15859,7 +16452,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -15888,6 +16481,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -16140,7 +16738,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -16169,6 +16767,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -16366,7 +16969,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.DRb05ts3.css"
+    "/_astro/Base.xQPXJyO6.css"
    ],
    "jsonLd": [
     {
@@ -16395,6 +16998,11 @@
      {
       "text": "Home",
       "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
       "current": null
      },
      {
@@ -16846,6 +17454,14 @@
    },
    {
     "loc": "https://www.kerryhatcher.com/docs/",
+    "lastmod": null
+   },
+   {
+    "loc": "https://www.kerryhatcher.com/projects/",
+    "lastmod": null
+   },
+   {
+    "loc": "https://www.kerryhatcher.com/projects/rustywx/",
     "lastmod": null
    }
   ]

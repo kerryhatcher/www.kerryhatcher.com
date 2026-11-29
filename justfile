@@ -10,6 +10,10 @@ default:
 install:
     bun install
 
+# Update docs submodules to their latest remote commits.
+update-docs:
+    ./scripts/update-docs-submodules.sh
+
 # Verify posts don't contain duplicate <h1> headings (a11y guard).
 check-headings:
     ./scripts/check-post-headings.sh
@@ -49,3 +53,7 @@ deploy-check:
 # Remove build output and caches.
 clean:
     rm -rf dist .astro test-results playwright-report
+
+# Local SonarQube Cloud scan (needs SONAR_TOKEN and the sonar-scanner CLI).
+sonar:
+    sonar-scanner
