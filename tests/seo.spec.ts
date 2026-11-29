@@ -17,8 +17,12 @@ test('renders editorial metadata independently of the visible article', async ({
   for (const file of ['astro.config.mjs', 'package.json']) {
     copyFileSync(file, join(root, file));
   }
+  cpSync('integrations', join(root, 'integrations'), { recursive: true });
   copyFileSync('tests/fixtures/editorial-search.md', join(posts, '2026-01-01-editorial-search.md'));
-  execFileSync(resolve('node_modules/.bin/astro'), ['build'], { cwd: root });
+  execFileSync(resolve('node_modules/.bin/astro'), ['build'], {
+    cwd: root,
+    env: { ...process.env, SKIP_RUST_DEV_DOCS: '1' }, // fixture build: skip the rusty-dev docs submodule
+  });
 
   const html = readFileSync(join(root, 'dist/editorial-search/index.html'), 'utf8');
   await page.setContent(html, { waitUntil: 'domcontentloaded' });
