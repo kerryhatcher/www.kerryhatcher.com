@@ -35,7 +35,7 @@ I started poking at the XP8 one evening, and by the next night I could log into 
 
 ## Rules first, then tools
 
-We didn't let an agent touch the phone until the ground rules were written into a file called `AGENTS.md` right at the top of the project folder. Rule one is in bold right at the top: "Do not touch the phone without explicit human approval."
+I didn't let an agent touch the phone until I wrote the ground rules into a file called `AGENTS.md` right at the top of the project folder. Rule one is in bold right at the top: "Do not touch the phone without explicit human approval."
 
 A few of the others:
 
@@ -49,13 +49,13 @@ I didn't want to hear the word "unlock" until I had those files on an encrypted 
 
 I can't take credit for the unlock trick. The people behind [ndoo/sonim-xp8-gsi](https://github.com/ndoo/sonim-xp8-gsi) and an XDA forum thread worked out that you can load an older test version of the phone's startup software and flip a single bit at the end of a hidden settings section called `frp`. I didn't want to flash some random file off the internet on faith, so I had the agents open that file in Ghidra, a tool for inspecting compiled programs, and confirm where it reads that switch.
 
-The first try failed. Android started up before the startup software got its turn and apparently reset the switch. On the second try we booted through the recovery menu so Android never ran, and that evening the phone reported `unlocked: yes`.
+The first try failed. Android started up before the startup software got its turn and apparently reset the switch. On the second try I booted through the recovery menu so Android never ran, and that evening the phone reported `unlocked: yes`.
 
 ## Unlocked, and stuck in a reboot loop
 
 Once the bootloader was unlocked, Linux would start up, print a few lines to the screen, and immediately restart the phone in an endless loop.
 
-We ran six test restarts with a modified image that wrote a progress note to the SD card at each step. Once we checked where the trail stopped, it turned out Linux itself was fine. Whenever the phone switched on its USB port while still plugged into my computer, it forced an instant restart. Six out of six tries with the cable plugged in died right there. All three tries with the cable unplugged started up fine, and I still don't know why.
+The agent ran six test restarts with a modified image that wrote a progress note to the SD card at each step. Checking where the trail stopped showed that Linux itself was fine. Whenever the phone switched on its USB port while still plugged into my computer, it forced an instant restart. Six out of six tries with the cable plugged in died right there. All three tries with the cable unplugged started up fine, and I still don't know why.
 
 There was an easy way around it, except I had to be the one doing it. Every single test restart, I had to yank the USB cable, wait for a countdown banner on the screen, and plug it back in. One time I missed the banner and ruined the boot. It was almost three in the morning and I was sitting at my desk pulling cables for an AI.
 
@@ -67,7 +67,7 @@ Two things kept the agents waiting on me: they couldn't see what was on the phon
 
 I pointed a Logitech C920 at the phone. The USB port I tried first kept throwing errors, so around to the back of the computer it went. The agent wrote a little script to take a picture whenever it needed to see how a boot went. The phone is sideways in the picture, with the startup text running up the left edge. The agent reads it sideways. That night I left and the lights went off. Every shot came out blurry. After trying a few focus settings, the agent saved a manual exposure and fixed focus in the script.
 
-A little under an hour later we got blue. Just the faint blue of the backlit screen, with no picture on it. The agent went looking for that color in Sonim's hardware map and there it was. It's what the display chip puts on the screen to test it when there's power and no picture coming in. That was enough to tell us the display worked. To find out what had gone wrong earlier in startup, the agent walked the changes back one at a time. It came down to two timing signals the system had decided were "unused" and shut off.
+A little under an hour later the screen came up blue. Just the faint blue of the backlit screen, with no picture on it. The agent went looking for that color in Sonim's hardware map and there it was. It's what the display chip puts on the screen to test it when there's power and no picture coming in. That was enough to prove the display worked. To find out what had gone wrong earlier in startup, the agent walked the changes back one at a time. It came down to two timing signals the system had decided were "unused" and shut off.
 
 ![A close webcam photo of the Sonim XP8's screen in a dark room, with a few lines of white Linux console text at the top.](/assets/images/2026/11/xp8-bench-webcam-console.jpg)
 
@@ -77,19 +77,19 @@ A little under an hour later we got blue. Just the faint blue of the backlit scr
 
 Unplugging the cable in software was trickier. The USB ports on my computer can't cut power individually, but the USB hub built into my System76 Launch Heavy keyboard can. Using a small Linux utility (`uhubctl`) and a couple of built-in system controls, an agent can switch the phone's USB port off and back on from software. As far as the phone can tell, someone physically pulled the cable.
 
-We wrote an instruction file documenting how to do this, and it includes my favorite warning in the whole project: a list of ports that must never be switched off, including my wireless mouse receiver and the keyboard itself.
+I wrote an instruction file documenting how to do this, and it includes my favorite warning in the whole project: a list of ports that must never be switched off, including my wireless mouse receiver and the keyboard itself.
 
-We combined the webcam script and the keyboard hub into one script called `xp8-cycle.sh`. When you run it, it sets up a test version, restarts the phone, takes a few startup photos, and switches the USB port off and back on. Then it waits until it can log in over SSH, collects the logs, and takes one last photo. That afternoon the worklog noted: "No operator action is needed for a test boot any more."
+I combined the webcam script and the keyboard hub into one script called `xp8-cycle.sh`. When you run it, it sets up a test version, restarts the phone, takes a few startup photos, and switches the USB port off and back on. Then it waits until it can log in over SSH, collects the logs, and takes one last photo. That afternoon the worklog noted: "No operator action is needed for a test boot any more."
 
 ![A webcam photo of the phone's screen showing the U-Boot bootloader: a small U-Boot submarine badge, a larger submarine drawn in text characters, the line "Model: Sonim XP8 (XP8800)", and messages about loading a kernel from the microSD card.](/assets/images/2026/11/xp8-uboot.jpg)
 
-*An early photo from one of those cycles. That's U-Boot, the startup software (submarine and all), finding the microSD card and loading our Linux system.*
+*An early photo from one of those cycles. That's U-Boot, the startup software (submarine and all), finding the microSD card and loading my Linux system.*
 
 ### Ears
 
 When the speakers started working, I told the agent to use the webcam's built-in microphone. It played a steady tone on the phone while recording the room. That same tone came through clearly in the recording, proving the speakers worked with nobody in the room.
 
-We tried listening for the vibration motor next. There was a small rise in volume right at the pitch it buzzes at. Would I check it off based on that? Here's what the log said: "a weak hint, not proof. Still to be felt by a person."
+The agent tried listening for the vibration motor next. There was a small rise in volume right at the pitch it buzzes at. Would I check it off based on that? Here's what the log said: "a weak hint, not proof. Still to be felt by a person."
 
 As it happened, a person wasn't needed after all. The next day the agent got the phone's motion sensor (accelerometer) working and used it to let the phone feel itself shake. It ran the motor briefly while recording readings from the sensor, saw the phone shake more than ten times as much as at rest, and repeated the test once more to get the same result.
 
@@ -108,7 +108,7 @@ According to the worklog, here is what it knocked out while I was gone:
 
 While all of that was running, I answered seven questions from my other phone over SSH, one at a time.
 
-Then it hung the phone. While I was out, the agent tried a Wi-Fi test setting that froze the phone halfway through starting up, too early for our safety net to catch it. When I read the worklog later, that section was just titled "FAILURE." We already had a note warning about that chip, and the agent admitted it had booted the test without checking our notes first and took the blame.
+Then it hung the phone. While I was out, the agent tried a Wi-Fi test setting that froze the phone halfway through starting up, too early for the safety net to catch it. When I read the worklog later, that section was just titled "FAILURE." My project notes already had a warning about that chip, and the agent admitted it had booted the test without checking them first and took the blame.
 
 What happened after the freeze is why I'm fine leaving this bench running while I'm away. First it took photos to verify the phone was really hung, then switched USB power off and on, which didn't help. It thought about letting the battery die completely and decided against it, since the phone would just restart into the same freeze ("It costs a deep discharge of the battery and gains nothing"). Then it wrote up a table of every recovery option it had tried or ruled out and concluded recovery "needs someone to hold Power." It wrote the recovery script, didn't run it, and went back to work that didn't need the phone.
 
@@ -148,6 +148,6 @@ After those three days, I had hundreds of webcam shots to dig through and a long
 
 I'd been wanting to put Linux on my XP8 for years. The thing that finally got me there was a camera pointed at the screen. I could get up from the desk and the picture would still be there when I got back, showing whatever the phone had managed to put on the screen. I even kept the one where it froze. When somebody else takes a shot at getting Wi-Fi working on an XP8, at least they'll be able to see where I got stuck.
 
-Everything we learned about the hardware is published as a [reference for the Sonim XP8](/xp8/), and the source is up on [GitHub](https://github.com/kerryhatcher/XP8). Hopefully the next person who pulls one of these out of a drawer won't have to start from scratch.
+Everything I learned about the hardware is published as a [reference for the Sonim XP8](/xp8/), and the source is up on [GitHub](https://github.com/kerryhatcher/XP8). Hopefully the next person who pulls one of these out of a drawer won't have to start from scratch.
 
 If you have an abandoned device, a webcam, and a USB hub that can switch power per port, you already have most of a test bench. Give it a shot, and just make sure you write the rules down before plugging anything in.
