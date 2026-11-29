@@ -1,6 +1,6 @@
 ---
 import Base from './Base.astro';
-import { absoluteUrl, site } from '../lib/site';
+import { site } from '../lib/site';
 import { longDate, monthYear, xmlDate } from '../lib/dates';
 import { seoTitle } from '../lib/text';
 import { localImageDimensions, withCloudflareGalleryImages } from '../lib/gallery-images';
@@ -15,9 +15,10 @@ const published = xmlDate(data.date);
 const minutes = postMinutes(post);
 const title = seoTitle(data.title);
 const heroDimensions = await localImageDimensions(data.feature_image);
+let tableNumber = 0;
 const html = postHtml(post)
   .replace(/<table\b[^>]*>[\s\S]*?<\/table>/g, table =>
-    `<div class="post__table-scroll" role="region" aria-label="Scrollable table" tabindex="0">${table}</div>`,
+    `<div class="post__table-scroll" role="region" aria-label="Scrollable table ${++tableNumber}" tabindex="0">${table}</div>`,
   )
   .replace(/<pre(?=[\s>])(?![^>]*\btabindex=)/g, '<pre tabindex="0"');
 const body = import.meta.env.MODE === 'cloudflare' ? withCloudflareGalleryImages(html) : html;

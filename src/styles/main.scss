@@ -9,12 +9,12 @@
   --paper-2: oklch(0.215 0.032 252);
   --ink: oklch(0.92 0.004 250);
   --ink-soft: oklch(0.78 0.006 250);
-  --ink-muted: oklch(0.6 0.008 248);
+  --ink-muted: oklch(0.66 0.008 248);
   --rule: oklch(0.32 0.022 252);
   --rule-strong: oklch(0.42 0.024 252);
   --accent: oklch(0.78 0.14 240);
   --accent-2: oklch(0.88 0.1 230);
-  --mark: oklch(0.65 0.13 240);
+  --mark: oklch(0.35 0.06 240);
   --scrim: oklch(0.17 0.03 252 / 0.78);
   --silver-1: oklch(0.86 0.005 250);
   --silver-2: oklch(0.7 0.008 245);
@@ -72,7 +72,7 @@ input, button, textarea, select { font: inherit; color: inherit; }
   border-radius: 2px;
 }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-height, 6rem) + 1rem); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after {
@@ -346,6 +346,9 @@ main { flex: 1; }
    (2-up row), default cards span 2 (3-up row). Mirrors the Ghost Casper
    pattern on kerryhatcher.com. */
 .post-feed {
+  list-style: none;
+  padding: 0;
+  margin: 0;
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: clamp(2.25rem, 4vw, 3.5rem) clamp(1.5rem, 3vw, 2.5rem);
@@ -1678,3 +1681,8 @@ html[data-reader="on"] .page__body {
 @media print {
   .post__reader-toggle { display: none !important; }
 }
+
+/* Keyboard navigation keeps revealed content visible and clear of sticky chrome. */
+[data-reveal]:focus-within { opacity: 1; transform: none; transition: none; }
+.no-js .post__reader-toggle { display: none; }
+.site-footer__col a { display: inline-flex; align-items: center; min-height: 44px; }

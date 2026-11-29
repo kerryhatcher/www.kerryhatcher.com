@@ -126,3 +126,34 @@ test.describe('contact form submission (fixture build)', () => {
     await expect(page.locator('[data-form-status]')).not.toContainText('has been received');
   });
 });
+
+test('configured contact form exposes accessible validation and submission states', async ({ page }) => {
+  test.skip(!process.env.CONTACT_HTP_FIXTURE, 'requires the configured fixture build');
+  const { default: AxeBuilder } = await import('@axe-core/playwright');
+  const endpoint = process.env.CONTACT_HTP_ENDPOINT!;
+  let accepted = false;
+  await page.route(endpoint, route => route.fulfill({
+    status: accepted ? 200 : 422,
+    contentType: 'application/json',
+    body: accepted ? '{"ok":true,"duplicate":false}' : '{}',
+  }));
+  await page.goto('/contact/');
+  const scan = async () => {
+    const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).analyze();
+    expect(results.violations).toEqual([]);
+  };
+  await scan();
+  await page.getByRole('button', { name: 'Send message' }).click();
+  await expect(page.getByLabel('Your name (required)')).toBeFocused();
+  await page.getByLabel('Your name (required)').fill('Accessibility test');
+  await page.getByLabel('Email address (required)').fill('test@example.invalid');
+  await page.getByRole('button', { name: 'Send message' }).click();
+  await expect(page.getByRole('status')).toContainText('not accepted');
+  await expect(page.getByRole('status')).toBeFocused();
+  await scan();
+  accepted = true;
+  await page.getByRole('button', { name: 'Send message' }).click();
+  await expect(page.getByRole('status')).toContainText('Thank you');
+  await expect(page.getByRole('status')).toBeFocused();
+  await scan();
+});

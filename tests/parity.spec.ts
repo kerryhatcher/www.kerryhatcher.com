@@ -1,6 +1,7 @@
 import { expect, test } from '@playwright/test';
 import { baseline, routes } from './support/baseline';
 import { collectFacts, type PageFacts } from './support/facts';
+import { ORIGIN } from './support/site';
 
 /**
  * Every page of the Jekyll baseline must render identically (head, chrome,
@@ -33,7 +34,8 @@ const sections: Record<string, (f: PageFacts) => unknown> = {
 
 for (const route of routes) {
   test(`parity ${route}`, async ({ page }) => {
-    await page.route(/fonts\.bunny\.net/, (r) => r.abort());
+    // Keep third-party image error handlers and embeds deterministic.
+    await page.route('**/*', route => new URL(route.request().url()).origin === ORIGIN ? route.continue() : route.abort());
     const response = await page.goto(route);
     expect(response?.status()).toBe(200);
 

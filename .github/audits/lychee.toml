@@ -1,0 +1,7 @@
+max_concurrency = 4
+timeout = 20
+max_retries = 2
+retry_wait_time = 5
+exclude_all_private = true
+include_fragments = "anchor-only"
+no_progress = true

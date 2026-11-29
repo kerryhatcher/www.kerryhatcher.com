@@ -43,14 +43,167 @@ jobs:
       # Builds dist/ and runs the suite; a failure stops the deploy.
       - run: bun run test
 
+      - name: Verify accessibility runner failure behavior
+        run: bun run a11y:test
+        env:
+          A11Y_NETNS_MODE: sudo
+
+      - name: Run all three accessibility engines offline
+        run: bun run a11y:scan
+        env:
+          IBM_TELEMETRY_DISABLED: 'true'
+          A11Y_NETNS_MODE: sudo
+
+      - name: Upload accessibility evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: accessibility-reports
+          path: accessibility-reports/latest/
+          if-no-files-found: ignore
+          retention-days: 7
+
       # The custom domain supports /cdn-cgi/image. Local and PR builds use originals.
       # Public routing URL only (not a secret). Unset or empty keeps the contact form disabled.
       - run: bun run build --mode cloudflare
         env:
           PUBLIC_HTP_FORM_ENDPOINT: ${{ vars.PUBLIC_HTP_FORM_ENDPOINT }}
 
+      - name: Prepare release marker and audit manifest
+        run: bun run postdeploy:prepare
+
+      - name: Save deployed-page manifest
+        uses: actions/upload-artifact@v4
+        with:
+          name: postdeploy-manifest
+          path: .postdeploy/manifest.json
+          include-hidden-files: true
+          retention-days: 14
+
       - name: Deploy
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: bunx wrangler@4 deploy
+
+  verify-release:
+    name: Verify production release
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@v2
+      - uses: actions/download-artifact@v4
+        with:
+          name: postdeploy-manifest
+          path: .postdeploy
+      - run: bun run postdeploy:ready
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: postdeploy-readiness
+          path: postdeploy-reports/readiness/
+          retention-days: 14
+
+  postdeploy:
+    name: Production audit (${{ matrix.tool }})
+    needs: verify-release
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        tool: [testssl, zap, lychee, lighthouse]
+    env:
+      AUDIT_ORIGIN: https://www.kerryhatcher.com
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@v2
+      - uses: actions/download-artifact@v4
+        with:
+          name: postdeploy-manifest
+          path: .postdeploy
+      - run: mkdir -p "postdeploy-reports/${{ matrix.tool }}"
+
+      - name: Install audit dependencies
+        if: matrix.tool == 'lychee' || matrix.tool == 'lighthouse'
+        run: bun install --frozen-lockfile
+
+      - name: Download testssl.sh
+        if: matrix.tool == 'testssl'
+        uses: actions/checkout@v4
+        with:
+          repository: testssl/testssl.sh
+          ref: 4f17be931a9d60f3f987975aea8221f1a8eaf7aa # v3.2.5
+          path: .tools/testssl
+          persist-credentials: false
+
+      - name: Scan production TLS
+        if: matrix.tool == 'testssl'
+        shell: bash
+        run: |
+          set +e
+          bash .tools/testssl/testssl.sh \
+            --protocols --server-defaults --vulnerable --headers \
+            --ip=one --warnings=batch --color=0 \
+            --connect-timeout 5 --openssl-timeout 5 \
+            --jsonfile postdeploy-reports/testssl/report.json \
+            --htmlfile postdeploy-reports/testssl/report.html \
+            "$AUDIT_ORIGIN" 2>&1 | tee postdeploy-reports/testssl/console.log
+          printf '%s\n' "${PIPESTATUS[0]}" > postdeploy-reports/testssl/exit-code.txt
+
+      - name: Scan production with ZAP passive baseline
+        if: matrix.tool == 'zap'
+        shell: bash
+        run: |
+          chmod 777 postdeploy-reports/zap
+          set +e
+          docker run --rm --network host \
+            -v "$PWD/postdeploy-reports/zap:/zap/wrk/:rw" \
+            ghcr.io/zaproxy/zaproxy:2.17.0 \
+            zap-baseline.py -t "$AUDIT_ORIGIN" -m 1 -T 8 -I \
+            -J report.json -r report.html -w report.md \
+            -z "-config spider.processform=false -config spider.postform=false -config spider.thread=2" \
+            2>&1 | tee postdeploy-reports/zap/console.log
+          printf '%s\n' "${PIPESTATUS[0]}" > postdeploy-reports/zap/exit-code.txt
+
+      - name: Apply security severity gate
+        if: matrix.tool == 'testssl' || matrix.tool == 'zap'
+        run: bun scripts/postdeploy/gate.ts "${{ matrix.tool }}"
+
+      - name: Collect links from every deployed page
+        if: matrix.tool == 'lychee'
+        run: bun run postdeploy:links
+
+      - name: Prepare pinned lychee binary
+        if: matrix.tool == 'lychee'
+        run: bun scripts/quality/setup.ts lychee
+
+      - name: Check internal and external links
+        if: matrix.tool == 'lychee'
+        run: .tools/quality/lychee --config .github/audits/lychee.toml --format markdown --output postdeploy-reports/lychee/report.md postdeploy-reports/lychee/urls.txt
+
+      - name: Install Lighthouse browser
+        if: matrix.tool == 'lighthouse'
+        run: bun --bun node_modules/playwright/cli.js install --with-deps chromium
+
+      - name: Audit production performance and SEO
+        if: matrix.tool == 'lighthouse'
+        run: bun run postdeploy:lighthouse
+
+      - name: Save audit reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: postdeploy-${{ matrix.tool }}
+          path: |
+            postdeploy-reports/${{ matrix.tool }}/
+            .lighthouseci/
+          include-hidden-files: true
+          if-no-files-found: warn
+          retention-days: 14

@@ -20,6 +20,38 @@ permissions:
   pull-requests: write
 
 jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@v2
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - run: bun install --frozen-lockfile
+      - run: bunx playwright install --with-deps chromium
+      - run: bun run quality:setup
+      - run: bun run quality:test
+      - run: bun run quality
+      - name: Upload quality evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: quality-reports
+          path: |
+            quality-reports/
+            .lighthouseci/
+          include-hidden-files: true
+          if-no-files-found: ignore
+          retention-days: 14
+
   preview:
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -42,6 +74,26 @@ jobs:
 
       # Builds dist/ then runs the suite (visual tests skip: screenshots are local-only).
       - run: bun run test
+
+      - name: Verify accessibility runner failure behavior
+        run: bun run a11y:test
+        env:
+          A11Y_NETNS_MODE: sudo
+
+      - name: Run all three accessibility engines offline
+        run: bun run a11y:scan
+        env:
+          IBM_TELEMETRY_DISABLED: 'true'
+          A11Y_NETNS_MODE: sudo
+
+      - name: Upload accessibility evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: accessibility-reports
+          path: accessibility-reports/latest/
+          if-no-files-found: ignore
+          retention-days: 7
 
       - name: Upload Playwright report
         if: failure()

@@ -11,7 +11,7 @@ test('all pages reflow at 320px with text enlarged to 200%', async ({ page }) =>
   }
   await page.goto('/out-of-runway-the-fy27-bcsd-budget/');
   await page.addStyleTag({ content: 'html { font-size: 200%; }' });
-  const table = page.getByRole('region', { name: 'Scrollable table' }).first();
+  const table = page.getByRole('region', { name: 'Scrollable table 1' }).first();
   await table.focus();
   await expect(table).toBeFocused();
   await page.keyboard.press('ArrowRight');

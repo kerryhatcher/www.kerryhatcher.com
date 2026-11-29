@@ -1,5 +1,5 @@
 import { execFileSync } from 'node:child_process';
-import { cpSync, existsSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { extname, join, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -24,13 +24,33 @@ function buildDocs({ base, site, logger }) {
   logger.info('building rusty-dev docs');
   execFileSync('bun', ['install', '--frozen-lockfile'], { cwd: WEB, env, stdio: 'inherit' });
   execFileSync('bun', ['run', 'build'], { cwd: WEB, env, stdio: 'inherit' });
+  makeDocsAccessible(`${WEB}dist`);
   writeFileSync(`${WEB}dist/${MARKER}`, stamp(base, site));
 }
 
 // Records which base/site the cached docs build was made for, so `astro dev`
 // never reuses output from a standalone build (whose base is /rusty-dev).
+// Keep hosting accessibility fixes here rather than leaving uncommitted changes
+// inside the upstream submodule. This runs for both preview and production builds.
+function makeDocsAccessible(dir) {
+  for (const entry of readdirSync(dir, { withFileTypes: true })) {
+    const path = join(dir, entry.name);
+    if (entry.isDirectory()) makeDocsAccessible(path);
+    else if (entry.name.endsWith('.html')) {
+      const html = readFileSync(path, 'utf8')
+        .replace(/<aside\b(?![^>]*\baria-label=)([^>]*class="[^"]*right-sidebar-container[^"]*"[^>]*)>/g, '<aside aria-label="On this page"$1>')
+        .replace(/<(pre|table)(?=[\s>])(?![^>]*\btabindex=)/g, '<$1 tabindex="0"')
+        .replace(/<button\b[^>]*data-open-modal[^>]*>[\s\S]*?<\/button>/g, button =>
+          // The shortcut hint is supplemental; keep it out of the button's
+          // visible label while preserving the Search name on icon-only mobile.
+          button.replace(/<kbd\b[\s\S]*?<\/kbd>\s*<\/kbd>/g, ''));
+      writeFileSync(path, html);
+    }
+  }
+}
+
 const MARKER = '.built-for';
-const stamp = (base, site) => `${base} ${site}\n`;
+const stamp = (base, site) => `${base} ${site} accessibility-v1\n`;
 const cacheIsCurrent = (root, base, site) =>
   existsSync(`${root}/${MARKER}`) && readFileSync(`${root}/${MARKER}`, 'utf8') === stamp(base, site);
 
