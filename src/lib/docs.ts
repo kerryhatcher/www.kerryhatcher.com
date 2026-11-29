@@ -20,4 +20,10 @@ export const docSites: DocSite[] = [
       'Production Rust project setup: tooling, CI/CD, security, testing, release, and governance patterns.',
     repo: 'https://github.com/kerryhatcher/rusty-dev',
   },
+  {
+    title: 'Sonim XP8',
+    url: '/xp8/',
+    description: 'Hardware, firmware, and mainline Linux reference for the Sonim XP8 (XP8800).',
+    repo: 'https://github.com/kerryhatcher/xp8',
+  },
 ];

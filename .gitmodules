@@ -1,3 +1,6 @@
 [submodule "vendor/rusty-dev"]
 	path = vendor/rusty-dev
 	url = https://github.com/kerryhatcher/rusty-dev.git
+[submodule "vendor/xp8"]
+	path = vendor/xp8
+	url = https://github.com/kerryhatcher/xp8.git

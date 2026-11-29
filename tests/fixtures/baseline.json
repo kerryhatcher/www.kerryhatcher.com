@@ -4463,7 +4463,7 @@
       "text": "Docs"
      }
     ],
-    "text": "Docs Reference documentation and guides I maintain, each published as its own site. Production Rust Production Rust project setup: tooling, CI/CD, security, testing, release, and governance patterns. /rust-dev/ Source on GitHub",
+    "text": "Docs Reference documentation and guides I maintain, each published as its own site. Production Rust Production Rust project setup: tooling, CI/CD, security, testing, release, and governance patterns. /rust-dev/ Source on GitHub Sonim XP8 Hardware, firmware, and mainline Linux reference for the Sonim XP8 (XP8800). /xp8/ Source on GitHub",
     "links": [
      {
       "text": "Production Rust Production Rust project setup: tooling, CI/CD, security, testing, release, and governance patterns. /rust-dev/",
@@ -4472,6 +4472,14 @@
      {
       "text": "Source on GitHub",
       "href": "https://github.com/kerryhatcher/rusty-dev"
+     },
+     {
+      "text": "Sonim XP8 Hardware, firmware, and mainline Linux reference for the Sonim XP8 (XP8800). /xp8/",
+      "href": "/xp8/"
+     },
+     {
+      "text": "Source on GitHub",
+      "href": "https://github.com/kerryhatcher/xp8"
      }
     ],
     "images": [],
@@ -4485,10 +4493,10 @@
      "code": 0,
      "ul": 1,
      "ol": 0,
-     "li": 1,
+     "li": 2,
      "blockquote": 0,
      "proseElements": 0,
-     "shellElements": 12
+     "shellElements": 18
     },
     "outline": [
      "0:main[id=main]",
@@ -4498,6 +4506,12 @@
      "3:p.page__dek[data-reveal]",
      "2:div.page__body[data-reveal]",
      "3:ul.doc-list",
+     "4:li.doc-list__item",
+     "5:a.doc-list__link",
+     "6:span.doc-list__title",
+     "6:span.doc-list__desc",
+     "6:span.doc-list__meta",
+     "5:a.doc-list__repo",
      "4:li.doc-list__item",
      "5:a.doc-list__link",
      "6:span.doc-list__title",
