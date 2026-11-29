@@ -2,6 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { cpSync, existsSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { extname, join, normalize, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { nameMermaidDiagrams } from './docs-accessibility.mjs';
 
 // Builds embedded Starlight submodules for the dev server and static deployment.
 const TYPES = {
@@ -30,7 +31,7 @@ function makeDocsAccessible(dir) {
     const path = join(dir, entry.name);
     if (entry.isDirectory()) makeDocsAccessible(path);
     else if (entry.name.endsWith('.html')) {
-      const html = readFileSync(path, 'utf8')
+      const html = nameMermaidDiagrams(readFileSync(path, 'utf8'))
         // Mermaid's dark edge labels otherwise render at 4.43:1 contrast.
         // A hosting override keeps diagram source and upstream files unchanged.
         .replace('</head>', '<style data-hosted-docs-contrast>html[data-theme=dark] .mermaid .labelBkg, html[data-theme=dark] .mermaid .edgeLabel, html[data-theme=dark] .mermaid .edgeLabel p { color: #eee !important; background-color: #222 !important; }</style></head>')
@@ -68,7 +69,7 @@ function submoduleHead(repoDir) {
     return '';
   }
 }
-const stamp = (base, site, rev) => `${base} ${site} ${rev} accessibility-v2\n`;
+const stamp = (base, site, rev) => `${base} ${site} ${rev} accessibility-v3\n`;
 const cacheIsCurrent = (root, base, site, rev) =>
   existsSync(`${root}/${MARKER}`) && readFileSync(`${root}/${MARKER}`, 'utf8') === stamp(base, site, rev);
 

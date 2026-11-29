@@ -9,6 +9,7 @@ import AxeBuilder from '@axe-core/playwright';
 import { profiles, axeTags, ibmPolicy } from './config';
 import { discoverPages, isAllowedRequest } from './site';
 import { resolveModernColors } from './colors';
+import { waitForRenderedDiagrams } from './ready';
 
 const { values } = parseArgs({ options: {
   path: { type: 'string', multiple: true }, profile: { type: 'string', multiple: true },
@@ -104,6 +105,7 @@ try {
       try {
         const response = await page.goto(origin + entry.path, { waitUntil: 'load', timeout: 30000 });
         if (response?.status() !== 200) throw new Error(`Unexpected HTTP ${response?.status()}`);
+        await waitForRenderedDiagrams(page);
         if (engines.includes('axe')) {
           try {
             const scan = await new AxeBuilder({ page }).withTags(axeTags).analyze();
@@ -144,6 +146,7 @@ try {
               return request.abort();
             });
             await pp.goto(origin + entry.path, { waitUntil: 'load', timeout: 30000 });
+            await waitForRenderedDiagrams(pp, true);
             const scan = await pa11y(origin + entry.path, { browser: puppeteerBrowser, page: pp, ignoreUrl: true, viewport: { width: profile.width, height: profile.height }, runners: ['htmlcs'], standard: 'WCAG2AA', includeWarnings: true, includeNotices: true, timeout: 60000 });
             results.pa11y.push({ path: entry.path, profile: profile.name,
               violations: scan.issues.filter((item: any) => item.type === 'error'),

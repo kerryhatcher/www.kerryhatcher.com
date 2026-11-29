@@ -3,6 +3,7 @@ import { expect, test } from '@playwright/test';
 import { ORIGIN, SITE_DIR } from './support/site';
 import { discoverPages } from '../scripts/accessibility/site';
 import { axeTags } from '../scripts/accessibility/config';
+import { waitForRenderedDiagrams } from '../scripts/accessibility/ready';
 
 const routes = discoverPages(SITE_DIR).filter(page => !page.redirect).map(page => page.path);
 for (const { colorScheme, width } of [
@@ -18,6 +19,7 @@ for (const { colorScheme, width } of [
     const failures: unknown[] = [];
     for (const path of routes) {
       await page.goto(path);
+      await waitForRenderedDiagrams(page);
       // Redirect stubs are navigation mechanisms, not rendered reading surfaces.
       if (await page.locator('meta[http-equiv="refresh"]').count()) continue;
       const results = await new AxeBuilder({ page }).withTags(axeTags).analyze();
