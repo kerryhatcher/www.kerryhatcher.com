@@ -49,3 +49,7 @@ deploy-check:
 # Remove build output and caches.
 clean:
     rm -rf dist .astro test-results playwright-report
+
+# Local SonarQube Cloud scan (needs SONAR_TOKEN and the sonar-scanner CLI).
+sonar:
+    sonar-scanner
