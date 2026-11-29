@@ -17,13 +17,15 @@ feature_image_caption: "Linux starting up on the Sonim XP8, one penguin per CPU 
 
 Today we will be talking about an old phone, a webcam, and how a few AI agents kept a perfectly good piece of hardware out of the trash.
 
-The phone is a Sonim XP8. If you've never seen one, it's a rugged handset built for people who work outside. It has a screwed-down case rated IP68/IP69K (dust, water, and pressure washers), a 4,900 mAh battery you can swap out, a touchscreen that works with gloves on, and dedicated push-to-talk (PTT) and SOS keys on the side. I really like this phone, and there is nothing wrong with the hardware on mine.
+The phone is a Sonim XP8. If you've never seen one, it's a rugged handset built for people who work outside. It has a screwed-down case rated IP68/IP69K (dust, water, and pressure washers), a 4,900 mAh battery you can swap out, a touchscreen that works with gloves on, and dedicated push-to-talk (PTT) and SOS keys on the side. There is nothing wrong with the hardware on mine.
 
-The software is another story. My unit runs Android 10 with a security patch level of March 1, 2022, on top of a 4.4 Linux kernel. Sonim stopped shipping updates for it, so that is where it stays. AT&T wasn't able to carrier-unlock it either, due to a technical problem on their end. To top it off, the setting that lets you unlock the bootloader (the small program that decides what operating system the phone is allowed to start) was greyed out.
+The software is another story. To be honest, this phone was always sluggish running Android, and it was always way behind on Android versions. I've long thought that if I could just load my own thing on it, it would really shine with that rugged hardware and those physical buttons.
+
+Then the updates stopped altogether. My unit runs Android 10 with a security patch level of March 1, 2022, on top of a 4.4 Linux kernel. Sonim stopped shipping updates for it, so that is where it stays. For comparison, the current version of Android is 17, which came out this past June. That puts my phone seven major versions behind, with more than four and a half years of monthly security patches it never received. The kernel is even further back. The 4.4 series first came out in January of 2016, and the latest stable Linux release today is 7.3. That is a gap of nearly eleven years. AT&T wasn't able to carrier-unlock it either, due to a technical problem on their end. To top it off, the setting that lets you unlock the bootloader (the small program that decides what operating system the phone is allowed to start) was greyed out.
 
 So I had a phone with years of life left in the hardware and none left in the software. New vulnerabilities get published every single week, and a phone frozen in early 2022 gets none of the fixes. That's just not something I'm willing to put on my network. Usually the next stop for a device like this is a drawer, and after the drawer comes the landfill.
 
-The good news is that it's not going to the landfill. As of this week my XP8 boots a current mainline Linux kernel (7.2) from a microSD card, and the display, touch, GPU, speakers, charging, both cameras, and Bluetooth all work. I did it with AI agents, and I can tell you I don't think I would have gotten there without them.
+The good news is that it's not going to the landfill. As of this week my XP8 boots a mainline Linux kernel (7.2, just one release behind the newest) from a microSD card, and the display, touch, GPU, speakers, charging, both cameras, and Bluetooth all work. I did it with AI agents, and I can tell you I don't think I would have gotten there without them.
 
 ## So why do phones like this end up in the trash?
 
@@ -97,6 +99,8 @@ The webcam also has a microphone. So when the agent got the speakers working, I 
 
 It tried the same trick on the vibration motor, and I have to give it credit for being honest about the result. The recordings were only about 3.9 dB louder at the motor's drive frequency while it was running. The log calls that "a weak hint, not proof. Still to be felt by a person."
 
+It turns out a person wasn't needed after all. The next day the agent got the phone's accelerometer working, and then used it to let the phone feel itself shake. It recorded the motion sensor, fired the vibration motor for 2.5 seconds in the middle of the recording, and compared. With the motor off the phone measured about 0.03 m/s² of movement. With the motor running it measured about 0.39, which is more than ten times as much. It ran the whole thing a second time and got the same answer. So the phone confirmed its own buzz!
+
 ## What happened when I left the room
 
 That evening I was gone for several hours. Before I left I told the agent to finish whatever it could without me. The limits stayed the same: test boots from the SD card only, and nothing that touches the internal storage or the modem.
@@ -148,7 +152,7 @@ Also, SOS doesn't actually call anyone yet. Deciding what it should do was one o
 
 To be clear, this is not a daily driver yet and I don't want to oversell it.
 
-Here is what works on mainline Linux today: the display, touch, the GPU, charging and the battery gauge, the flashlight, the status LED, both speakers, both camera sensors, the accelerometer, Bluetooth, and all nine physical keys. The cellular modem boots up as well. Wi-Fi is the open fight. Its firmware loads, reports that it is ready, and then crashes about 130 milliseconds later. Linux still runs from the SD card, and stock Android is still sitting on the internal storage in case I need it.
+Here is what works on mainline Linux today: the display, touch, the GPU, charging and the battery gauge, the flashlight, the status LED, both speakers, both camera sensors, the accelerometer, the vibration motor, Bluetooth, and all nine physical keys. The cellular modem boots up as well. Wi-Fi is the open fight. Its firmware loads, reports that it is ready, and then crashes about 130 milliseconds later. Linux still runs from the SD card, and stock Android is still sitting on the internal storage in case I need it.
 
 After three days there are 312 webcam photos in the evidence folder and 153 commits in the repo.
 
