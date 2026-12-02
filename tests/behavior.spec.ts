@@ -305,7 +305,7 @@ test.describe('home pagination', () => {
     await expect(page.locator('.post-card')).toHaveCount(12);
     await expect(page.locator('.post-card--featured')).toHaveCount(1);
     await expect(page.locator('.post-card--large')).toHaveCount(2);
-    await expect(page.locator('.archive__meta')).toContainText('43 pieces');
+    await expect(page.locator('.archive__meta')).toContainText('44 pieces');
     await expect(page.locator('.pager__prev a')).toHaveCount(0);
     await expect(page.locator('.pager__next a')).toHaveAttribute('href', '/page/2/');
   });
@@ -324,21 +324,21 @@ test.describe('home pagination', () => {
     await expect(page).toHaveURL('/page/2/');
   });
 
-  test('last page has no Older link; cards total 43 across pages', async ({ page }) => {
+  test('last page has no Older link; cards total 44 across pages', async ({ page }) => {
     let total = 0;
     for (const p of ['/', '/page/2/', '/page/3/', '/page/4/']) {
       await page.goto(p);
       total += await page.locator('.post-card').count();
     }
-    expect(total).toBe(43);
+    expect(total).toBe(44);
     await expect(page.locator('.pager__next a')).toHaveCount(0);
   });
 
   test('a card opens its post', async ({ page }) => {
     await page.goto('/');
     await page.locator('.post-card--featured a').click();
-    await expect(page).toHaveURL(POST);
-    await expect(page.locator('h1')).toHaveText('Out of Runway: The FY27 BCSD Budget');
+    await expect(page).toHaveURL('/saving-a-sonim-xp8-from-the-landfill/');
+    await expect(page.locator('h1')).toHaveText('Saving a Sonim XP8 from the Landfill with a Webcam and a Keyboard Hub');
     await page.getByRole('link', { name: /Back to writing/ }).click();
     await expect(page).toHaveURL('/');
   });
