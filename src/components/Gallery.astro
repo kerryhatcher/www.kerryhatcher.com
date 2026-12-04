@@ -31,9 +31,9 @@ const { title, introduction, kind, items } = Astro.props;
       <div class="toolbar" hidden>
         <span>Featured {kind}</span>
         <output aria-live="off">01 / {items.length}</output>
-        <button data-prev aria-label={`Previous ${kind}`}>←</button>
-        <button data-play aria-label="Pause rotation">Ⅱ</button>
-        <button data-next aria-label={`Next ${kind}`}>→</button>
+        <button type="button" data-prev aria-label={`Previous ${kind}`}>←</button>
+        <button type="button" data-play aria-label="Pause rotation">Ⅱ</button>
+        <button type="button" data-next aria-label={`Next ${kind}`}>→</button>
       </div>
     </section>
     <h2 class="directory">{kind === "guide" ? "Browse the guides" : "All projects"} <small>({items.length})</small></h2>
@@ -82,7 +82,7 @@ const { title, introduction, kind, items } = Astro.props;
   rotate(playing);
 </script>
 <style>
-.gallery{max-width:var(--col-max);margin:auto;padding:clamp(2rem,5vw,4rem) var(--gutter) 6rem}
+.gallery{overflow-wrap:anywhere;max-width:var(--col-max);margin:auto;padding:clamp(2rem,5vw,4rem) var(--gutter) 6rem}
 header{display:flex;align-items:baseline;gap:1.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
 h1,h2,h3,p{margin:0}
 h1{font-size:clamp(2.4rem,4vw,3.5rem);letter-spacing:-.04em;line-height:1.1}
@@ -94,7 +94,7 @@ header p,.grid p{color:var(--ink-soft)}
 .copy h2{font-size:clamp(2rem,4.6vw,4.4rem);letter-spacing:-.04em;line-height:1.05;overflow-wrap:anywhere}
 .copy p{line-height:1.5;color:var(--ink-soft);margin:.9rem 0 1.4rem;max-width:45ch}
 .copy a{font-weight:650;color:var(--accent-2);text-underline-offset:.3em}
-.toolbar{display:flex;align-items:center;border-top:1px solid var(--rule);gap:.25rem;padding:.25rem .6rem .25rem 1.2rem;font:.78rem var(--font-mono)}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;border-top:1px solid var(--rule);gap:.25rem;padding:.25rem .6rem .25rem 1.2rem;font:.78rem var(--font-mono)}
 .toolbar[hidden]{display:none}
 output{margin-left:auto;margin-right:.75rem;color:var(--ink-soft)}
 button{width:44px;height:44px;background:transparent;color:var(--ink);border:0;font-size:1.15rem;cursor:pointer}
