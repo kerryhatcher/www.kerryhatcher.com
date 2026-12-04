@@ -13806,7 +13806,7 @@
       "text": "Skills↗"
      }
     ],
-    "text": "Projects Software I build and maintain. RustyWX A cross-platform desktop weather app that streams live NEXRAD Doppler radar. Explore project ↗ DOPPLER RADAR Featured project 01 / 12 ← ▷ → All projects (12) DOPPLER RADAR RustyWX ↗ A cross-platform desktop weather app that streams live NEXRAD Doppler radar. Rust · Linux · macOS · Windows · AGPL-3.0 REPOSITORY ANALYSIS Bessemer ↗ See which Rust best practices your project follows and get a specific fix for each gap. Rust · Offline · MIT PROJECT DOCUMENTATION Banger Readme ↗ Create an attractive guide that shows newcomers what your project does and how to try it. Rust · Offline · MIT SOLID MODELING CAD Skills ↗ Design a circuit board or test how a part bends under load before you print it. Python · CadQuery · KiCad · PrusaSlicer · MIT NETWORK AUDIT Defenderemus ↗ A tool for network defenders to find outdated software, review SSH and TLS settings, and track fixes. Rust · Slint desktop app · AGPL-3.0 CONTEXT GAUGE FerrisBar ↗ A Claude Code statusline renderer in Rust with a context gauge that warns before auto-compaction. Rust · Apache-2.0 PROSE REVIEW NoBotRS ↗ An offline Rust CLI for prose review and copyediting. Editing prompts, not authorship verdicts. Rust · Offline · MIT OPERATING SYSTEM HATOS ↗ A small Linux system with a Rust userspace from PID 1, a custom Wayland compositor, and a Slint launcher. Rust · Raspberry Pi 3 B · GPL-3.0 VERSION CONTROL Gor ↗ A fast, self-contained GitHub CLI written in Rust. Rust · Linux · macOS · Windows AGENT HARNESS CherryPi ↗ Pi, but a different flavor. Rust · MIT PAGE RENDERING CherryPi Fetch ↗ A tool that humans and agents can use to fetch data from most public pages, even SPAs. Rust · Servo · MIT AGENT TOOLS Skills ↗ Universal AI agent skills, installable into Claude Code, Cursor, Codex, and many other agents. Shell · Markdown · MIT",
+    "text": "Projects Software I build and maintain. RustyWX A cross-platform desktop weather app that streams live NEXRAD Doppler radar. Explore project ↗ DOPPLER RADAR Featured project 01 / 12 ← ▷ → All projects (12) DOPPLER RADAR RustyWX ↗ A cross-platform desktop weather app that streams live NEXRAD Doppler radar. Rust · Linux · macOS · Windows · AGPL-3.0 REPOSITORY ANALYSIS Bessemer ↗ See which Rust best practices your project follows and get a specific fix for each gap. Rust · Offline · MIT PROJECT DOCUMENTATION Banger Readme ↗ Create an attractive guide that shows newcomers what your project does and how to try it. Rust · Offline · MIT SOLID MODELING CAD Skills ↗ Design a circuit board or test how a part bends under load before you print it. Python · CadQuery · KiCad · PrusaSlicer · MIT NETWORK AUDIT Defenderemus ↗ A tool for network defenders to find outdated software, review SSH and TLS settings, and track fixes. Rust · Slint desktop app · AGPL-3.0 CONTEXT GAUGE FerrisBar ↗ A Claude Code statusline renderer in Rust with a context gauge that warns before auto-compaction. Rust · Apache-2.0 PROSE REVIEW NoBotRS ↗ An offline Rust CLI for prose review and copyediting. Editing prompts, not authorship verdicts. Rust · Offline · MIT OPERATING SYSTEM HATOS ↗ A Raspberry Pi 3 B operating system written in Rust, from its own bare-metal kernel up to a Wayland compositor and Slint launcher. Rust · Custom kernel · Raspberry Pi 3 B · GPL-3.0 VERSION CONTROL Gor ↗ A fast, self-contained GitHub CLI written in Rust. Rust · Linux · macOS · Windows AGENT HARNESS CherryPi ↗ Pi, but a different flavor. Rust · MIT PAGE RENDERING CherryPi Fetch ↗ A tool that humans and agents can use to fetch data from most public pages, even SPAs. Rust · Servo · MIT AGENT TOOLS Skills ↗ Universal AI agent skills, installable into Claude Code, Cursor, Codex, and many other agents. Shell · Markdown · MIT",
     "links": [
      {
       "text": "Explore project ↗",
@@ -13885,7 +13885,7 @@
       "href": "/projects/nobotrs/"
      },
      {
-      "text": "Operating system HATOS↗ A small Linux system with a Rust userspace from PID 1, a custom Wayland compositor, and a Slint launcher.Rust · Raspberry Pi 3 B · GPL-3.0",
+      "text": "Operating system HATOS↗ A Raspberry Pi 3 B operating system written in Rust, from its own bare-metal kernel up to a Wayland compositor and Slint launcher.Rust · Custom kernel · Raspberry Pi 3 B · GPL-3.0",
       "href": "/projects/hatos/"
      },
      {
@@ -19499,8 +19499,8 @@
     "og:title": "HATOS",
     "author": "Kerry Hatcher",
     "og:locale": "en_US",
-    "description": "What happens between switching on a Raspberry Pi and opening an app? HATOS is a small Linux system that lets you explore those steps.",
-    "twitter:description": "What happens between switching on a Raspberry Pi and opening an app? HATOS is a small Linux system that lets you explore those steps.",
+    "description": "What happens between switching on a Raspberry Pi and opening an app? HATOS is a small operating system, kernel included, that lets you explore those steps.",
+    "twitter:description": "What happens between switching on a Raspberry Pi and opening an app? HATOS is a small operating system, kernel included, that lets you explore those steps.",
     "og:url": "https://www.kerryhatcher.com/projects/hatos/",
     "og:site_name": "Kerry Hatcher",
     "og:type": "website",
@@ -19526,7 +19526,7 @@
       "@type": "Person",
       "name": "Kerry Hatcher"
      },
-     "description": "What happens between switching on a Raspberry Pi and opening an app? HATOS is a small Linux system that lets you explore those steps.",
+     "description": "What happens between switching on a Raspberry Pi and opening an app? HATOS is a small operating system, kernel included, that lets you explore those steps.",
      "headline": "HATOS",
      "url": "https://www.kerryhatcher.com/projects/hatos/",
      "name": "Kerry Hatcher"
@@ -19588,7 +19588,7 @@
       "text": "Explore the project"
      }
     ],
-    "text": "← All projects HATOS What happens between switching on a Raspberry Pi and opening an app? HATOS is a small Linux system that lets you explore those steps. OPERATING SYSTEM Following a computer through startup Switch on the Pi and Linux starts. HATOS starts the tools that run in the background, draws the windows, and shows the apps you can open. Choose Notes and you have a place to type. Open System Monitor and you can see how much memory is left. Who it’s for People curious about how operating systems work Where it runs Designed for the Raspberry Pi 3 B Choose Notes to open a scratchpad, or System Monitor to see how much memory the Pi is using. The monitor shows CPU and memory use. In this test, QEMU supplies the temperature reading. ← 1 / 2 → Explore the project GitHub repository Technical details",
+    "text": "← All projects HATOS What happens between switching on a Raspberry Pi and opening an app? HATOS is a small operating system, kernel included, that lets you explore those steps. OPERATING SYSTEM Following a computer through startup Switch on the Pi and the HATOS kernel starts. HATOS starts the tools that run in the background, draws the windows, and shows the apps you can open. Choose Notes and you have a place to type. Open System Monitor and you can see how much memory is left. Who it’s for People curious about how operating systems work Where it runs Designed for the Raspberry Pi 3 B Choose Notes to open a scratchpad, or System Monitor to see how much memory the Pi is using. The monitor shows temperature, CPU, memory, and storage readings. ← 1 / 2 → Explore the project GitHub repository Technical details",
     "links": [
      {
       "text": "← All projects",
@@ -19664,10 +19664,10 @@
      "3:.prose"
     ],
     "proseHashes": [
-     "edfcd6786a9ffa72ac2a027ff6c1595c2ae96bf0"
+     "14d11dc25291682852e73901e363c12ecec58cb3"
     ],
     "proseLengths": [
-     3689
+     3848
     ]
    }
   },

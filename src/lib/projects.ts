@@ -333,13 +333,13 @@ export const projects: Project[] = [
   {
     slug: 'hatos',
     name: 'HATOS',
-    tagline: 'A small Linux system with a Rust userspace from PID 1, a custom Wayland compositor, and a Slint launcher.',
+    tagline: 'A Raspberry Pi 3 B operating system written in Rust, from its own bare-metal kernel up to a Wayland compositor and Slint launcher.',
     overview: {
-      introduction: "What happens between switching on a Raspberry Pi and opening an app? HATOS is a small Linux system that lets you explore those steps.",
+      introduction: "What happens between switching on a Raspberry Pi and opening an app? HATOS is a small operating system, kernel included, that lets you explore those steps.",
       audience: "People curious about how operating systems work",
       setting: "Designed for the Raspberry Pi 3 B",
       exampleTitle: "Following a computer through startup",
-      example: "Switch on the Pi and Linux starts. HATOS starts the tools that run in the background, draws the windows, and shows the apps you can open. Choose Notes and you have a place to type. Open System Monitor and you can see how much memory is left.",
+      example: "Switch on the Pi and the HATOS kernel starts. HATOS starts the tools that run in the background, draws the windows, and shows the apps you can open. Choose Notes and you have a place to type. Open System Monitor and you can see how much memory is left.",
     },
     screenshots: [
       {
@@ -352,16 +352,16 @@ export const projects: Project[] = [
       {
         src: "/assets/images/projects/hatos/monitor.webp",
         alt: "HATOS system monitor with CPU, memory, and filesystem readings.",
-        caption: "The monitor shows CPU and memory use. In this test, QEMU supplies the temperature reading.",
+        caption: "The monitor shows temperature, CPU, memory, and storage readings.",
         width: 1024,
         height: 768,
       },
     ],
     summary: [
-      'HATOS stands for HATcher Operating System. It runs on the Raspberry Pi 3 B. Rust code starts services, draws windows, and connects the Pi to a network. It also lets you sign in from another computer with SSH.',
-      'The programs ship together in the file Linux loads at startup. To test them, HATOS uses QEMU to act as a spare Pi. Tests check that it starts, reads the keyboard, opens the launcher, and accepts an SSH connection.',
+      'HATOS stands for HATcher Operating System. It runs on the Raspberry Pi 3 B, and Rust code covers every layer. A custom kernel talks to the hardware. Rust programs start services, draw windows, and connect the Pi to a network. You can sign in from another computer with SSH.',
+      'On a real Pi, the kernel drives the HDMI screen, USB keyboard and mouse, wired and Wi-Fi networking, audio, the microSD card, and 1080p video playback. If you prefer, you can build HATOS with the Linux kernel instead. To test it, HATOS uses QEMU to act as a spare Pi, and it also has checks that run on a real board.',
     ],
-    facts: ['Rust', 'Raspberry Pi 3 B', 'GPL-3.0'],
+    facts: ['Rust', 'Custom kernel', 'Raspberry Pi 3 B', 'GPL-3.0'],
     links: [{ label: 'GitHub repository', href: 'https://github.com/kerryhatcher/hatos' }],
   },
   {
