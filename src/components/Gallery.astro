@@ -1,0 +1,119 @@
+---
+import ProjectPlate from './ProjectPlate.astro';
+
+interface GalleryItem {
+  name: string;
+  slug: string;
+  description: string;
+  href: string;
+  meta?: string;
+  chapters?: {title: string; path: string}[];
+  repo?: string;
+}
+interface Props {
+  title: string;
+  introduction: string;
+  kind: 'project' | 'guide';
+  items: GalleryItem[];
+}
+const { title, introduction, kind, items } = Astro.props;
+---
+  <article class:list={["gallery", {guides: kind === "guide"}]}>
+    <header><h1>{title}</h1><p>{introduction}</p></header>
+    <section class="feature" aria-label={`Featured ${kind}s`} aria-roledescription="carousel">
+      {items.map((p,i) => <div class="slide" hidden={i !== 0}>
+        <div class="copy">
+          <h2>{p.name}</h2><p>{p.description}</p>
+          <a href={p.href}>{kind === "guide" ? "Read guide" : "Explore project"} <span aria-hidden="true">↗</span></a>
+        </div>
+        <ProjectPlate slug={p.slug}/>
+      </div>)}
+      <div class="toolbar" hidden>
+        <span>Featured {kind}</span>
+        <output aria-live="off">01 / {items.length}</output>
+        <button data-prev aria-label={`Previous ${kind}`}>←</button>
+        <button data-play aria-label="Pause rotation">Ⅱ</button>
+        <button data-next aria-label={`Next ${kind}`}>→</button>
+      </div>
+    </section>
+    <h2 class="directory">{kind === "guide" ? "Browse the guides" : "All projects"} <small>({items.length})</small></h2>
+    <ul class="grid">
+      {items.map(p => <li><a href={p.href}>
+        <div class="thumbnail"><ProjectPlate slug={p.slug}/></div>
+        <h3>{p.name}<span aria-hidden="true">↗</span></h3>
+        <p>{p.description}</p>{p.meta && <small>{p.meta}</small>}
+      </a>
+        {p.chapters && <ul class="chapters">{p.chapters.map(chapter => <li><a href={p.href + chapter.path}>{chapter.title}</a></li>)}</ul>}
+        {p.repo && <a class="source" href={p.repo}>Source on GitHub</a>}
+      </li>)}
+    </ul>
+  </article>
+
+<script>
+  const slides = Array.from(document.querySelectorAll<HTMLElement>('.slide'));
+  const toolbar = document.querySelector<HTMLElement>('.toolbar')!;
+  const play = toolbar.querySelector('button[data-play]')!;
+  const output = toolbar.querySelector('output')!;
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let playing = !motion.matches;
+  let current = 0;
+  let timer: number;
+  function show(offset: number) {
+    slides[current].hidden = true;
+    current = (current + offset + slides.length) % slides.length;
+    slides[current].hidden = false;
+    output.value = String(current + 1).padStart(2,'0') + ' / ' + slides.length;
+  }
+  function rotate(active: boolean) {
+    playing = active;
+    clearInterval(timer);
+    play.textContent = active ? 'Ⅱ' : '▷';
+    play.setAttribute('aria-label', active ? 'Pause rotation' : 'Start rotation');
+    output.setAttribute('aria-live', active ? 'off' : 'polite');
+    if (active) timer = window.setInterval(() => {
+      if (!document.hidden && !toolbar.parentElement?.matches(':hover') && !slides[current].contains(document.activeElement)) show(1);
+    }, 8000);
+  }
+  toolbar.hidden = false;
+  toolbar.querySelector('[data-prev]')!.addEventListener('click', () => { rotate(false); show(-1); });
+  toolbar.querySelector('[data-next]')!.addEventListener('click', () => { rotate(false); show(1); });
+  play.addEventListener('click', () => rotate(!playing));
+  motion.addEventListener('change', () => rotate(!motion.matches));
+  rotate(playing);
+</script>
+<style>
+.gallery{max-width:var(--col-max);margin:auto;padding:clamp(2rem,5vw,4rem) var(--gutter) 6rem}
+header{display:flex;align-items:baseline;gap:1.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(2.4rem,4vw,3.5rem);letter-spacing:-.04em;line-height:1.1}
+header p,.grid p{color:var(--ink-soft)}
+.feature{border:1px solid var(--rule-strong);background:var(--paper-2)}
+.slide{display:grid;grid-template-columns:1fr 1.1fr}
+[hidden]{display:none}
+.copy{min-height:19rem;padding:clamp(1.5rem,4vw,3.5rem);display:flex;flex-direction:column;align-items:start;justify-content:center}
+.copy h2{font-size:clamp(2rem,4.6vw,4.4rem);letter-spacing:-.04em;line-height:1.05;overflow-wrap:anywhere}
+.copy p{line-height:1.5;color:var(--ink-soft);margin:.9rem 0 1.4rem;max-width:45ch}
+.copy a{font-weight:650;color:var(--accent-2);text-underline-offset:.3em}
+.toolbar{display:flex;align-items:center;border-top:1px solid var(--rule);gap:.25rem;padding:.25rem .6rem .25rem 1.2rem;font:.78rem var(--font-mono)}
+.toolbar[hidden]{display:none}
+output{margin-left:auto;margin-right:.75rem;color:var(--ink-soft)}
+button{width:44px;height:44px;background:transparent;color:var(--ink);border:0;font-size:1.15rem;cursor:pointer}
+button:hover{background:var(--rule)}
+.directory{margin:clamp(2.4rem,5vw,4rem) 0 1.25rem;font-size:1.75rem}
+small{font:.8rem var(--font-mono);color:var(--ink-muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:2.3rem 1.5rem;padding:0;list-style:none;margin:0}
+.grid a{display:block;text-decoration:none;color:var(--ink)}
+.thumbnail{height:9rem}
+h3{font-size:1.45rem;margin:.8rem 0 .35rem;display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+h3 span{font-size:1.05rem;color:var(--ink-muted)}
+.grid a:hover h3{text-decoration:underline;text-underline-offset:.2em}
+.grid p{font-size:.98rem;line-height:1.5;margin-bottom:.6rem}
+@media(max-width:640px){header{display:block}header p{margin-top:.45rem}.slide{grid-template-columns:1fr}.slide :global(.plate){order:-1;height:10rem}.copy{min-height:14rem}.toolbar{padding-left:.75rem}}
+
+.guides .thumbnail{height:10rem}
+.chapters{list-style:none;margin:1rem 0 .5rem;padding:0;border-top:1px solid var(--rule)}
+.chapters li{border-bottom:1px solid var(--rule)}
+.chapters a{padding:.7rem 0;color:var(--accent-2)}
+.chapters a:hover,.source:hover{text-decoration:underline}
+.grid .source{padding:.7rem 0;color:var(--ink-muted);font-size:.9rem}
+</style>

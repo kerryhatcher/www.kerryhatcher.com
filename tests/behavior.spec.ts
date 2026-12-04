@@ -107,16 +107,16 @@ test.describe('chrome', () => {
     await page.goto('/');
     await page.getByRole('navigation', { name: 'Primary' }).getByRole('link', { name: 'Projects' }).click();
     await expect(page).toHaveURL(/\/projects\/$/);
-    await page.getByRole('link', { name: /rustywx/ }).click();
+    await page.getByRole('link', { name: /RustyWX/ }).click();
     await expect(page).toHaveURL(/\/projects\/rustywx\/$/);
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText('rustywx');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('RustyWX');
     await expect(page.locator('.site-nav a[aria-current="page"]')).toHaveText('Projects');
     await expect(page.getByRole('link', { name: 'GitHub repository' })).toHaveAttribute('href', 'https://github.com/kerryhatcher/rustywx');
   });
 
   test('project screenshot carousel steps between slides and keeps images visible', async ({ page }) => {
     await page.goto('/projects/rustywx/');
-    const carousel = page.getByRole('region', { name: 'rustywx screenshots' });
+    const carousel = page.getByRole('region', { name: 'RustyWX screenshots' });
     await expect(carousel.locator('[aria-roledescription="slide"]')).toHaveCount(2);
     await expect(carousel.getByRole('button', { name: 'Previous screenshot' })).toHaveAttribute('aria-disabled', 'true');
     await carousel.getByRole('button', { name: 'Next screenshot' }).click();

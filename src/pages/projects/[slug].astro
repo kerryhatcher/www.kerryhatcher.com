@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import ProjectPlate from '../../components/ProjectPlate.astro';
 import Carousel from '../../components/Carousel.astro';
 import { projects } from '../../lib/projects';
 import { site } from '../../lib/site';
@@ -16,39 +17,43 @@ const path = Astro.url.pathname;
   seo={{
     title: `${project.name} | Projects | ${site.title}`,
     headline: project.name,
-    description: project.tagline,
+    description: project.overview.introduction,
     path,
     kind: 'website',
     jsonLdType: 'WebSite',
   }}
 >
-  <article class="page" data-reveal-stagger>
-    <header class="page__header">
-      <nav class="project-back" aria-label="Breadcrumb" data-reveal><a href="/projects/">&larr; All projects</a></nav>
-      <div class="project-title" data-reveal>
-        {project.logo && <img class="project-title__logo" src={project.logo.src} alt={project.logo.alt} width="56" height="56" />}
-        <h1 class="page__title">{project.name}</h1>
+  <article class="profile">
+    <nav class="project-back" aria-label="Breadcrumb"><a href="/projects/">&larr; All projects</a></nav>
+    <header class="page__header masthead">
+      <div class="intro">
+        <div class="project-title">
+          {project.logo && <img class="project-title__logo" src={project.logo.src} alt="" width="56" height="56" />}
+          <h1 class="page__title">{project.name}</h1>
+        </div>
+        <p>{project.overview.introduction}</p>
       </div>
-      <p class="page__dek" data-reveal>{project.tagline}</p>
+      <div class="art"><ProjectPlate slug={project.slug}/></div>
     </header>
-
-    <div class="page__body prose" data-reveal>
-      {project.summary.map((paragraph) => <p>{paragraph}</p>)}
-
-      <p class="project-facts">{project.facts.join(' · ')}</p>
-
-      {project.links.length > 0 && (
-        <ul class="project-links">
-          {project.links.map((link) => (
-            <li><a href={link.href} rel="noopener">{link.label}</a></li>
-          ))}
-        </ul>
-      )}
-
-      {project.install && (
-        <p class="project-install">Install: <code>{project.install}</code></p>
-      )}
-
+    <div class="page__body">
+      <div class="overview">
+        <section class="scenario">
+          <h2>{project.overview.exampleTitle}</h2>
+          <p>{project.overview.example}</p>
+          {project.slug === 'cherrypi' && <a href="/projects/cherrypi-fetch/">Explore CherryPi Fetch</a>}
+        </section>
+        <dl>
+          <dt>Who it’s for</dt><dd>{project.overview.audience}</dd>
+          <dt>Where it runs</dt><dd>{project.overview.setting}</dd>
+        </dl>
+      </div>
+      <div class="resources prose">
+        {project.overview.sections?.map(({ title, paragraphs }) => (
+          <section>
+            <h2>{title}</h2>
+            {paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+          </section>
+        ))}
       {project.screenshots && project.screenshots.length > 0 && (
         <Carousel label={`${project.name} screenshots`} images={project.screenshots} />
       )}
@@ -78,6 +83,54 @@ const path = Astro.url.pathname;
           ))}.
         </p>
       )}
+      <h2>Explore the project</h2>
+      {project.links.length > 0 && (
+        <ul class="project-links">
+          {project.links.map((link) => (
+            <li><a href={link.href} rel="noopener">{link.label}</a></li>
+          ))}
+        </ul>
+      )}
+
+      <details>
+        <summary>Technical details</summary>
+        {project.summary.map((paragraph) => <p>{paragraph}</p>)}
+        <p class="project-facts">{project.facts.join(' · ')}</p>
+      {project.install && (
+        <p class="project-install">Terminal command: <code>{project.install}</code></p>
+      )}
+
+      </details>
+      </div>
     </div>
   </article>
 </Base>
+
+<style>
+  .profile {max-width: 72rem; margin-inline: auto; padding: 2rem var(--gutter) 5rem;}
+  .project-back {margin-bottom: 1.25rem;}
+  .masthead, .page__body {max-width: none; margin: 0;}
+  .masthead {display: grid; grid-template-columns: 3fr 2fr; gap: 0; background: var(--paper-2); border: 1px solid var(--rule);}
+  .intro {padding: clamp(1.5rem, 4vw, 3.5rem); align-self: center; min-width: 0;}
+  .intro h1 {overflow-wrap: anywhere;}
+  .intro p {margin: 1rem 0 0; font-size: 1.25rem; line-height: 1.5; color: var(--ink-soft);}
+  .art {min-height: 13rem;}
+  .overview {display: grid; grid-template-columns: 3fr 2fr; align-items: start; gap: clamp(2rem, 5vw, 5rem); margin-block: 3rem;}
+  .scenario h2, .resources h2 {font-size: 1.65rem; line-height: 1.2;}
+  .scenario p, dd {line-height: 1.65; color: var(--ink-soft);}
+  .scenario p {margin-block: .85rem; font-size: 1.15rem;}
+  dl {margin: 0; border-block: 1px solid var(--rule); padding-block: 1rem;}
+  dt {font-weight: 650;}
+  dd {margin: .25rem 0 1rem;}
+  dd:last-child {margin-bottom: 0;}
+  .resources {max-width: 70ch;}
+  details {margin-top: 1.5rem; border-block: 1px solid var(--rule); padding-block: .4rem;}
+  summary {cursor: pointer; padding-block: .75rem; font-weight: 600;}
+  .project-install code {overflow-wrap: anywhere;}
+  @media(max-width: 650px) {
+    .masthead, .overview {grid-template-columns: 1fr;}
+    .art {height: 9rem; min-height: 0;}
+    .overview {margin-block: 2rem; gap: 1rem;}
+  }
+  @media print {.art {display: none;} .masthead {display: block;}}
+</style>
