@@ -78,6 +78,7 @@ const { title, introduction, kind, items } = Astro.props;
   toolbar.querySelector('[data-prev]')!.addEventListener('click', () => { rotate(false); show(-1); });
   toolbar.querySelector('[data-next]')!.addEventListener('click', () => { rotate(false); show(1); });
   play.addEventListener('click', () => rotate(!playing));
+  toolbar.parentElement?.addEventListener('focusin', () => { if (playing) rotate(false); });
   motion.addEventListener('change', () => rotate(!motion.matches));
   rotate(playing);
 </script>
