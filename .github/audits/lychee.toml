@@ -5,3 +5,19 @@ retry_wait_time = 5
 exclude_all_private = true
 include_fragments = "anchor-only"
 no_progress = true
+# Many hosts answer automated checks with 401/403/429 although the page exists.
+accept = ["100..=103", "200..=299", "401", "403", "429"]
+# Known-unreachable or flaky hosts and external anchors that are injected by
+# client-side scripts, so a plain fetch cannot find them.
+exclude = [
+  '\.onion',
+  '^https?://iuscommunity\.org/',
+  '^https?://www\.nics\.tennessee\.edu/',
+  '^https?://pkgs\.postmarketos\.org/',
+  '^https?://maps\.app\.goo\.gl/',
+  '^https?://commons\.m\.wikimedia\.org/.*#mw-jump-to-license',
+  '^https?://doc\.rust-lang\.org/rustc/lints/levels\.html#',
+  '^https://github\.com/kerryhatcher/rustywx#readme$',
+  '^https?://rust-lang\.github\.io/api-guidelines/necessities\.html#',
+  '^https?://www\.dnsperf\.com/',
+]
