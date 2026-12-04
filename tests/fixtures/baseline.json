@@ -4455,8 +4455,8 @@
     "og:title": "Docs",
     "author": "Kerry Hatcher",
     "og:locale": "en_US",
-    "description": "Reference documentation and guides I maintain, each published as its own site.",
-    "twitter:description": "Reference documentation and guides I maintain, each published as its own site.",
+    "description": "Field guides to building Rust software and understanding the Sonim XP8 phone.",
+    "twitter:description": "Field guides to building Rust software and understanding the Sonim XP8 phone.",
     "og:url": "https://www.kerryhatcher.com/docs/",
     "og:site_name": "Kerry Hatcher",
     "og:type": "website",
@@ -4472,7 +4472,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.xQPXJyO6.css"
+    "/_astro/Base.BoQUDPuY.css"
    ],
    "jsonLd": [
     {
@@ -4482,7 +4482,7 @@
       "@type": "Person",
       "name": "Kerry Hatcher"
      },
-     "description": "Reference documentation and guides I maintain, each published as its own site.",
+     "description": "Field guides to building Rust software and understanding the Sonim XP8 phone.",
      "headline": "Docs",
      "url": "https://www.kerryhatcher.com/docs/",
      "name": "Kerry Hatcher"
@@ -4534,21 +4534,73 @@
      {
       "level": 1,
       "text": "Docs"
+     },
+     {
+      "level": 2,
+      "text": "Production Rust"
+     },
+     {
+      "level": 2,
+      "text": "Sonim XP8"
+     },
+     {
+      "level": 2,
+      "text": "Browse the guides (2)"
+     },
+     {
+      "level": 3,
+      "text": "Production Rust↗"
+     },
+     {
+      "level": 3,
+      "text": "Sonim XP8↗"
      }
     ],
-    "text": "Docs Reference documentation and guides I maintain, each published as its own site. Production Rust Production Rust project setup: tooling, CI/CD, security, testing, release, and governance patterns. /rust-dev/ Source on GitHub Sonim XP8 Hardware, firmware, and mainline Linux reference for the Sonim XP8 (XP8800). /xp8/ Source on GitHub",
+    "text": "Docs Field guides to building Rust software and understanding the Sonim XP8 phone. Production Rust Set up a Rust project that other people can build, test, and maintain. Follow it from the first files through a published release. Read guide ↗ PRODUCTION RUST Featured guide 01 / 2 ← ▷ → Browse the guides (2) PRODUCTION RUST Production Rust ↗ Set up a Rust project that other people can build, test, and maintain. Follow it from the first files through a published release. Set up a new project Test your software Prepare a release Source on GitHub SONIM XP8800 Sonim XP8 ↗ Look inside the rugged XP8 phone. Identify its hardware, trace what happens when it powers on, and explore how Linux runs on it. Get to know the phone Follow the startup sequence Explore Linux on the XP8 Source on GitHub",
     "links": [
      {
-      "text": "Production Rust Production Rust project setup: tooling, CI/CD, security, testing, release, and governance patterns. /rust-dev/",
+      "text": "Read guide ↗",
       "href": "/rust-dev/"
+     },
+     {
+      "text": "Read guide ↗",
+      "href": "/xp8/"
+     },
+     {
+      "text": "Production Rust Production Rust↗ Set up a Rust project that other people can build, test, and maintain. Follow it from the first files through a published release.",
+      "href": "/rust-dev/"
+     },
+     {
+      "text": "Set up a new project",
+      "href": "/rust-dev/scaffolding/"
+     },
+     {
+      "text": "Test your software",
+      "href": "/rust-dev/testing/"
+     },
+     {
+      "text": "Prepare a release",
+      "href": "/rust-dev/releases/"
      },
      {
       "text": "Source on GitHub",
       "href": "https://github.com/kerryhatcher/rusty-dev"
      },
      {
-      "text": "Sonim XP8 Hardware, firmware, and mainline Linux reference for the Sonim XP8 (XP8800). /xp8/",
+      "text": "Sonim XP8800 Sonim XP8↗ Look inside the rugged XP8 phone. Identify its hardware, trace what happens when it powers on, and explore how Linux runs on it.",
       "href": "/xp8/"
+     },
+     {
+      "text": "Get to know the phone",
+      "href": "/xp8/device-overview/"
+     },
+     {
+      "text": "Follow the startup sequence",
+      "href": "/xp8/boot-chain/"
+     },
+     {
+      "text": "Explore Linux on the XP8",
+      "href": "/xp8/mainline-linux/"
      },
      {
       "text": "Source on GitHub",
@@ -4558,39 +4610,100 @@
     "images": [],
     "iframes": [],
     "counts": {
-     "p": 1,
+     "p": 5,
      "figure": 0,
      "figcaption": 0,
      "table": 0,
      "pre": 0,
      "code": 0,
-     "ul": 1,
+     "ul": 3,
      "ol": 0,
-     "li": 2,
+     "li": 8,
      "blockquote": 0,
      "proseElements": 0,
-     "shellElements": 18
+     "shellElements": 79
     },
     "outline": [
      "0:main[id=main]",
-     "1:article.page[data-reveal-stagger]",
-     "2:header.page__header",
-     "3:h1.page__title[data-reveal]",
-     "3:p.page__dek[data-reveal]",
-     "2:div.page__body[data-reveal]",
-     "3:ul.doc-list",
-     "4:li.doc-list__item",
-     "5:a.doc-list__link",
-     "6:span.doc-list__title",
-     "6:span.doc-list__desc",
-     "6:span.doc-list__meta",
-     "5:a.doc-list__repo",
-     "4:li.doc-list__item",
-     "5:a.doc-list__link",
-     "6:span.doc-list__title",
-     "6:span.doc-list__desc",
-     "6:span.doc-list__meta",
-     "5:a.doc-list__repo"
+     "1:article.gallery.guides[data-astro-cid-rj65ajc3]",
+     "2:header[data-astro-cid-rj65ajc3]",
+     "3:h1[data-astro-cid-rj65ajc3]",
+     "3:p[data-astro-cid-rj65ajc3]",
+     "2:section.feature[aria-label,aria-roledescription,data-astro-cid-rj65ajc3]",
+     "3:div.slide[data-astro-cid-rj65ajc3]",
+     "4:div.copy[data-astro-cid-rj65ajc3]",
+     "5:h2[data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:a[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "3:div.slide[data-astro-cid-rj65ajc3]",
+     "4:div.copy[data-astro-cid-rj65ajc3]",
+     "5:h2[data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:a[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "3:div.toolbar[data-astro-cid-rj65ajc3]",
+     "4:span[data-astro-cid-rj65ajc3]",
+     "4:output[aria-label,aria-live,data-astro-cid-rj65ajc3]",
+     "4:button[aria-label,data-astro-cid-rj65ajc3,data-prev]",
+     "4:button[aria-label,data-astro-cid-rj65ajc3,data-play]",
+     "4:button[aria-label,data-astro-cid-rj65ajc3,data-next]",
+     "2:h2.directory[data-astro-cid-rj65ajc3]",
+     "3:small[data-astro-cid-rj65ajc3]",
+     "2:ul.grid[data-astro-cid-rj65ajc3]",
+     "3:li[data-astro-cid-rj65ajc3]",
+     "4:a[data-astro-cid-rj65ajc3]",
+     "5:div.thumbnail[data-astro-cid-rj65ajc3]",
+     "6:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "7:svg[data-astro-cid-hmzn6lp6]",
+     "8:circle[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "7:span[data-astro-cid-hmzn6lp6]",
+     "5:h3[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "4:ul.chapters[data-astro-cid-rj65ajc3]",
+     "5:li[data-astro-cid-rj65ajc3]",
+     "6:a[data-astro-cid-rj65ajc3]",
+     "5:li[data-astro-cid-rj65ajc3]",
+     "6:a[data-astro-cid-rj65ajc3]",
+     "5:li[data-astro-cid-rj65ajc3]",
+     "6:a[data-astro-cid-rj65ajc3]",
+     "4:a.source[data-astro-cid-rj65ajc3]",
+     "3:li[data-astro-cid-rj65ajc3]",
+     "4:a[data-astro-cid-rj65ajc3]",
+     "5:div.thumbnail[data-astro-cid-rj65ajc3]",
+     "6:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "7:svg[data-astro-cid-hmzn6lp6]",
+     "8:circle[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "7:span[data-astro-cid-hmzn6lp6]",
+     "5:h3[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "4:ul.chapters[data-astro-cid-rj65ajc3]",
+     "5:li[data-astro-cid-rj65ajc3]",
+     "6:a[data-astro-cid-rj65ajc3]",
+     "5:li[data-astro-cid-rj65ajc3]",
+     "6:a[data-astro-cid-rj65ajc3]",
+     "5:li[data-astro-cid-rj65ajc3]",
+     "6:a[data-astro-cid-rj65ajc3]",
+     "4:a.source[data-astro-cid-rj65ajc3]",
+     "1:script"
     ],
     "proseHashes": [],
     "proseLengths": []
@@ -13529,7 +13642,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.xQPXJyO6.css"
+    "/_astro/Base.BoQUDPuY.css"
    ],
    "jsonLd": [
     {
@@ -13591,19 +13704,211 @@
      {
       "level": 1,
       "text": "Projects"
+     },
+     {
+      "level": 2,
+      "text": "RustyWX"
+     },
+     {
+      "level": 2,
+      "text": "Bessemer"
+     },
+     {
+      "level": 2,
+      "text": "Banger Readme"
+     },
+     {
+      "level": 2,
+      "text": "CAD Skills"
+     },
+     {
+      "level": 2,
+      "text": "Defenderemus"
+     },
+     {
+      "level": 2,
+      "text": "FerrisBar"
+     },
+     {
+      "level": 2,
+      "text": "NoBotRS"
+     },
+     {
+      "level": 2,
+      "text": "HATOS"
+     },
+     {
+      "level": 2,
+      "text": "Gor"
+     },
+     {
+      "level": 2,
+      "text": "CherryPi"
+     },
+     {
+      "level": 2,
+      "text": "CherryPi Fetch"
+     },
+     {
+      "level": 2,
+      "text": "Skills"
+     },
+     {
+      "level": 2,
+      "text": "All projects (12)"
+     },
+     {
+      "level": 3,
+      "text": "RustyWX↗"
+     },
+     {
+      "level": 3,
+      "text": "Bessemer↗"
+     },
+     {
+      "level": 3,
+      "text": "Banger Readme↗"
+     },
+     {
+      "level": 3,
+      "text": "CAD Skills↗"
+     },
+     {
+      "level": 3,
+      "text": "Defenderemus↗"
+     },
+     {
+      "level": 3,
+      "text": "FerrisBar↗"
+     },
+     {
+      "level": 3,
+      "text": "NoBotRS↗"
+     },
+     {
+      "level": 3,
+      "text": "HATOS↗"
+     },
+     {
+      "level": 3,
+      "text": "Gor↗"
+     },
+     {
+      "level": 3,
+      "text": "CherryPi↗"
+     },
+     {
+      "level": 3,
+      "text": "CherryPi Fetch↗"
+     },
+     {
+      "level": 3,
+      "text": "Skills↗"
      }
     ],
-    "text": "Projects Software I build and maintain. Each project has a short page here that points to its home. rustywx A cross-platform desktop weather app that streams live NEXRAD Doppler radar. Rust · Linux · macOS · Windows · AGPL-3.0",
+    "text": "Projects Software I build and maintain. RustyWX A cross-platform desktop weather app that streams live NEXRAD Doppler radar. Explore project ↗ DOPPLER RADAR Featured project 01 / 12 ← ▷ → All projects (12) DOPPLER RADAR RustyWX ↗ A cross-platform desktop weather app that streams live NEXRAD Doppler radar. Rust · Linux · macOS · Windows · AGPL-3.0 REPOSITORY ANALYSIS Bessemer ↗ See which Rust best practices your project follows and get a specific fix for each gap. Rust · Offline · MIT PROJECT DOCUMENTATION Banger Readme ↗ Create an attractive guide that shows newcomers what your project does and how to try it. Rust · Offline · MIT SOLID MODELING CAD Skills ↗ Design a circuit board or test how a part bends under load before you print it. Python · CadQuery · KiCad · PrusaSlicer · MIT NETWORK AUDIT Defenderemus ↗ A tool for network defenders to find outdated software, review SSH and TLS settings, and track fixes. Rust · Slint desktop app · AGPL-3.0 CONTEXT GAUGE FerrisBar ↗ A Claude Code statusline renderer in Rust with a context gauge that warns before auto-compaction. Rust · Apache-2.0 PROSE REVIEW NoBotRS ↗ An offline Rust CLI for prose review and copyediting. Editing prompts, not authorship verdicts. Rust · Offline · MIT OPERATING SYSTEM HATOS ↗ A Raspberry Pi 3 B operating system written in Rust, from its own bare-metal kernel up to a Wayland compositor and Slint launcher. Rust · Custom kernel · Raspberry Pi 3 B · GPL-3.0 VERSION CONTROL Gor ↗ A fast, self-contained GitHub CLI written in Rust. Rust · Linux · macOS · Windows AGENT HARNESS CherryPi ↗ Pi, but a different flavor. Rust · MIT PAGE RENDERING CherryPi Fetch ↗ A tool that humans and agents can use to fetch data from most public pages, even SPAs. Rust · Servo · MIT AGENT TOOLS Skills ↗ Universal AI agent skills, installable into Claude Code, Cursor, Codex, and many other agents. Shell · Markdown · MIT",
     "links": [
      {
-      "text": "rustywx A cross-platform desktop weather app that streams live NEXRAD Doppler radar. Rust · Linux · macOS · Windows · AGPL-3.0",
+      "text": "Explore project ↗",
       "href": "/projects/rustywx/"
+     },
+     {
+      "text": "Explore project ↗",
+      "href": "/projects/bessemer/"
+     },
+     {
+      "text": "Explore project ↗",
+      "href": "/projects/banger-readme/"
+     },
+     {
+      "text": "Explore project ↗",
+      "href": "/projects/cad-skills/"
+     },
+     {
+      "text": "Explore project ↗",
+      "href": "/projects/defenderemus/"
+     },
+     {
+      "text": "Explore project ↗",
+      "href": "/projects/ferrisbar/"
+     },
+     {
+      "text": "Explore project ↗",
+      "href": "/projects/nobotrs/"
+     },
+     {
+      "text": "Explore project ↗",
+      "href": "/projects/hatos/"
+     },
+     {
+      "text": "Explore project ↗",
+      "href": "/projects/gor/"
+     },
+     {
+      "text": "Explore project ↗",
+      "href": "/projects/cherrypi/"
+     },
+     {
+      "text": "Explore project ↗",
+      "href": "/projects/cherrypi-fetch/"
+     },
+     {
+      "text": "Explore project ↗",
+      "href": "/projects/skills/"
+     },
+     {
+      "text": "Doppler radar RustyWX↗ A cross-platform desktop weather app that streams live NEXRAD Doppler radar.Rust · Linux · macOS · Windows · AGPL-3.0",
+      "href": "/projects/rustywx/"
+     },
+     {
+      "text": "Repository analysis Bessemer↗ See which Rust best practices your project follows and get a specific fix for each gap.Rust · Offline · MIT",
+      "href": "/projects/bessemer/"
+     },
+     {
+      "text": "Project documentation Banger Readme↗ Create an attractive guide that shows newcomers what your project does and how to try it.Rust · Offline · MIT",
+      "href": "/projects/banger-readme/"
+     },
+     {
+      "text": "Solid modeling CAD Skills↗ Design a circuit board or test how a part bends under load before you print it.Python · CadQuery · KiCad · PrusaSlicer · MIT",
+      "href": "/projects/cad-skills/"
+     },
+     {
+      "text": "Network audit Defenderemus↗ A tool for network defenders to find outdated software, review SSH and TLS settings, and track fixes.Rust · Slint desktop app · AGPL-3.0",
+      "href": "/projects/defenderemus/"
+     },
+     {
+      "text": "Context gauge FerrisBar↗ A Claude Code statusline renderer in Rust with a context gauge that warns before auto-compaction.Rust · Apache-2.0",
+      "href": "/projects/ferrisbar/"
+     },
+     {
+      "text": "Prose review NoBotRS↗ An offline Rust CLI for prose review and copyediting. Editing prompts, not authorship verdicts.Rust · Offline · MIT",
+      "href": "/projects/nobotrs/"
+     },
+     {
+      "text": "Operating system HATOS↗ A Raspberry Pi 3 B operating system written in Rust, from its own bare-metal kernel up to a Wayland compositor and Slint launcher.Rust · Custom kernel · Raspberry Pi 3 B · GPL-3.0",
+      "href": "/projects/hatos/"
+     },
+     {
+      "text": "Version control Gor↗ A fast, self-contained GitHub CLI written in Rust.Rust · Linux · macOS · Windows",
+      "href": "/projects/gor/"
+     },
+     {
+      "text": "Agent harness CherryPi↗ Pi, but a different flavor.Rust · MIT",
+      "href": "/projects/cherrypi/"
+     },
+     {
+      "text": "Page rendering CherryPi Fetch↗ A tool that humans and agents can use to fetch data from most public pages, even SPAs.Rust · Servo · MIT",
+      "href": "/projects/cherrypi-fetch/"
+     },
+     {
+      "text": "Agent tools Skills↗ Universal AI agent skills, installable into Claude Code, Cursor, Codex, and many other agents.Shell · Markdown · MIT",
+      "href": "/projects/skills/"
      }
     ],
     "images": [],
     "iframes": [],
     "counts": {
-     "p": 1,
+     "p": 25,
      "figure": 0,
      "figcaption": 0,
      "table": 0,
@@ -13611,24 +13916,758 @@
      "code": 0,
      "ul": 1,
      "ol": 0,
-     "li": 1,
+     "li": 12,
      "blockquote": 0,
      "proseElements": 0,
-     "shellElements": 11
+     "shellElements": 745
     },
     "outline": [
      "0:main[id=main]",
-     "1:article.page[data-reveal-stagger]",
-     "2:header.page__header",
-     "3:h1.page__title[data-reveal]",
-     "3:p.page__dek[data-reveal]",
-     "2:div.page__body[data-reveal]",
-     "3:ul.doc-list",
-     "4:li.doc-list__item",
-     "5:a.doc-list__link",
-     "6:span.doc-list__title",
-     "6:span.doc-list__desc",
-     "6:span.doc-list__meta"
+     "1:article.gallery[data-astro-cid-rj65ajc3]",
+     "2:header[data-astro-cid-rj65ajc3]",
+     "3:h1[data-astro-cid-rj65ajc3]",
+     "3:p[data-astro-cid-rj65ajc3]",
+     "2:section.feature[aria-label,aria-roledescription,data-astro-cid-rj65ajc3]",
+     "3:div.slide[data-astro-cid-rj65ajc3]",
+     "4:div.copy[data-astro-cid-rj65ajc3]",
+     "5:h2[data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:a[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "3:div.slide[data-astro-cid-rj65ajc3]",
+     "4:div.copy[data-astro-cid-rj65ajc3]",
+     "5:h2[data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:a[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "3:div.slide[data-astro-cid-rj65ajc3]",
+     "4:div.copy[data-astro-cid-rj65ajc3]",
+     "5:h2[data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:a[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "3:div.slide[data-astro-cid-rj65ajc3]",
+     "4:div.copy[data-astro-cid-rj65ajc3]",
+     "5:h2[data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:a[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "3:div.slide[data-astro-cid-rj65ajc3]",
+     "4:div.copy[data-astro-cid-rj65ajc3]",
+     "5:h2[data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:a[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "3:div.slide[data-astro-cid-rj65ajc3]",
+     "4:div.copy[data-astro-cid-rj65ajc3]",
+     "5:h2[data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:a[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "3:div.slide[data-astro-cid-rj65ajc3]",
+     "4:div.copy[data-astro-cid-rj65ajc3]",
+     "5:h2[data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:a[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "3:div.slide[data-astro-cid-rj65ajc3]",
+     "4:div.copy[data-astro-cid-rj65ajc3]",
+     "5:h2[data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:a[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "3:div.slide[data-astro-cid-rj65ajc3]",
+     "4:div.copy[data-astro-cid-rj65ajc3]",
+     "5:h2[data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:a[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "3:div.slide[data-astro-cid-rj65ajc3]",
+     "4:div.copy[data-astro-cid-rj65ajc3]",
+     "5:h2[data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:a[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "3:div.slide[data-astro-cid-rj65ajc3]",
+     "4:div.copy[data-astro-cid-rj65ajc3]",
+     "5:h2[data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:a[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "3:div.slide[data-astro-cid-rj65ajc3]",
+     "4:div.copy[data-astro-cid-rj65ajc3]",
+     "5:h2[data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:a[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "3:div.toolbar[data-astro-cid-rj65ajc3]",
+     "4:span[data-astro-cid-rj65ajc3]",
+     "4:output[aria-label,aria-live,data-astro-cid-rj65ajc3]",
+     "4:button[aria-label,data-astro-cid-rj65ajc3,data-prev]",
+     "4:button[aria-label,data-astro-cid-rj65ajc3,data-play]",
+     "4:button[aria-label,data-astro-cid-rj65ajc3,data-next]",
+     "2:h2.directory[data-astro-cid-rj65ajc3]",
+     "3:small[data-astro-cid-rj65ajc3]",
+     "2:ul.grid[data-astro-cid-rj65ajc3]",
+     "3:li[data-astro-cid-rj65ajc3]",
+     "4:a[data-astro-cid-rj65ajc3]",
+     "5:div.thumbnail[data-astro-cid-rj65ajc3]",
+     "6:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "7:svg[data-astro-cid-hmzn6lp6]",
+     "8:circle[data-astro-cid-hmzn6lp6]",
+     "8:circle[data-astro-cid-hmzn6lp6]",
+     "8:circle[data-astro-cid-hmzn6lp6]",
+     "8:circle[data-astro-cid-hmzn6lp6]",
+     "8:circle[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:g[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "9:path[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "8:circle[data-astro-cid-hmzn6lp6]",
+     "7:span[data-astro-cid-hmzn6lp6]",
+     "5:h3[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:small[data-astro-cid-rj65ajc3]",
+     "3:li[data-astro-cid-rj65ajc3]",
+     "4:a[data-astro-cid-rj65ajc3]",
+     "5:div.thumbnail[data-astro-cid-rj65ajc3]",
+     "6:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "7:svg[data-astro-cid-hmzn6lp6]",
+     "8:circle[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "7:span[data-astro-cid-hmzn6lp6]",
+     "5:h3[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:small[data-astro-cid-rj65ajc3]",
+     "3:li[data-astro-cid-rj65ajc3]",
+     "4:a[data-astro-cid-rj65ajc3]",
+     "5:div.thumbnail[data-astro-cid-rj65ajc3]",
+     "6:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "7:svg[data-astro-cid-hmzn6lp6]",
+     "8:circle[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "7:span[data-astro-cid-hmzn6lp6]",
+     "5:h3[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:small[data-astro-cid-rj65ajc3]",
+     "3:li[data-astro-cid-rj65ajc3]",
+     "4:a[data-astro-cid-rj65ajc3]",
+     "5:div.thumbnail[data-astro-cid-rj65ajc3]",
+     "6:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "7:svg[data-astro-cid-hmzn6lp6]",
+     "8:circle[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "7:span[data-astro-cid-hmzn6lp6]",
+     "5:h3[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:small[data-astro-cid-rj65ajc3]",
+     "3:li[data-astro-cid-rj65ajc3]",
+     "4:a[data-astro-cid-rj65ajc3]",
+     "5:div.thumbnail[data-astro-cid-rj65ajc3]",
+     "6:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "7:svg[data-astro-cid-hmzn6lp6]",
+     "8:circle[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "7:span[data-astro-cid-hmzn6lp6]",
+     "5:h3[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:small[data-astro-cid-rj65ajc3]",
+     "3:li[data-astro-cid-rj65ajc3]",
+     "4:a[data-astro-cid-rj65ajc3]",
+     "5:div.thumbnail[data-astro-cid-rj65ajc3]",
+     "6:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "7:svg[data-astro-cid-hmzn6lp6]",
+     "8:circle[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "7:span[data-astro-cid-hmzn6lp6]",
+     "5:h3[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:small[data-astro-cid-rj65ajc3]",
+     "3:li[data-astro-cid-rj65ajc3]",
+     "4:a[data-astro-cid-rj65ajc3]",
+     "5:div.thumbnail[data-astro-cid-rj65ajc3]",
+     "6:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "7:svg[data-astro-cid-hmzn6lp6]",
+     "8:circle[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "7:span[data-astro-cid-hmzn6lp6]",
+     "5:h3[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:small[data-astro-cid-rj65ajc3]",
+     "3:li[data-astro-cid-rj65ajc3]",
+     "4:a[data-astro-cid-rj65ajc3]",
+     "5:div.thumbnail[data-astro-cid-rj65ajc3]",
+     "6:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "7:svg[data-astro-cid-hmzn6lp6]",
+     "8:circle[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "7:span[data-astro-cid-hmzn6lp6]",
+     "5:h3[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:small[data-astro-cid-rj65ajc3]",
+     "3:li[data-astro-cid-rj65ajc3]",
+     "4:a[data-astro-cid-rj65ajc3]",
+     "5:div.thumbnail[data-astro-cid-rj65ajc3]",
+     "6:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "7:svg[data-astro-cid-hmzn6lp6]",
+     "8:circle[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "7:span[data-astro-cid-hmzn6lp6]",
+     "5:h3[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:small[data-astro-cid-rj65ajc3]",
+     "3:li[data-astro-cid-rj65ajc3]",
+     "4:a[data-astro-cid-rj65ajc3]",
+     "5:div.thumbnail[data-astro-cid-rj65ajc3]",
+     "6:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "7:svg[data-astro-cid-hmzn6lp6]",
+     "8:circle[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "7:span[data-astro-cid-hmzn6lp6]",
+     "5:h3[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:small[data-astro-cid-rj65ajc3]",
+     "3:li[data-astro-cid-rj65ajc3]",
+     "4:a[data-astro-cid-rj65ajc3]",
+     "5:div.thumbnail[data-astro-cid-rj65ajc3]",
+     "6:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "7:svg[data-astro-cid-hmzn6lp6]",
+     "8:circle[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "7:span[data-astro-cid-hmzn6lp6]",
+     "5:h3[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:small[data-astro-cid-rj65ajc3]",
+     "3:li[data-astro-cid-rj65ajc3]",
+     "4:a[data-astro-cid-rj65ajc3]",
+     "5:div.thumbnail[data-astro-cid-rj65ajc3]",
+     "6:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "7:svg[data-astro-cid-hmzn6lp6]",
+     "8:circle[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "8:path[data-astro-cid-hmzn6lp6]",
+     "7:span[data-astro-cid-hmzn6lp6]",
+     "5:h3[data-astro-cid-rj65ajc3]",
+     "6:span[aria-hidden,data-astro-cid-rj65ajc3]",
+     "5:p[data-astro-cid-rj65ajc3]",
+     "5:small[data-astro-cid-rj65ajc3]",
+     "1:script"
     ],
     "proseHashes": [],
     "proseLengths": []
@@ -13637,23 +14676,23 @@
   "/projects/rustywx/": {
    "lang": "en",
    "bodyClass": "layout-page",
-   "title": "rustywx | Projects | Kerry Hatcher",
+   "title": "RustyWX | Projects | Kerry Hatcher",
    "canonical": "https://www.kerryhatcher.com/projects/rustywx/",
    "meta": {
     "viewport": "width=device-width, initial-scale=1",
     "color-scheme": "dark light",
     "theme-color[(prefers-color-scheme: dark)]": "#161f30",
     "theme-color[(prefers-color-scheme: light)]": "#eef2f8",
-    "og:title": "rustywx",
+    "og:title": "RustyWX",
     "author": "Kerry Hatcher",
     "og:locale": "en_US",
-    "description": "A cross-platform desktop weather app that streams live NEXRAD Doppler radar.",
-    "twitter:description": "A cross-platform desktop weather app that streams live NEXRAD Doppler radar.",
+    "description": "Follow a storm on a map and see what the National Weather Service expects for your town.",
+    "twitter:description": "Follow a storm on a map and see what the National Weather Service expects for your town.",
     "og:url": "https://www.kerryhatcher.com/projects/rustywx/",
     "og:site_name": "Kerry Hatcher",
     "og:type": "website",
     "twitter:card": "summary",
-    "twitter:title": "rustywx"
+    "twitter:title": "RustyWX"
    },
    "alternates": [
     {
@@ -13664,7 +14703,7 @@
    ],
    "stylesheets": [
     "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
-    "/_astro/Base.xQPXJyO6.css"
+    "/_astro/Base.BoQUDPuY.css"
    ],
    "jsonLd": [
     {
@@ -13674,8 +14713,8 @@
       "@type": "Person",
       "name": "Kerry Hatcher"
      },
-     "description": "A cross-platform desktop weather app that streams live NEXRAD Doppler radar.",
-     "headline": "rustywx",
+     "description": "Follow a storm on a map and see what the National Weather Service expects for your town.",
+     "headline": "RustyWX",
      "url": "https://www.kerryhatcher.com/projects/rustywx/",
      "name": "Kerry Hatcher"
     }
@@ -13725,7 +14764,11 @@
     "headings": [
      {
       "level": 1,
-      "text": "rustywx"
+      "text": "RustyWX"
+     },
+     {
+      "level": 2,
+      "text": "When rain is moving toward town"
      },
      {
       "level": 2,
@@ -13733,34 +14776,26 @@
      },
      {
       "level": 3,
-      "text": "Radar"
+      "text": "Read the radar map"
      },
      {
       "level": 3,
-      "text": "Warnings and tropical"
+      "text": "Follow weather alerts"
      },
      {
       "level": 3,
-      "text": "Forecast and controls"
+      "text": "Find your forecast"
+     },
+     {
+      "level": 2,
+      "text": "Explore the project"
      }
     ],
-    "text": "← All projects rustywx A cross-platform desktop weather app that streams live NEXRAD Doppler radar. NEXRAD is the National Weather Service’s network of Doppler weather radars. rustywx is a desktop app, not a website: it pulls live NEXRAD Level II data directly from NOAA’s public AWS archive and draws it on a pannable, zoomable map. On top of the radar it layers live National Weather Service warning polygons, National Hurricane Center tropical guidance, and a local forecast. It needs no account and no API key. Rust · Linux · macOS · Windows · AGPL-3.0 GitHub repository crates.io Releases Install: cargo install rustywx ← 1 / 2 → Features Radar Live Level II data. Pulls the newest volume scans from the public unidata-nexrad-level2 S3 bucket and refreshes every 2 minutes by default. Three products. Reflectivity, Velocity, and Spectrum Width on NWS-style color tables, with a tilt selector and a filter for wind-turbine and ground clutter. Warnings and tropical NWS alerts. Tornado and severe-thunderstorm warning and watch polygons overlaid in real time. Tropical guidance. National Hurricane Center tracks, forecast cones, wind probabilities, and graphics, with the full public advisory text. Forecast and controls Local forecast. City search, current conditions, a 7-day outlook, and an hourly rain-chance chart. Keyboard-driven. A full shortcut overlay; press ? in the app. Full feature list in the README Data from NOAA NEXRAD on AWS, National Weather Service, and National Hurricane Center.",
+    "text": "← All projects RustyWX Follow a storm on a map and see what the National Weather Service expects for your town. DOPPLER RADAR When rain is moving toward town Search for your city to see the chance of rain by the hour. Switch to the radar map to see where rain is falling now and whether your area is inside a weather warning. Both views use public weather data, and you can open them without an account. Who it’s for People who follow US weather Where it runs A desktop app for Windows, macOS, or Linux See the storm on the map alongside the tropical weather advisory. Compare the week ahead with the chance of rain hour by hour. ← 1 / 2 → Features Read the radar map Fresh scans. The app checks for new radar scans every two minutes by default. Rain and wind. Switch views to see the strength of a radar echo, how fast rain is moving toward or away from the radar, or how much those speeds vary. Follow weather alerts Watches and warnings. Outlined areas show where tornado or severe thunderstorm alerts apply. Tropical storms. See the storm’s forecast path and the chance of strong winds, then read the National Hurricane Center’s full advisory. Find your forecast Search by city. See current conditions, the seven-day forecast, and the chance of rain hour by hour. Keyboard shortcuts. Press the question mark key in the app to see the available shortcuts. Full feature list in the README Data from NOAA NEXRAD on AWS, National Weather Service, and National Hurricane Center. Explore the project GitHub repository crates.io Releases Technical details",
     "links": [
      {
       "text": "← All projects",
       "href": "/projects/"
-     },
-     {
-      "text": "GitHub repository",
-      "href": "https://github.com/kerryhatcher/rustywx"
-     },
-     {
-      "text": "crates.io",
-      "href": "https://crates.io/crates/rustywx"
-     },
-     {
-      "text": "Releases",
-      "href": "https://github.com/kerryhatcher/rustywx/releases"
      },
      {
       "text": "Full feature list in the README",
@@ -13777,13 +14812,25 @@
      {
       "text": "National Hurricane Center",
       "href": "https://www.nhc.noaa.gov/"
+     },
+     {
+      "text": "GitHub repository",
+      "href": "https://github.com/kerryhatcher/rustywx"
+     },
+     {
+      "text": "crates.io",
+      "href": "https://crates.io/crates/rustywx"
+     },
+     {
+      "text": "Releases",
+      "href": "https://github.com/kerryhatcher/rustywx/releases"
      }
     ],
     "images": [
      {
       "src": "/assets/images/projects/rustywx/logo.svg",
       "srcset": null,
-      "alt": "rustywx cyclone mark",
+      "alt": "",
       "width": "56",
       "height": "56",
       "loading": null,
@@ -13792,7 +14839,7 @@
      {
       "src": "/assets/images/projects/rustywx/screenshot-radar.webp",
       "srcset": null,
-      "alt": "rustywx showing live radar over the Southeast US with the NHC tropical-cyclone panel open",
+      "alt": "RustyWX showing live radar over the Southeast US with the NHC tropical-cyclone panel open",
       "width": "1200",
       "height": "897",
       "loading": "eager",
@@ -13801,7 +14848,7 @@
      {
       "src": "/assets/images/projects/rustywx/screenshot-forecast.webp",
       "srcset": null,
-      "alt": "rustywx forecast view: current conditions, 7-day outlook, and hourly rain chance",
+      "alt": "RustyWX forecast view: current conditions, 7-day outlook, and hourly rain chance",
       "width": "1200",
       "height": "894",
       "loading": "lazy",
@@ -13810,7 +14857,7 @@
     ],
     "iframes": [],
     "counts": {
-     "p": 7,
+     "p": 10,
      "figure": 0,
      "figcaption": 0,
      "table": 0,
@@ -13820,26 +14867,259 @@
      "ol": 0,
      "li": 9,
      "blockquote": 0,
-     "proseElements": 52,
-     "shellElements": 8
+     "proseElements": 57,
+     "shellElements": 241
     },
     "outline": [
      "0:main[id=main]",
-     "1:article.page[data-reveal-stagger]",
-     "2:header.page__header",
-     "3:nav.project-back[aria-label,data-reveal]",
-     "4:a",
-     "3:div.project-title[data-reveal]",
-     "4:img.project-title__logo",
-     "4:h1.page__title",
-     "3:p.page__dek[data-reveal]",
-     "2:.prose"
+     "1:article.profile[data-astro-cid-yq2gsstb]",
+     "2:nav.project-back[aria-label,data-astro-cid-yq2gsstb]",
+     "3:a[data-astro-cid-yq2gsstb]",
+     "2:header.page__header.masthead[data-astro-cid-yq2gsstb]",
+     "3:div.intro[data-astro-cid-yq2gsstb]",
+     "4:div.project-title[data-astro-cid-yq2gsstb]",
+     "5:img.project-title__logo[data-astro-cid-yq2gsstb]",
+     "5:h1.page__title[data-astro-cid-yq2gsstb]",
+     "4:p[data-astro-cid-yq2gsstb]",
+     "3:div.art[data-astro-cid-yq2gsstb]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:g[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "7:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "2:div.page__body[data-astro-cid-yq2gsstb]",
+     "3:div.overview[data-astro-cid-yq2gsstb]",
+     "4:section.scenario[data-astro-cid-yq2gsstb]",
+     "5:h2[data-astro-cid-yq2gsstb]",
+     "5:p[data-astro-cid-yq2gsstb]",
+     "4:dl[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "3:.prose"
     ],
     "proseHashes": [
-     "e25a447dba77c1dc28a88116746c4788af6d4fd0"
+     "6f118ca368be6c70212c55f0e1c0bf3d6a77f588"
     ],
     "proseLengths": [
-     4710
+     6461
     ]
    }
   },
@@ -17133,6 +18413,1976 @@
      4833
     ]
    }
+  },
+  "/projects/bessemer/": {
+   "lang": "en",
+   "bodyClass": "layout-page",
+   "title": "Bessemer | Projects | Kerry Hatcher",
+   "canonical": "https://www.kerryhatcher.com/projects/bessemer/",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "color-scheme": "dark light",
+    "theme-color[(prefers-color-scheme: dark)]": "#161f30",
+    "theme-color[(prefers-color-scheme: light)]": "#eef2f8",
+    "og:title": "Bessemer",
+    "author": "Kerry Hatcher",
+    "og:locale": "en_US",
+    "description": "Does your Rust project follow best practices? Bessemer reads the project files and shows which checks pass. For each gap, you get a fix to try and a link to the guide behind it.",
+    "twitter:description": "Does your Rust project follow best practices? Bessemer reads the project files and shows which checks pass. For each gap, you get a fix to try and a link to the guide behind it.",
+    "og:url": "https://www.kerryhatcher.com/projects/bessemer/",
+    "og:site_name": "Kerry Hatcher",
+    "og:type": "website",
+    "twitter:card": "summary",
+    "twitter:title": "Bessemer"
+   },
+   "alternates": [
+    {
+     "type": "application/atom+xml",
+     "href": "https://www.kerryhatcher.com/feed.xml",
+     "title": "Kerry Hatcher"
+    }
+   ],
+   "stylesheets": [
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.BoQUDPuY.css"
+   ],
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@type": "WebSite",
+     "author": {
+      "@type": "Person",
+      "name": "Kerry Hatcher"
+     },
+     "description": "Does your Rust project follow best practices? Bessemer reads the project files and shows which checks pass. For each gap, you get a fix to try and a link to the guide behind it.",
+     "headline": "Bessemer",
+     "url": "https://www.kerryhatcher.com/projects/bessemer/",
+     "name": "Kerry Hatcher"
+    }
+   ],
+   "header": {
+    "wordmarkHref": "/",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
+    "nav": [
+     {
+      "text": "Home",
+      "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
+      "current": "page"
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
+      "text": "About",
+      "href": "/about/",
+      "current": null
+     }
+    ]
+   },
+   "footerText": "Kerry Hatcher Notes, essays, and field reports from Kerry Hatcher. ELSEWHERE Email GitHub FEED Atom © YYYY Kerry Hatcher.",
+   "footerLinks": [
+    {
+     "text": "Email",
+     "href": "mailto:kerry@kerryhatcher.com"
+    },
+    {
+     "text": "GitHub",
+     "href": "https://github.com/kerryhatcher"
+    },
+    {
+     "text": "Atom",
+     "href": "/feed.xml"
+    }
+   ],
+   "main": {
+    "headings": [
+     {
+      "level": 1,
+      "text": "Bessemer"
+     },
+     {
+      "level": 2,
+      "text": "Will it still build the same way next month?"
+     },
+     {
+      "level": 2,
+      "text": "If someone finds a security problem, who do they tell?"
+     },
+     {
+      "level": 2,
+      "text": "Decide what to improve first"
+     },
+     {
+      "level": 2,
+      "text": "Explore the project"
+     }
+    ],
+    "text": "← All projects Bessemer Does your Rust project follow best practices? Bessemer reads the project files and shows which checks pass. For each gap, you get a fix to try and a link to the guide behind it. REPOSITORY ANALYSIS Will it still build the same way next month? You hand a teammate an app that works on your laptop. A month later, they build it again. By then, one of the packages the app needs has changed. Rust has a file called Cargo.lock that records the exact versions you used. Bessemer checks whether the app includes that file. If it’s missing, the report gives you the command to create it and reminds you to save it with the project. For a project that only supplies a library to other programs, Bessemer skips that check. Who it’s for Rust developers reviewing their own work, taking over a project, or helping a team agree on a standard Where it runs In a project folder on your computer, or as an automatic check when someone proposes a change If someone finds a security problem, who do they tell? Someone spots a flaw and wants to tell you in private. Where do they write? If your project lacks a security policy, Bessemer suggests adding a file called SECURITY.md. Give readers a private way to reach you and tell them when to expect a reply. Each finding links to the Rust project guide behind the rule. That gives a new maintainer somewhere to turn when the suggested fix is unfamiliar. Decide what to improve first On an unfamiliar project, start with the Baseline report. It shows which basic practices are already in place and which need attention. Once those are covered, the Hardened and Enterprise levels give you more demanding checks to work through. You can record an exception with a reason when a rule doesn’t fit. Make a fix and run the check again. Did the finding clear? Your team can also set a target level. If a proposed change drops the project below that level, the team sees it during review. A report flags an outdated Rust edition and shows which setting to change. Explore the project GitHub repository Technical details",
+    "links": [
+     {
+      "text": "← All projects",
+      "href": "/projects/"
+     },
+     {
+      "text": "GitHub repository",
+      "href": "https://github.com/kerryhatcher/rusty-dev/tree/main/tools/bessemer"
+     }
+    ],
+    "images": [
+     {
+      "src": "/assets/images/projects/bessemer/bessemer.webp",
+      "srcset": null,
+      "alt": "Bessemer reviewing a sample project and recommending an edit to Cargo.toml.",
+      "width": "1100",
+      "height": "560",
+      "loading": "eager",
+      "fetchpriority": null
+     }
+    ],
+    "iframes": [],
+    "counts": {
+     "p": 10,
+     "figure": 1,
+     "figcaption": 1,
+     "table": 0,
+     "pre": 0,
+     "code": 1,
+     "ul": 1,
+     "ol": 0,
+     "li": 1,
+     "blockquote": 0,
+     "proseElements": 23,
+     "shellElements": 25
+    },
+    "outline": [
+     "0:main[id=main]",
+     "1:article.profile[data-astro-cid-yq2gsstb]",
+     "2:nav.project-back[aria-label,data-astro-cid-yq2gsstb]",
+     "3:a[data-astro-cid-yq2gsstb]",
+     "2:header.page__header.masthead[data-astro-cid-yq2gsstb]",
+     "3:div.intro[data-astro-cid-yq2gsstb]",
+     "4:div.project-title[data-astro-cid-yq2gsstb]",
+     "5:h1.page__title[data-astro-cid-yq2gsstb]",
+     "4:p[data-astro-cid-yq2gsstb]",
+     "3:div.art[data-astro-cid-yq2gsstb]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "2:div.page__body[data-astro-cid-yq2gsstb]",
+     "3:div.overview[data-astro-cid-yq2gsstb]",
+     "4:section.scenario[data-astro-cid-yq2gsstb]",
+     "5:h2[data-astro-cid-yq2gsstb]",
+     "5:p[data-astro-cid-yq2gsstb]",
+     "4:dl[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "3:.prose"
+    ],
+    "proseHashes": [
+     "1792b1c71609b3609cecf670cd35e839d098100d"
+    ],
+    "proseLengths": [
+     3637
+    ]
+   }
+  },
+  "/projects/banger-readme/": {
+   "lang": "en",
+   "bodyClass": "layout-page",
+   "title": "Banger Readme | Projects | Kerry Hatcher",
+   "canonical": "https://www.kerryhatcher.com/projects/banger-readme/",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "color-scheme": "dark light",
+    "theme-color[(prefers-color-scheme: dark)]": "#161f30",
+    "theme-color[(prefers-color-scheme: light)]": "#eef2f8",
+    "og:title": "Banger Readme",
+    "author": "Kerry Hatcher",
+    "og:locale": "en_US",
+    "description": "Banger Readme helps you create attractive documentation for a project. It focuses on the README, the welcome page visitors usually see first on GitHub. Think of it as a short tour of what you made, who it helps, and how to get started.",
+    "twitter:description": "Banger Readme helps you create attractive documentation for a project. It focuses on the README, the welcome page visitors usually see first on GitHub. Think of it as a short tour of what you made, who it helps, and how to get started.",
+    "og:url": "https://www.kerryhatcher.com/projects/banger-readme/",
+    "og:site_name": "Kerry Hatcher",
+    "og:type": "website",
+    "twitter:card": "summary",
+    "twitter:title": "Banger Readme"
+   },
+   "alternates": [
+    {
+     "type": "application/atom+xml",
+     "href": "https://www.kerryhatcher.com/feed.xml",
+     "title": "Kerry Hatcher"
+    }
+   ],
+   "stylesheets": [
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.BoQUDPuY.css"
+   ],
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@type": "WebSite",
+     "author": {
+      "@type": "Person",
+      "name": "Kerry Hatcher"
+     },
+     "description": "Banger Readme helps you create attractive documentation for a project. It focuses on the README, the welcome page visitors usually see first on GitHub. Think of it as a short tour of what you made, who it helps, and how to get started.",
+     "headline": "Banger Readme",
+     "url": "https://www.kerryhatcher.com/projects/banger-readme/",
+     "name": "Kerry Hatcher"
+    }
+   ],
+   "header": {
+    "wordmarkHref": "/",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
+    "nav": [
+     {
+      "text": "Home",
+      "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
+      "current": "page"
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
+      "text": "About",
+      "href": "/about/",
+      "current": null
+     }
+    ]
+   },
+   "footerText": "Kerry Hatcher Notes, essays, and field reports from Kerry Hatcher. ELSEWHERE Email GitHub FEED Atom © YYYY Kerry Hatcher.",
+   "footerLinks": [
+    {
+     "text": "Email",
+     "href": "mailto:kerry@kerryhatcher.com"
+    },
+    {
+     "text": "GitHub",
+     "href": "https://github.com/kerryhatcher"
+    },
+    {
+     "text": "Atom",
+     "href": "/feed.xml"
+    }
+   ],
+   "main": {
+    "headings": [
+     {
+      "level": 1,
+      "text": "Banger Readme"
+     },
+     {
+      "level": 2,
+      "text": "Give a visitor something to picture"
+     },
+     {
+      "level": 2,
+      "text": "From a blank page to a first draft"
+     },
+     {
+      "level": 2,
+      "text": "Explore the project"
+     }
+    ],
+    "text": "← All projects Banger Readme Banger Readme helps you create attractive documentation for a project. It focuses on the README, the welcome page visitors usually see first on GitHub. Think of it as a short tour of what you made, who it helps, and how to get started. PROJECT DOCUMENTATION Give a visitor something to picture Suppose you’ve built a weather app. Someone following your link might have two questions right away. Can I see the radar for my town? How do I try it? Show a radar map with a town marked on it. Under the picture, tell readers how to find their own town when they open the app. Who it’s for People sharing a project for the first time or giving an existing guide a fresh start Where it runs In a supported AI writing and coding assistant, or on your own computer to review a draft From a blank page to a first draft The Banger Readme add-on guides your AI assistant as it writes a first draft. For the weather app, ask it to open with the local radar view. Give the setup steps their own heading so readers can find them when they’re ready to try it. If you already have a draft, you can review it on your computer. Banger Readme checks it against more than 50 criteria and suggests specific edits in priority order. Pick an edit, revise the page, and check it again. This review works offline. A short sample guide earns points for its introduction. The report marks places to add a screenshot, instructions, and examples. Explore the project GitHub repository Technical details",
+    "links": [
+     {
+      "text": "← All projects",
+      "href": "/projects/"
+     },
+     {
+      "text": "GitHub repository",
+      "href": "https://github.com/kerryhatcher/banger-readme"
+     }
+    ],
+    "images": [
+     {
+      "src": "/assets/images/projects/banger-readme/readme.webp",
+      "srcset": null,
+      "alt": "README score and content checklist from Banger Readme.",
+      "width": "1100",
+      "height": "560",
+      "loading": "eager",
+      "fetchpriority": null
+     }
+    ],
+    "iframes": [],
+    "counts": {
+     "p": 8,
+     "figure": 1,
+     "figcaption": 1,
+     "table": 0,
+     "pre": 0,
+     "code": 1,
+     "ul": 1,
+     "ol": 0,
+     "li": 1,
+     "blockquote": 0,
+     "proseElements": 19,
+     "shellElements": 25
+    },
+    "outline": [
+     "0:main[id=main]",
+     "1:article.profile[data-astro-cid-yq2gsstb]",
+     "2:nav.project-back[aria-label,data-astro-cid-yq2gsstb]",
+     "3:a[data-astro-cid-yq2gsstb]",
+     "2:header.page__header.masthead[data-astro-cid-yq2gsstb]",
+     "3:div.intro[data-astro-cid-yq2gsstb]",
+     "4:div.project-title[data-astro-cid-yq2gsstb]",
+     "5:h1.page__title[data-astro-cid-yq2gsstb]",
+     "4:p[data-astro-cid-yq2gsstb]",
+     "3:div.art[data-astro-cid-yq2gsstb]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "2:div.page__body[data-astro-cid-yq2gsstb]",
+     "3:div.overview[data-astro-cid-yq2gsstb]",
+     "4:section.scenario[data-astro-cid-yq2gsstb]",
+     "5:h2[data-astro-cid-yq2gsstb]",
+     "5:p[data-astro-cid-yq2gsstb]",
+     "4:dl[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "3:.prose"
+    ],
+    "proseHashes": [
+     "6cdf6727d85e965deb9a3507b3554b6e8a677785"
+    ],
+    "proseLengths": [
+     3080
+    ]
+   }
+  },
+  "/projects/cad-skills/": {
+   "lang": "en",
+   "bodyClass": "layout-page",
+   "title": "CAD Skills | Projects | Kerry Hatcher",
+   "canonical": "https://www.kerryhatcher.com/projects/cad-skills/",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "color-scheme": "dark light",
+    "theme-color[(prefers-color-scheme: dark)]": "#161f30",
+    "theme-color[(prefers-color-scheme: light)]": "#eef2f8",
+    "og:title": "CAD Skills",
+    "author": "Kerry Hatcher",
+    "og:locale": "en_US",
+    "description": "CAD Skills helps you design things you can hold in your hand. With an AI assistant, you can draw a part, test how it handles weight, or lay out a printed circuit board (PCB).",
+    "twitter:description": "CAD Skills helps you design things you can hold in your hand. With an AI assistant, you can draw a part, test how it handles weight, or lay out a printed circuit board (PCB).",
+    "og:url": "https://www.kerryhatcher.com/projects/cad-skills/",
+    "og:site_name": "Kerry Hatcher",
+    "og:type": "website",
+    "twitter:card": "summary",
+    "twitter:title": "CAD Skills"
+   },
+   "alternates": [
+    {
+     "type": "application/atom+xml",
+     "href": "https://www.kerryhatcher.com/feed.xml",
+     "title": "Kerry Hatcher"
+    }
+   ],
+   "stylesheets": [
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.BoQUDPuY.css"
+   ],
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@type": "WebSite",
+     "author": {
+      "@type": "Person",
+      "name": "Kerry Hatcher"
+     },
+     "description": "CAD Skills helps you design things you can hold in your hand. With an AI assistant, you can draw a part, test how it handles weight, or lay out a printed circuit board (PCB).",
+     "headline": "CAD Skills",
+     "url": "https://www.kerryhatcher.com/projects/cad-skills/",
+     "name": "Kerry Hatcher"
+    }
+   ],
+   "header": {
+    "wordmarkHref": "/",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
+    "nav": [
+     {
+      "text": "Home",
+      "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
+      "current": "page"
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
+      "text": "About",
+      "href": "/about/",
+      "current": null
+     }
+    ]
+   },
+   "footerText": "Kerry Hatcher Notes, essays, and field reports from Kerry Hatcher. ELSEWHERE Email GitHub FEED Atom © YYYY Kerry Hatcher.",
+   "footerLinks": [
+    {
+     "text": "Email",
+     "href": "mailto:kerry@kerryhatcher.com"
+    },
+    {
+     "text": "GitHub",
+     "href": "https://github.com/kerryhatcher"
+    },
+    {
+     "text": "Atom",
+     "href": "/feed.xml"
+    }
+   ],
+   "main": {
+    "headings": [
+     {
+      "level": 1,
+      "text": "CAD Skills"
+     },
+     {
+      "level": 2,
+      "text": "Will the bracket bend?"
+     },
+     {
+      "level": 2,
+      "text": "How do you fit a circuit inside a night light?"
+     },
+     {
+      "level": 2,
+      "text": "Explore the project"
+     }
+    ],
+    "text": "← All projects CAD Skills CAD Skills helps you design things you can hold in your hand. With an AI assistant, you can draw a part, test how it handles weight, or lay out a printed circuit board (PCB). SOLID MODELING Will the bracket bend? Say you want to hang a speaker on the wall. Start with a model of the bracket. Tell the assistant where the screws hold it in place and where the speaker’s weight will press down. It can run a virtual load test and draw a color map showing where stress builds up. If the arm bends too much in the model, try a thicker arm. Run the same test again to see how much the change helps before you spend time and plastic on a print. Who it’s for Makers who build their own parts and electronics Where it runs On your computer, with an AI assistant and design tools like KiCad How do you fit a circuit inside a night light? A printed circuit board holds small parts and connects them with thin copper paths. To design one, start with a drawing that shows how the parts connect. CAD Skills helps your assistant work on that drawing and the board layout in KiCad. Take a night light. Its light needs to face the cover, its power plug needs to reach the edge, and its screw holes need to line up with the case. In KiCad, you can see how those pieces fit together. Once the layout is ready, CAD Skills can prepare the files a shop uses to make the board and place the parts. In this KiCad example, the two large circles on the left mark screw holes. The power connector sits to their right. This view helps you check where the board will attach and where a plug will fit. Explore the project GitHub repository Technical details",
+    "links": [
+     {
+      "text": "← All projects",
+      "href": "/projects/"
+     },
+     {
+      "text": "GitHub repository",
+      "href": "https://github.com/kerryhatcher/cad-skills"
+     }
+    ],
+    "images": [
+     {
+      "src": "/assets/images/projects/cad-skills/saved.webp",
+      "srcset": null,
+      "alt": "KiCad board layout with two large mounting holes and a row of small electronic parts.",
+      "width": "1280",
+      "height": "718",
+      "loading": "eager",
+      "fetchpriority": null
+     }
+    ],
+    "iframes": [],
+    "counts": {
+     "p": 8,
+     "figure": 1,
+     "figcaption": 1,
+     "table": 0,
+     "pre": 0,
+     "code": 1,
+     "ul": 1,
+     "ol": 0,
+     "li": 1,
+     "blockquote": 0,
+     "proseElements": 19,
+     "shellElements": 25
+    },
+    "outline": [
+     "0:main[id=main]",
+     "1:article.profile[data-astro-cid-yq2gsstb]",
+     "2:nav.project-back[aria-label,data-astro-cid-yq2gsstb]",
+     "3:a[data-astro-cid-yq2gsstb]",
+     "2:header.page__header.masthead[data-astro-cid-yq2gsstb]",
+     "3:div.intro[data-astro-cid-yq2gsstb]",
+     "4:div.project-title[data-astro-cid-yq2gsstb]",
+     "5:h1.page__title[data-astro-cid-yq2gsstb]",
+     "4:p[data-astro-cid-yq2gsstb]",
+     "3:div.art[data-astro-cid-yq2gsstb]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "2:div.page__body[data-astro-cid-yq2gsstb]",
+     "3:div.overview[data-astro-cid-yq2gsstb]",
+     "4:section.scenario[data-astro-cid-yq2gsstb]",
+     "5:h2[data-astro-cid-yq2gsstb]",
+     "5:p[data-astro-cid-yq2gsstb]",
+     "4:dl[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "3:.prose"
+    ],
+    "proseHashes": [
+     "cf35a8fe6a82e874517683c104885f5db0f3a4fb"
+    ],
+    "proseLengths": [
+     3438
+    ]
+   }
+  },
+  "/projects/defenderemus/": {
+   "lang": "en",
+   "bodyClass": "layout-page",
+   "title": "Defenderemus | Projects | Kerry Hatcher",
+   "canonical": "https://www.kerryhatcher.com/projects/defenderemus/",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "color-scheme": "dark light",
+    "theme-color[(prefers-color-scheme: dark)]": "#161f30",
+    "theme-color[(prefers-color-scheme: light)]": "#eef2f8",
+    "og:title": "Defenderemus",
+    "author": "Kerry Hatcher",
+    "og:locale": "en_US",
+    "description": "See which computers need software updates or a closer look at their security settings.",
+    "twitter:description": "See which computers need software updates or a closer look at their security settings.",
+    "og:url": "https://www.kerryhatcher.com/projects/defenderemus/",
+    "og:site_name": "Kerry Hatcher",
+    "og:type": "website",
+    "twitter:card": "summary",
+    "twitter:title": "Defenderemus"
+   },
+   "alternates": [
+    {
+     "type": "application/atom+xml",
+     "href": "https://www.kerryhatcher.com/feed.xml",
+     "title": "Kerry Hatcher"
+    }
+   ],
+   "stylesheets": [
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.BoQUDPuY.css"
+   ],
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@type": "WebSite",
+     "author": {
+      "@type": "Person",
+      "name": "Kerry Hatcher"
+     },
+     "description": "See which computers need software updates or a closer look at their security settings.",
+     "headline": "Defenderemus",
+     "url": "https://www.kerryhatcher.com/projects/defenderemus/",
+     "name": "Kerry Hatcher"
+    }
+   ],
+   "header": {
+    "wordmarkHref": "/",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
+    "nav": [
+     {
+      "text": "Home",
+      "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
+      "current": "page"
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
+      "text": "About",
+      "href": "/about/",
+      "current": null
+     }
+    ]
+   },
+   "footerText": "Kerry Hatcher Notes, essays, and field reports from Kerry Hatcher. ELSEWHERE Email GitHub FEED Atom © YYYY Kerry Hatcher.",
+   "footerLinks": [
+    {
+     "text": "Email",
+     "href": "mailto:kerry@kerryhatcher.com"
+    },
+    {
+     "text": "GitHub",
+     "href": "https://github.com/kerryhatcher"
+    },
+    {
+     "text": "Atom",
+     "href": "/feed.xml"
+    }
+   ],
+   "main": {
+    "headings": [
+     {
+      "level": 1,
+      "text": "Defenderemus"
+     },
+     {
+      "level": 2,
+      "text": "During a routine security review"
+     },
+     {
+      "level": 2,
+      "text": "Explore the project"
+     }
+    ],
+    "text": "← All projects Defenderemus See which computers need software updates or a closer look at their security settings. NETWORK AUDIT During a routine security review Which machines still need an update? Are their remote connections set up safely? Defenderemus saves the findings on your computer. After you change a setting, compare the next report with the last one to see what you fixed. Who it’s for People responsible for keeping computers and networks secure Where it runs On one computer, a local network, or a group of servers A new workspace starts with an empty audit history. This is where findings and comparisons appear after a review. Explore the project GitHub repository Technical details",
+    "links": [
+     {
+      "text": "← All projects",
+      "href": "/projects/"
+     },
+     {
+      "text": "GitHub repository",
+      "href": "https://github.com/kerryhatcher/defenderemus"
+     }
+    ],
+    "images": [
+     {
+      "src": "/assets/images/projects/defenderemus/dashboard.webp",
+      "srcset": null,
+      "alt": "Defenderemus dashboard showing an empty sample report database.",
+      "width": "1100",
+      "height": "560",
+      "loading": "eager",
+      "fetchpriority": null
+     }
+    ],
+    "iframes": [],
+    "counts": {
+     "p": 5,
+     "figure": 1,
+     "figcaption": 1,
+     "table": 0,
+     "pre": 0,
+     "code": 0,
+     "ul": 1,
+     "ol": 0,
+     "li": 1,
+     "blockquote": 0,
+     "proseElements": 13,
+     "shellElements": 25
+    },
+    "outline": [
+     "0:main[id=main]",
+     "1:article.profile[data-astro-cid-yq2gsstb]",
+     "2:nav.project-back[aria-label,data-astro-cid-yq2gsstb]",
+     "3:a[data-astro-cid-yq2gsstb]",
+     "2:header.page__header.masthead[data-astro-cid-yq2gsstb]",
+     "3:div.intro[data-astro-cid-yq2gsstb]",
+     "4:div.project-title[data-astro-cid-yq2gsstb]",
+     "5:h1.page__title[data-astro-cid-yq2gsstb]",
+     "4:p[data-astro-cid-yq2gsstb]",
+     "3:div.art[data-astro-cid-yq2gsstb]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "2:div.page__body[data-astro-cid-yq2gsstb]",
+     "3:div.overview[data-astro-cid-yq2gsstb]",
+     "4:section.scenario[data-astro-cid-yq2gsstb]",
+     "5:h2[data-astro-cid-yq2gsstb]",
+     "5:p[data-astro-cid-yq2gsstb]",
+     "4:dl[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "3:.prose"
+    ],
+    "proseHashes": [
+     "f1d1fce98abc8d0a0cc200bec75627be2f223a76"
+    ],
+    "proseLengths": [
+     2257
+    ]
+   }
+  },
+  "/projects/ferrisbar/": {
+   "lang": "en",
+   "bodyClass": "layout-page",
+   "title": "FerrisBar | Projects | Kerry Hatcher",
+   "canonical": "https://www.kerryhatcher.com/projects/ferrisbar/",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "color-scheme": "dark light",
+    "theme-color[(prefers-color-scheme: dark)]": "#161f30",
+    "theme-color[(prefers-color-scheme: light)]": "#eef2f8",
+    "og:title": "FerrisBar",
+    "author": "Kerry Hatcher",
+    "og:locale": "en_US",
+    "description": "See how much room remains in a conversation with Claude Code before it summarizes earlier messages.",
+    "twitter:description": "See how much room remains in a conversation with Claude Code before it summarizes earlier messages.",
+    "og:url": "https://www.kerryhatcher.com/projects/ferrisbar/",
+    "og:site_name": "Kerry Hatcher",
+    "og:type": "website",
+    "twitter:card": "summary",
+    "twitter:title": "FerrisBar"
+   },
+   "alternates": [
+    {
+     "type": "application/atom+xml",
+     "href": "https://www.kerryhatcher.com/feed.xml",
+     "title": "Kerry Hatcher"
+    }
+   ],
+   "stylesheets": [
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.BoQUDPuY.css"
+   ],
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@type": "WebSite",
+     "author": {
+      "@type": "Person",
+      "name": "Kerry Hatcher"
+     },
+     "description": "See how much room remains in a conversation with Claude Code before it summarizes earlier messages.",
+     "headline": "FerrisBar",
+     "url": "https://www.kerryhatcher.com/projects/ferrisbar/",
+     "name": "Kerry Hatcher"
+    }
+   ],
+   "header": {
+    "wordmarkHref": "/",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
+    "nav": [
+     {
+      "text": "Home",
+      "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
+      "current": "page"
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
+      "text": "About",
+      "href": "/about/",
+      "current": null
+     }
+    ]
+   },
+   "footerText": "Kerry Hatcher Notes, essays, and field reports from Kerry Hatcher. ELSEWHERE Email GitHub FEED Atom © YYYY Kerry Hatcher.",
+   "footerLinks": [
+    {
+     "text": "Email",
+     "href": "mailto:kerry@kerryhatcher.com"
+    },
+    {
+     "text": "GitHub",
+     "href": "https://github.com/kerryhatcher"
+    },
+    {
+     "text": "Atom",
+     "href": "/feed.xml"
+    }
+   ],
+   "main": {
+    "headings": [
+     {
+      "level": 1,
+      "text": "FerrisBar"
+     },
+     {
+      "level": 2,
+      "text": "When a coding session runs long"
+     },
+     {
+      "level": 2,
+      "text": "Explore the project"
+     }
+    ],
+    "text": "← All projects FerrisBar See how much room remains in a conversation with Claude Code before it summarizes earlier messages. CONTEXT GAUGE When a coding session runs long A long chat can fill the space Claude has for your messages and files. When that happens, Claude sums up earlier parts of the chat to make room. Watch the gauge below your conversation. It changes from green to yellow to orange, then blinks red as you get close to that point. Who it’s for People who use Claude Code for longer tasks Where it runs In the status bar of a Claude Code session The strip beneath the conversation shows the current task, branch, and how much conversation space has been used. Explore the project GitHub repository Technical details",
+    "links": [
+     {
+      "text": "← All projects",
+      "href": "/projects/"
+     },
+     {
+      "text": "GitHub repository",
+      "href": "https://github.com/kerryhatcher/ferrisbar"
+     }
+    ],
+    "images": [
+     {
+      "src": "/assets/images/projects/ferrisbar/status.webp",
+      "srcset": null,
+      "alt": "FerrisBar status line below a Claude Code conversation.",
+      "width": "1304",
+      "height": "270",
+      "loading": "eager",
+      "fetchpriority": null
+     }
+    ],
+    "iframes": [],
+    "counts": {
+     "p": 6,
+     "figure": 1,
+     "figcaption": 1,
+     "table": 0,
+     "pre": 0,
+     "code": 1,
+     "ul": 1,
+     "ol": 0,
+     "li": 1,
+     "blockquote": 0,
+     "proseElements": 15,
+     "shellElements": 25
+    },
+    "outline": [
+     "0:main[id=main]",
+     "1:article.profile[data-astro-cid-yq2gsstb]",
+     "2:nav.project-back[aria-label,data-astro-cid-yq2gsstb]",
+     "3:a[data-astro-cid-yq2gsstb]",
+     "2:header.page__header.masthead[data-astro-cid-yq2gsstb]",
+     "3:div.intro[data-astro-cid-yq2gsstb]",
+     "4:div.project-title[data-astro-cid-yq2gsstb]",
+     "5:h1.page__title[data-astro-cid-yq2gsstb]",
+     "4:p[data-astro-cid-yq2gsstb]",
+     "3:div.art[data-astro-cid-yq2gsstb]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "2:div.page__body[data-astro-cid-yq2gsstb]",
+     "3:div.overview[data-astro-cid-yq2gsstb]",
+     "4:section.scenario[data-astro-cid-yq2gsstb]",
+     "5:h2[data-astro-cid-yq2gsstb]",
+     "5:p[data-astro-cid-yq2gsstb]",
+     "4:dl[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "3:.prose"
+    ],
+    "proseHashes": [
+     "52660cef7ff95a0383d5ada3968f5d6af3ba2a82"
+    ],
+    "proseLengths": [
+     2280
+    ]
+   }
+  },
+  "/projects/nobotrs/": {
+   "lang": "en",
+   "bodyClass": "layout-page",
+   "title": "NoBotRS | Projects | Kerry Hatcher",
+   "canonical": "https://www.kerryhatcher.com/projects/nobotrs/",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "color-scheme": "dark light",
+    "theme-color[(prefers-color-scheme: dark)]": "#161f30",
+    "theme-color[(prefers-color-scheme: light)]": "#eef2f8",
+    "og:title": "NoBotRS",
+    "author": "Kerry Hatcher",
+    "og:locale": "en_US",
+    "description": "Get a second read on English prose, with suggestions you can accept or leave on the page.",
+    "twitter:description": "Get a second read on English prose, with suggestions you can accept or leave on the page.",
+    "og:url": "https://www.kerryhatcher.com/projects/nobotrs/",
+    "og:site_name": "Kerry Hatcher",
+    "og:type": "website",
+    "twitter:card": "summary",
+    "twitter:title": "NoBotRS"
+   },
+   "alternates": [
+    {
+     "type": "application/atom+xml",
+     "href": "https://www.kerryhatcher.com/feed.xml",
+     "title": "Kerry Hatcher"
+    }
+   ],
+   "stylesheets": [
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.BoQUDPuY.css"
+   ],
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@type": "WebSite",
+     "author": {
+      "@type": "Person",
+      "name": "Kerry Hatcher"
+     },
+     "description": "Get a second read on English prose, with suggestions you can accept or leave on the page.",
+     "headline": "NoBotRS",
+     "url": "https://www.kerryhatcher.com/projects/nobotrs/",
+     "name": "Kerry Hatcher"
+    }
+   ],
+   "header": {
+    "wordmarkHref": "/",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
+    "nav": [
+     {
+      "text": "Home",
+      "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
+      "current": "page"
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
+      "text": "About",
+      "href": "/about/",
+      "current": null
+     }
+    ]
+   },
+   "footerText": "Kerry Hatcher Notes, essays, and field reports from Kerry Hatcher. ELSEWHERE Email GitHub FEED Atom © YYYY Kerry Hatcher.",
+   "footerLinks": [
+    {
+     "text": "Email",
+     "href": "mailto:kerry@kerryhatcher.com"
+    },
+    {
+     "text": "GitHub",
+     "href": "https://github.com/kerryhatcher"
+    },
+    {
+     "text": "Atom",
+     "href": "/feed.xml"
+    }
+   ],
+   "main": {
+    "headings": [
+     {
+      "level": 1,
+      "text": "NoBotRS"
+     },
+     {
+      "level": 2,
+      "text": "When a sentence feels hard to follow"
+     },
+     {
+      "level": 2,
+      "text": "Explore the project"
+     }
+    ],
+    "text": "← All projects NoBotRS Get a second read on English prose, with suggestions you can accept or leave on the page. PROSE REVIEW When a sentence feels hard to follow Look at the word flagged in the screenshot. Would “use the new form” say the same thing? NoBotRS points to the word and explains why you might change it. If the sentence quotes someone, you have a good reason to keep their words. Who it’s for Writers and editors revising a draft Where it runs On your own computer, offline The editor flags “utilize” in a sample draft and explains when keeping the original word makes sense. Explore the project GitHub repository Technical details",
+    "links": [
+     {
+      "text": "← All projects",
+      "href": "/projects/"
+     },
+     {
+      "text": "GitHub repository",
+      "href": "https://github.com/kerryhatcher/nobotrs"
+     }
+    ],
+    "images": [
+     {
+      "src": "/assets/images/projects/nobotrs/prose.webp",
+      "srcset": null,
+      "alt": "NoBotRS editorial report with a vocabulary finding and suggested edit.",
+      "width": "1100",
+      "height": "390",
+      "loading": "eager",
+      "fetchpriority": null
+     }
+    ],
+    "iframes": [],
+    "counts": {
+     "p": 5,
+     "figure": 1,
+     "figcaption": 1,
+     "table": 0,
+     "pre": 0,
+     "code": 0,
+     "ul": 1,
+     "ol": 0,
+     "li": 1,
+     "blockquote": 0,
+     "proseElements": 13,
+     "shellElements": 25
+    },
+    "outline": [
+     "0:main[id=main]",
+     "1:article.profile[data-astro-cid-yq2gsstb]",
+     "2:nav.project-back[aria-label,data-astro-cid-yq2gsstb]",
+     "3:a[data-astro-cid-yq2gsstb]",
+     "2:header.page__header.masthead[data-astro-cid-yq2gsstb]",
+     "3:div.intro[data-astro-cid-yq2gsstb]",
+     "4:div.project-title[data-astro-cid-yq2gsstb]",
+     "5:h1.page__title[data-astro-cid-yq2gsstb]",
+     "4:p[data-astro-cid-yq2gsstb]",
+     "3:div.art[data-astro-cid-yq2gsstb]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "2:div.page__body[data-astro-cid-yq2gsstb]",
+     "3:div.overview[data-astro-cid-yq2gsstb]",
+     "4:section.scenario[data-astro-cid-yq2gsstb]",
+     "5:h2[data-astro-cid-yq2gsstb]",
+     "5:p[data-astro-cid-yq2gsstb]",
+     "4:dl[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "3:.prose"
+    ],
+    "proseHashes": [
+     "711d339af717eefb5dd2b9dcff77ba650034f491"
+    ],
+    "proseLengths": [
+     2269
+    ]
+   }
+  },
+  "/projects/hatos/": {
+   "lang": "en",
+   "bodyClass": "layout-page",
+   "title": "HATOS | Projects | Kerry Hatcher",
+   "canonical": "https://www.kerryhatcher.com/projects/hatos/",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "color-scheme": "dark light",
+    "theme-color[(prefers-color-scheme: dark)]": "#161f30",
+    "theme-color[(prefers-color-scheme: light)]": "#eef2f8",
+    "og:title": "HATOS",
+    "author": "Kerry Hatcher",
+    "og:locale": "en_US",
+    "description": "What happens between switching on a Raspberry Pi and opening an app? HATOS is a small operating system, kernel included, that lets you explore those steps.",
+    "twitter:description": "What happens between switching on a Raspberry Pi and opening an app? HATOS is a small operating system, kernel included, that lets you explore those steps.",
+    "og:url": "https://www.kerryhatcher.com/projects/hatos/",
+    "og:site_name": "Kerry Hatcher",
+    "og:type": "website",
+    "twitter:card": "summary",
+    "twitter:title": "HATOS"
+   },
+   "alternates": [
+    {
+     "type": "application/atom+xml",
+     "href": "https://www.kerryhatcher.com/feed.xml",
+     "title": "Kerry Hatcher"
+    }
+   ],
+   "stylesheets": [
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.BoQUDPuY.css"
+   ],
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@type": "WebSite",
+     "author": {
+      "@type": "Person",
+      "name": "Kerry Hatcher"
+     },
+     "description": "What happens between switching on a Raspberry Pi and opening an app? HATOS is a small operating system, kernel included, that lets you explore those steps.",
+     "headline": "HATOS",
+     "url": "https://www.kerryhatcher.com/projects/hatos/",
+     "name": "Kerry Hatcher"
+    }
+   ],
+   "header": {
+    "wordmarkHref": "/",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
+    "nav": [
+     {
+      "text": "Home",
+      "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
+      "current": "page"
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
+      "text": "About",
+      "href": "/about/",
+      "current": null
+     }
+    ]
+   },
+   "footerText": "Kerry Hatcher Notes, essays, and field reports from Kerry Hatcher. ELSEWHERE Email GitHub FEED Atom © YYYY Kerry Hatcher.",
+   "footerLinks": [
+    {
+     "text": "Email",
+     "href": "mailto:kerry@kerryhatcher.com"
+    },
+    {
+     "text": "GitHub",
+     "href": "https://github.com/kerryhatcher"
+    },
+    {
+     "text": "Atom",
+     "href": "/feed.xml"
+    }
+   ],
+   "main": {
+    "headings": [
+     {
+      "level": 1,
+      "text": "HATOS"
+     },
+     {
+      "level": 2,
+      "text": "Following a computer through startup"
+     },
+     {
+      "level": 2,
+      "text": "Explore the project"
+     }
+    ],
+    "text": "← All projects HATOS What happens between switching on a Raspberry Pi and opening an app? HATOS is a small operating system, kernel included, that lets you explore those steps. OPERATING SYSTEM Following a computer through startup Switch on the Pi and the HATOS kernel starts. HATOS starts the tools that run in the background, draws the windows, and shows the apps you can open. Choose Notes and you have a place to type. Open System Monitor and you can see how much memory is left. Who it’s for People curious about how operating systems work Where it runs Designed for the Raspberry Pi 3 B Choose Notes to open a scratchpad, or System Monitor to see how much memory the Pi is using. The monitor shows temperature, CPU, memory, and storage readings. ← 1 / 2 → Explore the project GitHub repository Technical details",
+    "links": [
+     {
+      "text": "← All projects",
+      "href": "/projects/"
+     },
+     {
+      "text": "GitHub repository",
+      "href": "https://github.com/kerryhatcher/hatos"
+     }
+    ],
+    "images": [
+     {
+      "src": "/assets/images/projects/hatos/launcher.webp",
+      "srcset": null,
+      "alt": "HATOS launcher with six application tiles.",
+      "width": "1024",
+      "height": "768",
+      "loading": "eager",
+      "fetchpriority": null
+     },
+     {
+      "src": "/assets/images/projects/hatos/monitor.webp",
+      "srcset": null,
+      "alt": "HATOS system monitor with CPU, memory, and filesystem readings.",
+      "width": "1024",
+      "height": "768",
+      "loading": "lazy",
+      "fetchpriority": null
+     }
+    ],
+    "iframes": [],
+    "counts": {
+     "p": 7,
+     "figure": 0,
+     "figcaption": 0,
+     "table": 0,
+     "pre": 0,
+     "code": 0,
+     "ul": 1,
+     "ol": 0,
+     "li": 1,
+     "blockquote": 0,
+     "proseElements": 23,
+     "shellElements": 25
+    },
+    "outline": [
+     "0:main[id=main]",
+     "1:article.profile[data-astro-cid-yq2gsstb]",
+     "2:nav.project-back[aria-label,data-astro-cid-yq2gsstb]",
+     "3:a[data-astro-cid-yq2gsstb]",
+     "2:header.page__header.masthead[data-astro-cid-yq2gsstb]",
+     "3:div.intro[data-astro-cid-yq2gsstb]",
+     "4:div.project-title[data-astro-cid-yq2gsstb]",
+     "5:h1.page__title[data-astro-cid-yq2gsstb]",
+     "4:p[data-astro-cid-yq2gsstb]",
+     "3:div.art[data-astro-cid-yq2gsstb]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "2:div.page__body[data-astro-cid-yq2gsstb]",
+     "3:div.overview[data-astro-cid-yq2gsstb]",
+     "4:section.scenario[data-astro-cid-yq2gsstb]",
+     "5:h2[data-astro-cid-yq2gsstb]",
+     "5:p[data-astro-cid-yq2gsstb]",
+     "4:dl[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "3:.prose"
+    ],
+    "proseHashes": [
+     "14d11dc25291682852e73901e363c12ecec58cb3"
+    ],
+    "proseLengths": [
+     3848
+    ]
+   }
+  },
+  "/projects/gor/": {
+   "lang": "en",
+   "bodyClass": "layout-page",
+   "title": "Gor | Projects | Kerry Hatcher",
+   "canonical": "https://www.kerryhatcher.com/projects/gor/",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "color-scheme": "dark light",
+    "theme-color[(prefers-color-scheme: dark)]": "#161f30",
+    "theme-color[(prefers-color-scheme: light)]": "#eef2f8",
+    "og:title": "Gor",
+    "author": "Kerry Hatcher",
+    "og:locale": "en_US",
+    "description": "Work with projects on GitHub by typing commands on your computer.",
+    "twitter:description": "Work with projects on GitHub by typing commands on your computer.",
+    "og:url": "https://www.kerryhatcher.com/projects/gor/",
+    "og:site_name": "Kerry Hatcher",
+    "og:type": "website",
+    "twitter:card": "summary",
+    "twitter:title": "Gor"
+   },
+   "alternates": [
+    {
+     "type": "application/atom+xml",
+     "href": "https://www.kerryhatcher.com/feed.xml",
+     "title": "Kerry Hatcher"
+    }
+   ],
+   "stylesheets": [
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.BoQUDPuY.css"
+   ],
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@type": "WebSite",
+     "author": {
+      "@type": "Person",
+      "name": "Kerry Hatcher"
+     },
+     "description": "Work with projects on GitHub by typing commands on your computer.",
+     "headline": "Gor",
+     "url": "https://www.kerryhatcher.com/projects/gor/",
+     "name": "Kerry Hatcher"
+    }
+   ],
+   "header": {
+    "wordmarkHref": "/",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
+    "nav": [
+     {
+      "text": "Home",
+      "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
+      "current": "page"
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
+      "text": "About",
+      "href": "/about/",
+      "current": null
+     }
+    ]
+   },
+   "footerText": "Kerry Hatcher Notes, essays, and field reports from Kerry Hatcher. ELSEWHERE Email GitHub FEED Atom © YYYY Kerry Hatcher.",
+   "footerLinks": [
+    {
+     "text": "Email",
+     "href": "mailto:kerry@kerryhatcher.com"
+    },
+    {
+     "text": "GitHub",
+     "href": "https://github.com/kerryhatcher"
+    },
+    {
+     "text": "Atom",
+     "href": "/feed.xml"
+    }
+   ],
+   "main": {
+    "headings": [
+     {
+      "level": 1,
+      "text": "Gor"
+     },
+     {
+      "level": 2,
+      "text": "When setting up a fresh computer"
+     },
+     {
+      "level": 2,
+      "text": "Explore the project"
+     }
+    ],
+    "text": "← All projects Gor Work with projects on GitHub by typing commands on your computer. VERSION CONTROL When setting up a fresh computer Suppose you need a copy of a project on a machine that has no Git tools installed. With Gor, you can type a command to copy the project to that machine. You can also use it to look up reported problems, review proposed changes, and find releases. Who it’s for People who maintain software on GitHub Where it runs In a terminal on Windows, macOS, or Linux Here Gor looks up its own GitHub page. The report lists Rust as its language and main as the branch where most work comes together. Explore the project GitHub repository Technical details",
+    "links": [
+     {
+      "text": "← All projects",
+      "href": "/projects/"
+     },
+     {
+      "text": "GitHub repository",
+      "href": "https://github.com/kerryhatcher/gor"
+     }
+    ],
+    "images": [
+     {
+      "src": "/assets/images/projects/gor/repository.webp",
+      "srcset": null,
+      "alt": "Gor displaying the public repository summary for its own project.",
+      "width": "1100",
+      "height": "395",
+      "loading": "eager",
+      "fetchpriority": null
+     }
+    ],
+    "iframes": [],
+    "counts": {
+     "p": 5,
+     "figure": 1,
+     "figcaption": 1,
+     "table": 0,
+     "pre": 0,
+     "code": 0,
+     "ul": 1,
+     "ol": 0,
+     "li": 1,
+     "blockquote": 0,
+     "proseElements": 13,
+     "shellElements": 25
+    },
+    "outline": [
+     "0:main[id=main]",
+     "1:article.profile[data-astro-cid-yq2gsstb]",
+     "2:nav.project-back[aria-label,data-astro-cid-yq2gsstb]",
+     "3:a[data-astro-cid-yq2gsstb]",
+     "2:header.page__header.masthead[data-astro-cid-yq2gsstb]",
+     "3:div.intro[data-astro-cid-yq2gsstb]",
+     "4:div.project-title[data-astro-cid-yq2gsstb]",
+     "5:h1.page__title[data-astro-cid-yq2gsstb]",
+     "4:p[data-astro-cid-yq2gsstb]",
+     "3:div.art[data-astro-cid-yq2gsstb]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "2:div.page__body[data-astro-cid-yq2gsstb]",
+     "3:div.overview[data-astro-cid-yq2gsstb]",
+     "4:section.scenario[data-astro-cid-yq2gsstb]",
+     "5:h2[data-astro-cid-yq2gsstb]",
+     "5:p[data-astro-cid-yq2gsstb]",
+     "4:dl[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "3:.prose"
+    ],
+    "proseHashes": [
+     "349c50f7ab674990cae1115c9366f0868a916056"
+    ],
+    "proseLengths": [
+     2223
+    ]
+   }
+  },
+  "/projects/cherrypi/": {
+   "lang": "en",
+   "bodyClass": "layout-page",
+   "title": "CherryPi | Projects | Kerry Hatcher",
+   "canonical": "https://www.kerryhatcher.com/projects/cherrypi/",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "color-scheme": "dark light",
+    "theme-color[(prefers-color-scheme: dark)]": "#161f30",
+    "theme-color[(prefers-color-scheme: light)]": "#eef2f8",
+    "og:title": "CherryPi",
+    "author": "Kerry Hatcher",
+    "og:locale": "en_US",
+    "description": "CherryPi runs an AI assistant in a terminal, a window where you type commands. You can give the assistant a task and tools to carry it out.",
+    "twitter:description": "CherryPi runs an AI assistant in a terminal, a window where you type commands. You can give the assistant a task and tools to carry it out.",
+    "og:url": "https://www.kerryhatcher.com/projects/cherrypi/",
+    "og:site_name": "Kerry Hatcher",
+    "og:type": "website",
+    "twitter:card": "summary",
+    "twitter:title": "CherryPi"
+   },
+   "alternates": [
+    {
+     "type": "application/atom+xml",
+     "href": "https://www.kerryhatcher.com/feed.xml",
+     "title": "Kerry Hatcher"
+    }
+   ],
+   "stylesheets": [
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.BoQUDPuY.css"
+   ],
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@type": "WebSite",
+     "author": {
+      "@type": "Person",
+      "name": "Kerry Hatcher"
+     },
+     "description": "CherryPi runs an AI assistant in a terminal, a window where you type commands. You can give the assistant a task and tools to carry it out.",
+     "headline": "CherryPi",
+     "url": "https://www.kerryhatcher.com/projects/cherrypi/",
+     "name": "Kerry Hatcher"
+    }
+   ],
+   "header": {
+    "wordmarkHref": "/",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
+    "nav": [
+     {
+      "text": "Home",
+      "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
+      "current": "page"
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
+      "text": "About",
+      "href": "/about/",
+      "current": null
+     }
+    ]
+   },
+   "footerText": "Kerry Hatcher Notes, essays, and field reports from Kerry Hatcher. ELSEWHERE Email GitHub FEED Atom © YYYY Kerry Hatcher.",
+   "footerLinks": [
+    {
+     "text": "Email",
+     "href": "mailto:kerry@kerryhatcher.com"
+    },
+    {
+     "text": "GitHub",
+     "href": "https://github.com/kerryhatcher"
+    },
+    {
+     "text": "Atom",
+     "href": "/feed.xml"
+    }
+   ],
+   "main": {
+    "headings": [
+     {
+      "level": 1,
+      "text": "CherryPi"
+     },
+     {
+      "level": 2,
+      "text": "When an assistant needs to read a web page"
+     },
+     {
+      "level": 2,
+      "text": "Explore the project"
+     }
+    ],
+    "text": "← All projects CherryPi CherryPi runs an AI assistant in a terminal, a window where you type commands. You can give the assistant a task and tools to carry it out. AGENT HARNESS When an assistant needs to read a web page Say you want the assistant to read a public web page. In a CherryPi chat, it can use a tool called CherryPi Fetch to open the page. The tool sends the title and text back to the assistant so it can work with what the page says. Explore CherryPi Fetch Who it’s for Developers experimenting with AI assistants Where it runs Inside the CherryPi software Enter a task in the message field at the bottom. The conversation appears above it. Explore the project GitHub repository Technical details",
+    "links": [
+     {
+      "text": "← All projects",
+      "href": "/projects/"
+     },
+     {
+      "text": "Explore CherryPi Fetch",
+      "href": "/projects/cherrypi-fetch/"
+     },
+     {
+      "text": "GitHub repository",
+      "href": "https://github.com/kerryhatcher/CherryPi"
+     }
+    ],
+    "images": [
+     {
+      "src": "/assets/images/projects/cherrypi/session.webp",
+      "srcset": null,
+      "alt": "CherryPi chat with an empty message field and a ready indicator.",
+      "width": "1100",
+      "height": "560",
+      "loading": "eager",
+      "fetchpriority": null
+     }
+    ],
+    "iframes": [],
+    "counts": {
+     "p": 4,
+     "figure": 1,
+     "figcaption": 1,
+     "table": 0,
+     "pre": 0,
+     "code": 0,
+     "ul": 1,
+     "ol": 0,
+     "li": 1,
+     "blockquote": 0,
+     "proseElements": 12,
+     "shellElements": 26
+    },
+    "outline": [
+     "0:main[id=main]",
+     "1:article.profile[data-astro-cid-yq2gsstb]",
+     "2:nav.project-back[aria-label,data-astro-cid-yq2gsstb]",
+     "3:a[data-astro-cid-yq2gsstb]",
+     "2:header.page__header.masthead[data-astro-cid-yq2gsstb]",
+     "3:div.intro[data-astro-cid-yq2gsstb]",
+     "4:div.project-title[data-astro-cid-yq2gsstb]",
+     "5:h1.page__title[data-astro-cid-yq2gsstb]",
+     "4:p[data-astro-cid-yq2gsstb]",
+     "3:div.art[data-astro-cid-yq2gsstb]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "2:div.page__body[data-astro-cid-yq2gsstb]",
+     "3:div.overview[data-astro-cid-yq2gsstb]",
+     "4:section.scenario[data-astro-cid-yq2gsstb]",
+     "5:h2[data-astro-cid-yq2gsstb]",
+     "5:p[data-astro-cid-yq2gsstb]",
+     "5:a[data-astro-cid-yq2gsstb]",
+     "4:dl[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "3:.prose"
+    ],
+    "proseHashes": [
+     "3fef7bcc59b64e95ad45f324c085e4c2cdb93337"
+    ],
+    "proseLengths": [
+     1975
+    ]
+   }
+  },
+  "/projects/cherrypi-fetch/": {
+   "lang": "en",
+   "bodyClass": "layout-page",
+   "title": "CherryPi Fetch | Projects | Kerry Hatcher",
+   "canonical": "https://www.kerryhatcher.com/projects/cherrypi-fetch/",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "color-scheme": "dark light",
+    "theme-color[(prefers-color-scheme: dark)]": "#161f30",
+    "theme-color[(prefers-color-scheme: light)]": "#eef2f8",
+    "og:title": "CherryPi Fetch",
+    "author": "Kerry Hatcher",
+    "og:locale": "en_US",
+    "description": "Read the text of a public web page from another program, including text that appears after the page loads.",
+    "twitter:description": "Read the text of a public web page from another program, including text that appears after the page loads.",
+    "og:url": "https://www.kerryhatcher.com/projects/cherrypi-fetch/",
+    "og:site_name": "Kerry Hatcher",
+    "og:type": "website",
+    "twitter:card": "summary",
+    "twitter:title": "CherryPi Fetch"
+   },
+   "alternates": [
+    {
+     "type": "application/atom+xml",
+     "href": "https://www.kerryhatcher.com/feed.xml",
+     "title": "Kerry Hatcher"
+    }
+   ],
+   "stylesheets": [
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.BoQUDPuY.css"
+   ],
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@type": "WebSite",
+     "author": {
+      "@type": "Person",
+      "name": "Kerry Hatcher"
+     },
+     "description": "Read the text of a public web page from another program, including text that appears after the page loads.",
+     "headline": "CherryPi Fetch",
+     "url": "https://www.kerryhatcher.com/projects/cherrypi-fetch/",
+     "name": "Kerry Hatcher"
+    }
+   ],
+   "header": {
+    "wordmarkHref": "/",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
+    "nav": [
+     {
+      "text": "Home",
+      "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
+      "current": "page"
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
+      "text": "About",
+      "href": "/about/",
+      "current": null
+     }
+    ]
+   },
+   "footerText": "Kerry Hatcher Notes, essays, and field reports from Kerry Hatcher. ELSEWHERE Email GitHub FEED Atom © YYYY Kerry Hatcher.",
+   "footerLinks": [
+    {
+     "text": "Email",
+     "href": "mailto:kerry@kerryhatcher.com"
+    },
+    {
+     "text": "GitHub",
+     "href": "https://github.com/kerryhatcher"
+    },
+    {
+     "text": "Atom",
+     "href": "/feed.xml"
+    }
+   ],
+   "main": {
+    "headings": [
+     {
+      "level": 1,
+      "text": "CherryPi Fetch"
+     },
+     {
+      "level": 2,
+      "text": "When a downloaded page looks empty"
+     },
+     {
+      "level": 2,
+      "text": "Explore the project"
+     }
+    ],
+    "text": "← All projects CherryPi Fetch Read the text of a public web page from another program, including text that appears after the page loads. PAGE RENDERING When a downloaded page looks empty Some websites send a mostly empty page first, then fill it with text in the browser. CherryPi Fetch lets that process run and returns the page title and visible words. It was built for CherryPi and can also be used on its own. Who it’s for People building tools that need to read websites Where it runs From a terminal or inside another program CherryPi Fetch opens a public example page and prints its title and a short excerpt. Explore the project GitHub repository Releases Technical details",
+    "links": [
+     {
+      "text": "← All projects",
+      "href": "/projects/"
+     },
+     {
+      "text": "GitHub repository",
+      "href": "https://github.com/kerryhatcher/CherryPi-Fetch"
+     },
+     {
+      "text": "Releases",
+      "href": "https://github.com/kerryhatcher/CherryPi-Fetch/releases"
+     }
+    ],
+    "images": [
+     {
+      "src": "/assets/images/projects/cherrypi-fetch/fetch.webp",
+      "srcset": null,
+      "alt": "Terminal showing the Example Domain title and text returned by CherryPi Fetch.",
+      "width": "1100",
+      "height": "284",
+      "loading": "eager",
+      "fetchpriority": null
+     }
+    ],
+    "iframes": [],
+    "counts": {
+     "p": 6,
+     "figure": 1,
+     "figcaption": 1,
+     "table": 0,
+     "pre": 0,
+     "code": 1,
+     "ul": 1,
+     "ol": 0,
+     "li": 2,
+     "blockquote": 0,
+     "proseElements": 17,
+     "shellElements": 25
+    },
+    "outline": [
+     "0:main[id=main]",
+     "1:article.profile[data-astro-cid-yq2gsstb]",
+     "2:nav.project-back[aria-label,data-astro-cid-yq2gsstb]",
+     "3:a[data-astro-cid-yq2gsstb]",
+     "2:header.page__header.masthead[data-astro-cid-yq2gsstb]",
+     "3:div.intro[data-astro-cid-yq2gsstb]",
+     "4:div.project-title[data-astro-cid-yq2gsstb]",
+     "5:h1.page__title[data-astro-cid-yq2gsstb]",
+     "4:p[data-astro-cid-yq2gsstb]",
+     "3:div.art[data-astro-cid-yq2gsstb]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "2:div.page__body[data-astro-cid-yq2gsstb]",
+     "3:div.overview[data-astro-cid-yq2gsstb]",
+     "4:section.scenario[data-astro-cid-yq2gsstb]",
+     "5:h2[data-astro-cid-yq2gsstb]",
+     "5:p[data-astro-cid-yq2gsstb]",
+     "4:dl[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "3:.prose"
+    ],
+    "proseHashes": [
+     "9f2df652c4a98c48f5f2ed653fa63c62f33a7429"
+    ],
+    "proseLengths": [
+     2535
+    ]
+   }
+  },
+  "/projects/skills/": {
+   "lang": "en",
+   "bodyClass": "layout-page",
+   "title": "Skills | Projects | Kerry Hatcher",
+   "canonical": "https://www.kerryhatcher.com/projects/skills/",
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "color-scheme": "dark light",
+    "theme-color[(prefers-color-scheme: dark)]": "#161f30",
+    "theme-color[(prefers-color-scheme: light)]": "#eef2f8",
+    "og:title": "Skills",
+    "author": "Kerry Hatcher",
+    "og:locale": "en_US",
+    "description": "Give a coding assistant reusable instructions for tasks you expect to do more than once.",
+    "twitter:description": "Give a coding assistant reusable instructions for tasks you expect to do more than once.",
+    "og:url": "https://www.kerryhatcher.com/projects/skills/",
+    "og:site_name": "Kerry Hatcher",
+    "og:type": "website",
+    "twitter:card": "summary",
+    "twitter:title": "Skills"
+   },
+   "alternates": [
+    {
+     "type": "application/atom+xml",
+     "href": "https://www.kerryhatcher.com/feed.xml",
+     "title": "Kerry Hatcher"
+    }
+   ],
+   "stylesheets": [
+    "https://fonts.bunny.net/css?family=noto-sans:400,400i,700,700i%7Catkinson-hyperlegible:400,400i,700,700i&display=swap",
+    "/_astro/Base.BoQUDPuY.css"
+   ],
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@type": "WebSite",
+     "author": {
+      "@type": "Person",
+      "name": "Kerry Hatcher"
+     },
+     "description": "Give a coding assistant reusable instructions for tasks you expect to do more than once.",
+     "headline": "Skills",
+     "url": "https://www.kerryhatcher.com/projects/skills/",
+     "name": "Kerry Hatcher"
+    }
+   ],
+   "header": {
+    "wordmarkHref": "/",
+    "wordmarkLabel": "K·H Kerry Hatcher, home",
+    "nav": [
+     {
+      "text": "Home",
+      "href": "/",
+      "current": null
+     },
+     {
+      "text": "Projects",
+      "href": "/projects/",
+      "current": "page"
+     },
+     {
+      "text": "Docs",
+      "href": "/docs/",
+      "current": null
+     },
+     {
+      "text": "About",
+      "href": "/about/",
+      "current": null
+     }
+    ]
+   },
+   "footerText": "Kerry Hatcher Notes, essays, and field reports from Kerry Hatcher. ELSEWHERE Email GitHub FEED Atom © YYYY Kerry Hatcher.",
+   "footerLinks": [
+    {
+     "text": "Email",
+     "href": "mailto:kerry@kerryhatcher.com"
+    },
+    {
+     "text": "GitHub",
+     "href": "https://github.com/kerryhatcher"
+    },
+    {
+     "text": "Atom",
+     "href": "/feed.xml"
+    }
+   ],
+   "main": {
+    "headings": [
+     {
+      "level": 1,
+      "text": "Skills"
+     },
+     {
+      "level": 2,
+      "text": "When the same procedure comes up again"
+     },
+     {
+      "level": 2,
+      "text": "Explore the project"
+     }
+    ],
+    "text": "← All projects Skills Give a coding assistant reusable instructions for tasks you expect to do more than once. AGENT TOOLS When the same procedure comes up again Suppose a project keeps its passwords in an encrypted file. The sops-age skill gives your assistant instructions for working with that file. The next time you need to change a password, the assistant can follow the same steps. Who it’s for People who work with AI coding assistants Where it runs In Claude Code, Cursor, Codex, and other compatible assistants The skills installer lists the available instructions and describes what each one helps an assistant do. Explore the project GitHub repository Technical details",
+    "links": [
+     {
+      "text": "← All projects",
+      "href": "/projects/"
+     },
+     {
+      "text": "GitHub repository",
+      "href": "https://github.com/kerryhatcher/skills"
+     }
+    ],
+    "images": [
+     {
+      "src": "/assets/images/projects/skills/available.webp",
+      "srcset": null,
+      "alt": "Terminal listing the sheepdog and sops-age skills.",
+      "width": "1100",
+      "height": "560",
+      "loading": "eager",
+      "fetchpriority": null
+     }
+    ],
+    "iframes": [],
+    "counts": {
+     "p": 6,
+     "figure": 1,
+     "figcaption": 1,
+     "table": 0,
+     "pre": 0,
+     "code": 1,
+     "ul": 1,
+     "ol": 0,
+     "li": 1,
+     "blockquote": 0,
+     "proseElements": 15,
+     "shellElements": 25
+    },
+    "outline": [
+     "0:main[id=main]",
+     "1:article.profile[data-astro-cid-yq2gsstb]",
+     "2:nav.project-back[aria-label,data-astro-cid-yq2gsstb]",
+     "3:a[data-astro-cid-yq2gsstb]",
+     "2:header.page__header.masthead[data-astro-cid-yq2gsstb]",
+     "3:div.intro[data-astro-cid-yq2gsstb]",
+     "4:div.project-title[data-astro-cid-yq2gsstb]",
+     "5:h1.page__title[data-astro-cid-yq2gsstb]",
+     "4:p[data-astro-cid-yq2gsstb]",
+     "3:div.art[data-astro-cid-yq2gsstb]",
+     "4:div.plate[aria-hidden,data-astro-cid-hmzn6lp6]",
+     "5:svg[data-astro-cid-hmzn6lp6]",
+     "6:circle[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "6:path[data-astro-cid-hmzn6lp6]",
+     "5:span[data-astro-cid-hmzn6lp6]",
+     "2:div.page__body[data-astro-cid-yq2gsstb]",
+     "3:div.overview[data-astro-cid-yq2gsstb]",
+     "4:section.scenario[data-astro-cid-yq2gsstb]",
+     "5:h2[data-astro-cid-yq2gsstb]",
+     "5:p[data-astro-cid-yq2gsstb]",
+     "4:dl[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "5:dt[data-astro-cid-yq2gsstb]",
+     "5:dd[data-astro-cid-yq2gsstb]",
+     "3:.prose"
+    ],
+    "proseHashes": [
+     "584bae9250789b460b87727395e669dd61d5a3a4"
+    ],
+    "proseLengths": [
+     2307
+    ]
+   }
   }
  },
  "redirects": {
@@ -17444,6 +20694,50 @@
    },
    {
     "loc": "https://www.kerryhatcher.com/projects/rustywx/",
+    "lastmod": null
+   },
+   {
+    "loc": "https://www.kerryhatcher.com/projects/bessemer/",
+    "lastmod": null
+   },
+   {
+    "loc": "https://www.kerryhatcher.com/projects/banger-readme/",
+    "lastmod": null
+   },
+   {
+    "loc": "https://www.kerryhatcher.com/projects/cad-skills/",
+    "lastmod": null
+   },
+   {
+    "loc": "https://www.kerryhatcher.com/projects/defenderemus/",
+    "lastmod": null
+   },
+   {
+    "loc": "https://www.kerryhatcher.com/projects/ferrisbar/",
+    "lastmod": null
+   },
+   {
+    "loc": "https://www.kerryhatcher.com/projects/nobotrs/",
+    "lastmod": null
+   },
+   {
+    "loc": "https://www.kerryhatcher.com/projects/hatos/",
+    "lastmod": null
+   },
+   {
+    "loc": "https://www.kerryhatcher.com/projects/gor/",
+    "lastmod": null
+   },
+   {
+    "loc": "https://www.kerryhatcher.com/projects/cherrypi/",
+    "lastmod": null
+   },
+   {
+    "loc": "https://www.kerryhatcher.com/projects/cherrypi-fetch/",
+    "lastmod": null
+   },
+   {
+    "loc": "https://www.kerryhatcher.com/projects/skills/",
     "lastmod": null
    }
   ]

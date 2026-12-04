@@ -10,6 +10,7 @@ const { label, images } = Astro.props;
 {images.length === 1 ? (
   <figure class="carousel carousel--single">
     <img src={images[0].src} alt={images[0].alt} width={images[0].width} height={images[0].height} loading="eager" decoding="async" />
+    <figcaption>{images[0].caption}</figcaption>
   </figure>
 ) : (
 <section class="carousel" aria-roledescription="carousel" aria-label={label} data-carousel>
@@ -24,6 +25,7 @@ const { label, images } = Astro.props;
           loading={i === 0 ? 'eager' : 'lazy'}
           decoding="async"
         />
+        <p class="slide-caption">{image.caption}</p>
       </div>
     ))}
   </div>
@@ -66,3 +68,12 @@ const { label, images } = Astro.props;
     update();
   });
 </script>
+
+<style>
+  figcaption, .slide-caption {
+    margin: 0;
+    padding: .75rem 1rem;
+    color: var(--ink-soft);
+    font: .95rem/1.5 var(--font-body);
+  }
+</style>

@@ -1,10 +1,11 @@
 ---
+import Gallery from '../components/Gallery.astro';
 import Base from '../layouts/Base.astro';
 import { docSites } from '../lib/docs';
 import { site } from '../lib/site';
 
 const path = Astro.url.pathname;
-const dek = 'Reference documentation and guides I maintain, each published as its own site.';
+const dek = 'Field guides to building Rust software and understanding the Sonim XP8 phone.';
 ---
 <Base
   layout="page"
@@ -18,26 +19,13 @@ const dek = 'Reference documentation and guides I maintain, each published as it
     jsonLdType: 'WebSite',
   }}
 >
-  <article class="page" data-reveal-stagger>
-    <header class="page__header">
-      <h1 class="page__title" data-reveal>Docs</h1>
-      <p class="page__dek" data-reveal>{dek}</p>
-    </header>
-
-    <div class="page__body" data-reveal>
-      <ul class="doc-list">
-        {docSites.map((doc) => (
-          <li class="doc-list__item">
-            {/* Plain link: each docs site is a separate build, not part of this app. */}
-            <a class="doc-list__link" href={doc.url}>
-              <span class="doc-list__title">{doc.title}</span>
-              <span class="doc-list__desc">{doc.description}</span>
-              <span class="doc-list__meta">{doc.url}</span>
-            </a>
-            <a class="doc-list__repo" href={doc.repo}>Source on GitHub</a>
-          </li>
-        ))}
-      </ul>
-    </div>
-  </article>
+  <Gallery title="Docs" introduction={dek} kind="guide"
+    items={docSites.map(doc => ({
+      name: doc.title,
+      slug: doc.url.split('/')[1],
+      href: doc.url,
+      description: doc.description,
+      chapters: doc.chapters,
+      repo: doc.repo,
+    }))} />
 </Base>
